@@ -25,3 +25,14 @@ jobs:
           python3 -m pip install --quiet pillow
       - name: Run the pipeline against the fake server
         run: tests/smoke.sh
+      - name: Check how the public video links are served
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          sys.path.insert(0, "tools")
+          import daily_short as ds
+          sha = os.popen("git rev-parse HEAD").read().strip()
+          for url in (f"{ds.RAW_BASE}/{ds.REPO}/{sha}/testdata/sample.mp4",
+                      f"{ds.CDN_BASE}/{ds.REPO}@{sha}/testdata/sample.mp4"):
+              print(ds.probe(url))
+          PY
