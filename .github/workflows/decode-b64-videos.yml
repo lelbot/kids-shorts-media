@@ -1,0 +1,37 @@
+name: Decode base64 videos
+on:
+  push:
+    paths:
+      - "videos/**.b64"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 videos into binaries
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(videos/*.b64 videos/**/*.b64)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No .b64 files found"
+            exit 0
+          fi
+          for f in "${files[@]}"; do
+            out="${f%.b64}"
+            echo "Decoding $f -> $out"
+            base64 -d "$f" > "$out"
+            rm "$f"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A videos
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Decode base64 video files to binary"
+            git push
+          fi
