@@ -1,0 +1,34 @@
+{
+  "zuzu-03-paper-snowman.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4",
+    "bytes": 3285247,
+    "checks": [
+      {
+        "bytes": 3285247,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "64e432cc80c4317148c2a71626ae432b803eb33dc4a7589acb8444ce28edb4bb",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 3285247,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "64e432cc80c4317148c2a71626ae432b803eb33dc4a7589acb8444ce28edb4bb",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "f2c5456d622740c013f945a85a975585b9d22cbf",
+    "ok": true,
+    "sha256": "64e432cc80c4317148c2a71626ae432b803eb33dc4a7589acb8444ce28edb4bb",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4"
+  }
+}
