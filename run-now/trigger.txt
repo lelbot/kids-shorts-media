@@ -1,0 +1,2 @@
+Change anything in this file and push it to make the next video right now.
+(The workflow in .github/workflows/daily-short.yml also runs by itself every morning.)

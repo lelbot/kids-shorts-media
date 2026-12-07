@@ -1,0 +1,88 @@
+name: Daily short
+
+# Makes one new "Curious Why" video a day: ElevenLabs narration -> captioned video -> saved in this repo.
+# A scheduled Claude task then queues each new video in Buffer for TikTok and YouTube Shorts.
+# One-time setup: add a repository secret named ELEVENLABS_API_KEY (see README.md).
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 13:17 UTC = 7:17 AM Central in winter, 8:17 AM in summer
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Day number to make. Leave empty for the next missing day."
+        required: false
+        default: ""
+      force:
+        description: "Make a video even if one was already made today (or remake an existing day)"
+        type: boolean
+        default: false
+  push:
+    paths:
+      - "run-now/**"        # push a change here to make the next video right away
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-short
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
+      ELEVENLABS_SPEED: ${{ vars.ELEVENLABS_SPEED }}
+      ELEVENLABS_PAID_PLAN: ${{ vars.ELEVENLABS_PAID_PLAN }}
+      MIN_SECONDS: ${{ vars.MIN_SECONDS }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide what to make
+        id: plan
+        env:
+          DAY: ${{ github.event.inputs.day }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          args=()
+          if [ -n "${DAY:-}" ]; then args+=(--day "$DAY"); fi
+          if [ "${FORCE:-}" = "true" ]; then args+=(--force); fi
+          python3 tools/daily_short.py --plan "${args[@]}"
+
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg, a font and Pillow
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip install --quiet pillow
+
+      - name: Make the video
+        if: steps.plan.outputs.run == 'true'
+        env:
+          ARGS: ${{ steps.plan.outputs.args }}
+        run: python3 tools/daily_short.py $ARGS
+
+      - name: Save the video in the repo
+        if: steps.plan.outputs.run == 'true'
+        env:
+          DAY_MADE: ${{ steps.plan.outputs.day }}
+        run: tools/commit_and_push.sh "Add day ${DAY_MADE} video" videos narration posts state
+
+      - name: Check the public video link
+        if: steps.plan.outputs.run == 'true'
+        run: python3 tools/daily_short.py --finalize
+
+      - name: Save the link
+        if: steps.plan.outputs.run == 'true'
+        env:
+          DAY_MADE: ${{ steps.plan.outputs.day }}
+        run: tools/commit_and_push.sh "Record public video link for day ${DAY_MADE}" posts
