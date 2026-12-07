@@ -1,0 +1,24 @@
+name: Check Zuzu video links
+on:
+  push:
+    paths:
+      - "zuzu/videos/**"
+      - "zuzu/src/check_links.py"
+      - ".github/workflows/zuzu-links.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zuzu-links
+  cancel-in-progress: false
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Test the public links
+        run: python3 zuzu/src/check_links.py
+      - name: Save the results
+        run: tools/commit_and_push.sh "Record public links for Zuzu videos" zuzu/links.json
