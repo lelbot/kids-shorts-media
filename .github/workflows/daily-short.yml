@@ -40,7 +40,7 @@ jobs:
       ELEVENLABS_PAID_PLAN: ${{ vars.ELEVENLABS_PAID_PLAN }}
       MIN_SECONDS: ${{ vars.MIN_SECONDS }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Decide what to make
         id: plan
@@ -53,7 +53,7 @@ jobs:
           if [ "${FORCE:-}" = "true" ]; then args+=(--force); fi
           python3 tools/daily_short.py --plan "${args[@]}"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         if: steps.plan.outputs.run == 'true'
         with:
           python-version: "3.12"

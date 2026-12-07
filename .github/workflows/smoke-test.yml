@@ -1,0 +1,27 @@
+name: Smoke test
+
+# Manual check that the video pipeline works on GitHub's servers. It uses a fake ElevenLabs server,
+# so it needs no key, spends no credits, and does not change the repo.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg, a font and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip install --quiet pillow
+      - name: Run the pipeline against the fake server
+        run: tests/smoke.sh
