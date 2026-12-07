@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "videos/**.b64"
+      - "videos/**.b64.part*"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,17 +16,43 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          files=(videos/*.b64 videos/**/*.b64)
-          if [ ${#files[@]} -eq 0 ]; then
-            echo "No .b64 files found"
-            exit 0
-          fi
-          for f in "${files[@]}"; do
+
+          decoded_any=0
+
+          for f in videos/*.b64; do
             out="${f%.b64}"
             echo "Decoding $f -> $out"
             base64 -d "$f" > "$out"
             rm "$f"
+            decoded_any=1
           done
+
+          stems=()
+          for f in videos/*.b64.part*; do
+            stem="${f%.part*}"
+            found=0
+            for s in "${stems[@]+"${stems[@]}"}"; do
+              if [ "$s" = "$stem" ]; then found=1; break; fi
+            done
+            if [ "$found" -eq 0 ]; then
+              stems+=("$stem")
+            fi
+          done
+
+          for stem in "${stems[@]+"${stems[@]}"}"; do
+            out="${stem%.b64}"
+            echo "Concatenating and decoding ${stem}.part* -> $out"
+            cat $(ls -1 ${stem}.part* | sort) | base64 -d > "$out"
+            test -s "$out"
+            rm ${stem}.part*
+            decoded_any=1
+          done
+
+          if [ "$decoded_any" -eq 0 ]; then
+            echo "No .b64 files found"
+            exit 0
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A videos
