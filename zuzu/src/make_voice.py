@@ -1,6 +1,6 @@
 """Make the narration clips for the Zuzu shorts with Kokoro-82M (Apache-2.0 licence, free, runs on a plain CPU).
 
-Reads zuzu/voice/lines.json ([{"file": "zuzu-01-00", "text": "..."}]) and writes one FLAC per line to
+Reads zuzu/voice/lines.json ([{"file": "zuzu-01-00", "text": "...", "say": "optional spelling or [word](/phonemes/) hint for the voice"}]) and writes one FLAC per line to
 zuzu/voice/clips/ plus zuzu/voice/clips.json with the length of each clip.
 Run by the "Make Zuzu narration" Action. Needs kokoro, soundfile, torch (CPU build) and espeak-ng.
 """
@@ -34,7 +34,7 @@ def main():
             continue
         try:
             parts = []
-            for r in pipe(ln["text"], voice=ln.get("voice", VOICE), speed=ln.get("speed", SPEED)):
+            for r in pipe(ln.get("say", ln["text"]), voice=ln.get("voice", VOICE), speed=ln.get("speed", SPEED)):
                 audio = r.audio if hasattr(r, "audio") else r[2]
                 if audio is not None:
                     parts.append(to_numpy(audio).astype(np.float32).reshape(-1))

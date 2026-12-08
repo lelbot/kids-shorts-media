@@ -297,7 +297,7 @@
  },
  {
   "file": "zuzu-12-00",
-  "text": "Let's dance with Zuzu!"
+  "text": "Let's dance with Rayzie!"
  },
  {
   "file": "zuzu-12-01",
@@ -396,5 +396,15 @@
   "file": "zuzu-06-02-alt4",
   "text": "Red. A red mitten!",
   "speed": 1.05
+ },
+ {
+  "file": "zuzu-12-00-alt1",
+  "text": "Let's dance with Rayzie!",
+  "say": "Let's dance with [Rayzie](/ɹˈAzi/)!"
+ },
+ {
+  "file": "zuzu-12-00-alt2",
+  "text": "Let's dance with Rayzie!",
+  "say": "Let's dance with Ray-zee!"
  }
 ]
