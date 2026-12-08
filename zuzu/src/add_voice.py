@@ -15,7 +15,8 @@ import numpy as np
 SR = 44100
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 VOICE_RMS_DB = -20.0      # loudness of the speech before the final loudness step
-DUCK_DB = 7.0             # how far the music and effects drop under speech
+DUCK_DB = 7.0             # least the music and effects drop under speech
+TARGET_ABOVE_DB = 9.0     # how far above the music the speech should sit; the drop deepens (to 14 dB) until it does
 MAX_TEMPO = 1.2
 GAP = 0.06                # quiet gap kept between two clips
 
@@ -70,7 +71,7 @@ def write_wav(path, x):
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
-def duck_curve(voice, n):
+def duck_curve(voice, n, duck_db=DUCK_DB):
     """1.0 where nobody speaks, down to the duck level while someone does, with soft edges."""
     ctl = 1000
     env = np.abs(voice)
@@ -81,7 +82,7 @@ def duck_curve(voice, n):
     hann = np.hanning(int(0.24 * ctl)); hann /= hann.sum()
     smooth = np.clip(np.convolve(held.astype(np.float32), hann, mode="same"), 0, 1)
     full = np.interp(np.arange(n) / SR, np.arange(smooth.size) / ctl, smooth)
-    return 1.0 - (1.0 - 10 ** (-DUCK_DB / 20)) * full
+    return 1.0 - (1.0 - 10 ** (-duck_db / 20)) * full
 
 
 def main():
@@ -120,7 +121,19 @@ def main():
     for t, s, late, tempo, e, text in rows:
         flag = "  <-- late" if late > 0.35 else ("  <-- runs past the end" if e > dur else "")
         print(f"  cue {t:5.2f}  start {s:5.2f}  late {late:4.2f}  speed x{tempo:4.2f}  end {e:5.2f}  {text}{flag}")
-    mix = bed * duck_curve(voice, n)[:, None] + voice[:, None]
+    sel = np.abs(voice) > 0.01
+    sp = float(np.sqrt(np.mean(voice[sel] ** 2))) if sel.any() else 0.0
+    duck_db = DUCK_DB
+    for _ in range(3):
+        duck = duck_curve(voice, n, duck_db)
+        mu = float(np.sqrt(np.mean((bed.mean(1) * duck)[sel] ** 2))) if sel.any() else 1e-6
+        above = 20 * np.log10(max(sp, 1e-6) / max(mu, 1e-6))
+        want = float(np.clip(duck_db + (TARGET_ABOVE_DB - above), DUCK_DB, 14.0))
+        if abs(want - duck_db) < 0.3:
+            break
+        duck_db = want
+    mix = bed * duck[:, None] + voice[:, None]
+    print(f"  music drops {duck_db:.1f} dB under speech; speech is {above:.1f} dB above it")
     peak = float(np.abs(mix).max())
     if peak > 0.97:
         mix *= 0.97 / peak
