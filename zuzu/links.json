@@ -1,4 +1,36 @@
 {
+  "zuzu-01-mystery-box.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4",
+    "bytes": 2989690,
+    "checks": [
+      {
+        "bytes": 2989690,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "971af42152f183f51df2eefd3c384f6655bee9c87f9f60b08bd611d5451cd30d",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 2989690,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "971af42152f183f51df2eefd3c384f6655bee9c87f9f60b08bd611d5451cd30d",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "971af42152f183f51df2eefd3c384f6655bee9c87f9f60b08bd611d5451cd30d",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4"
+  },
   "zuzu-03-paper-snowman.mp4": {
     "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4",
     "bytes": 3285247,
@@ -30,5 +62,261 @@
     "ok": true,
     "sha256": "64e432cc80c4317148c2a71626ae432b803eb33dc4a7589acb8444ce28edb4bb",
     "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4"
+  },
+  "zuzu-04-toy-elf.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-04-toy-elf.mp4",
+    "bytes": 3265674,
+    "checks": [
+      {
+        "bytes": 3265674,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "6763f84ad00fab7f9ed741095f8f8b457019c7f7152c0b6aea410b22f3ba9204",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-04-toy-elf.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 3265674,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "6763f84ad00fab7f9ed741095f8f8b457019c7f7152c0b6aea410b22f3ba9204",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-04-toy-elf.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "6763f84ad00fab7f9ed741095f8f8b457019c7f7152c0b6aea410b22f3ba9204",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-04-toy-elf.mp4"
+  },
+  "zuzu-06-color-hunt.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-06-color-hunt.mp4",
+    "bytes": 1577884,
+    "checks": [
+      {
+        "bytes": 1577884,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "720b45e4342a685bf41dd17cb04ee89501792a45d8f97a9d0da4c56466beecdf",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-06-color-hunt.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 1577884,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "720b45e4342a685bf41dd17cb04ee89501792a45d8f97a9d0da4c56466beecdf",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-06-color-hunt.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "720b45e4342a685bf41dd17cb04ee89501792a45d8f97a9d0da4c56466beecdf",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-06-color-hunt.mp4"
+  },
+  "zuzu-07-shape-snowflakes.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-07-shape-snowflakes.mp4",
+    "bytes": 2937494,
+    "checks": [
+      {
+        "bytes": 2937494,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "3fe200d762b96761253db040c48fd7f58e0e0b3d4b7b43a3a57c57b32a66f39c",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-07-shape-snowflakes.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 2937494,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "3fe200d762b96761253db040c48fd7f58e0e0b3d4b7b43a3a57c57b32a66f39c",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-07-shape-snowflakes.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "3fe200d762b96761253db040c48fd7f58e0e0b3d4b7b43a3a57c57b32a66f39c",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-07-shape-snowflakes.mp4"
+  },
+  "zuzu-08-count-to-ten.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-08-count-to-ten.mp4",
+    "bytes": 2585968,
+    "checks": [
+      {
+        "bytes": 2585968,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "425bb85168b11ba7c42265d2a1836f61b603952086911eef2cef5b036657d938",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-08-count-to-ten.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 2585968,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "425bb85168b11ba7c42265d2a1836f61b603952086911eef2cef5b036657d938",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-08-count-to-ten.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "425bb85168b11ba7c42265d2a1836f61b603952086911eef2cef5b036657d938",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-08-count-to-ten.mp4"
+  },
+  "zuzu-09-paper-snowflake.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-09-paper-snowflake.mp4",
+    "bytes": 3851794,
+    "checks": [
+      {
+        "bytes": 3851794,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "74f4a7f780efb06dbc6929c58b6b00b35a691cc003893752d5ce5162391c1d86",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-09-paper-snowflake.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 3851794,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "74f4a7f780efb06dbc6929c58b6b00b35a691cc003893752d5ce5162391c1d86",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-09-paper-snowflake.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "74f4a7f780efb06dbc6929c58b6b00b35a691cc003893752d5ce5162391c1d86",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-09-paper-snowflake.mp4"
+  },
+  "zuzu-10-see-your-breath.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-10-see-your-breath.mp4",
+    "bytes": 3136587,
+    "checks": [
+      {
+        "bytes": 3136587,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "0fccd8924f45b9c2689570fe0108dc56530372fb7e2b0b540f46531e0886c866",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-10-see-your-breath.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 3136587,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "0fccd8924f45b9c2689570fe0108dc56530372fb7e2b0b540f46531e0886c866",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-10-see-your-breath.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "0fccd8924f45b9c2689570fe0108dc56530372fb7e2b0b540f46531e0886c866",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-10-see-your-breath.mp4"
+  },
+  "zuzu-11-find-the-different-one.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-11-find-the-different-one.mp4",
+    "bytes": 1841178,
+    "checks": [
+      {
+        "bytes": 1841178,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "87fdebaddb7a0f3625feea672477edfb79477bbf985a66702394516d146d5f31",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-11-find-the-different-one.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 1841178,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "87fdebaddb7a0f3625feea672477edfb79477bbf985a66702394516d146d5f31",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-11-find-the-different-one.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "87fdebaddb7a0f3625feea672477edfb79477bbf985a66702394516d146d5f31",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-11-find-the-different-one.mp4"
+  },
+  "zuzu-12-freeze-dance.mp4": {
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-12-freeze-dance.mp4",
+    "bytes": 3485798,
+    "checks": [
+      {
+        "bytes": 3485798,
+        "content_type": "video/mp4",
+        "error": "",
+        "kind": "jsdelivr",
+        "same_file": true,
+        "sha256": "3eec90eed5d3b521c576a78a7076db8b37fe1af91500fe0d37f555078558cf7e",
+        "status": 200,
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-12-freeze-dance.mp4",
+        "video_content_type": true
+      },
+      {
+        "bytes": 3485798,
+        "content_type": "application/octet-stream",
+        "error": "",
+        "kind": "raw",
+        "same_file": true,
+        "sha256": "3eec90eed5d3b521c576a78a7076db8b37fe1af91500fe0d37f555078558cf7e",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-12-freeze-dance.mp4",
+        "video_content_type": false
+      }
+    ],
+    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "ok": true,
+    "sha256": "3eec90eed5d3b521c576a78a7076db8b37fe1af91500fe0d37f555078558cf7e",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-12-freeze-dance.mp4"
   }
 }
