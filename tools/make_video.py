@@ -37,6 +37,7 @@ except ImportError:  # the text helpers below still work without Pillow
 
 W, H = 1080, 1920
 WHITE = (255, 255, 255)
+OUTLINE = (38, 34, 72)   # dark outline so white text reads on every background, yellow included
 PALETTE = [
     (255, 196, 61),   # sunny yellow
     (66, 165, 245),   # sky blue
@@ -104,13 +105,52 @@ def split_quiz(line):
     return question, answer
 
 
+WEAK_END = {"a", "an", "the", "it", "and", "or", "but", "so", "of", "to", "in", "into", "on", "our", "your",
+            "with", "that", "is", "are", "was", "at", "by", "for", "from", "its", "their", "his", "her", "my"}
+
+
+def _phrases(sentence, max_words):
+    """Split one sentence into caption-sized pieces at natural breaks: commas first, then balanced halves
+    that never end on a small word like "the" or "it"."""
+    words = sentence.split()
+    if len(words) <= max_words + 2:   # a sentence only a little long reads better whole than cut in two
+        return [sentence]
+    groups, cur = [], []
+    for w in words:
+        cur.append(w)
+        if w.endswith((",", ";")):
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
+    merged = []
+    for g in groups:
+        if merged and len(merged[-1]) + len(g) <= max_words:
+            merged[-1] = merged[-1] + g
+        else:
+            merged.append(g)
+    out = []
+    for g in merged:
+        if len(g) <= max_words:
+            out.append(g)
+            continue
+        parts = -(-len(g) // max_words)
+        size = -(-len(g) // parts)
+        i = 0
+        while i < len(g):
+            j = min(len(g), i + size)
+            while j < len(g) and j - i > 2 and g[j - 1].lower().strip(",.;:!?") in WEAK_END:
+                j -= 1
+            out.append(g[i:j])
+            i = j
+    return [" ".join(x) for x in out]
+
+
 def chunk_text(text, max_words=7):
     sentences = re.split(r"(?<=[.!?:])\s+", text.strip())
     chunks = []
     for s in sentences:
-        words = s.split()
-        for i in range(0, len(words), max_words):
-            chunks.append(" ".join(words[i:i + max_words]))
+        chunks.extend(_phrases(s, max_words))
     # merge a tiny trailing chunk into the previous one
     merged = []
     for c in chunks:
@@ -211,11 +251,12 @@ def draw_centered(d, text, sizes, y_mid, max_h=900, fill=WHITE, shadow=True):
         if len(lines) * line_h <= max_h:
             break
     y = int(y_mid - len(lines) * line_h / 2)
+    stroke = max(3, font.size // 13) if shadow else 0
     for line in lines:
         x = (W - d.textlength(line, font=font)) / 2
         if shadow:
-            d.text((x + 5, y + 5), line, font=font, fill=(0, 0, 0))
-        d.text((x, y), line, font=font, fill=fill)
+            d.text((x + 4, y + 6), line, font=font, fill=OUTLINE, stroke_width=stroke, stroke_fill=OUTLINE)
+        d.text((x, y), line, font=font, fill=fill, stroke_width=stroke, stroke_fill=OUTLINE)
         y += line_h
     return y
 
@@ -232,7 +273,7 @@ def draw_frame(path, title, scene, color, progress, footer=""):
     d.ellipse((600, 1300, 1500, 2200), fill=tuple(max(0, c - 25) for c in color))
     title_font = load_font(54)
     for k, line in enumerate(wrap(d, title, title_font, W - 160)[:3]):
-        d.text((80, 110 + k * 70), line, font=title_font, fill=WHITE)
+        d.text((80, 110 + k * 70), line, font=title_font, fill=WHITE, stroke_width=4, stroke_fill=OUTLINE)
     if kind == "caption":
         draw_centered(d, text, (96, 88, 80, 72, 64, 56), H / 2)
     elif kind == "count":
