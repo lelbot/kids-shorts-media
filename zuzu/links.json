@@ -1,35 +1,35 @@
 {
   "zuzu-01-mystery-box.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4",
-    "bytes": 2989690,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8078227de7c1e772362aae64f7c753cf270766a4/zuzu/videos/zuzu-01-mystery-box.mp4",
+    "bytes": 3141445,
     "checks": [
       {
-        "bytes": 2989690,
+        "bytes": 3141445,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "971af42152f183f51df2eefd3c384f6655bee9c87f9f60b08bd611d5451cd30d",
+        "sha256": "b984fbdc034ee84739e19a85c7ff84bc28187bc3120a754a59bdc442fd635ae3",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8078227de7c1e772362aae64f7c753cf270766a4/zuzu/videos/zuzu-01-mystery-box.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2989690,
+        "bytes": 3141445,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "971af42152f183f51df2eefd3c384f6655bee9c87f9f60b08bd611d5451cd30d",
+        "sha256": "b984fbdc034ee84739e19a85c7ff84bc28187bc3120a754a59bdc442fd635ae3",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8078227de7c1e772362aae64f7c753cf270766a4/zuzu/videos/zuzu-01-mystery-box.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "931438ad1e4f01df0b6b039fdee387ac278805df",
+    "commit": "8078227de7c1e772362aae64f7c753cf270766a4",
     "ok": true,
-    "sha256": "971af42152f183f51df2eefd3c384f6655bee9c87f9f60b08bd611d5451cd30d",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@931438ad1e4f01df0b6b039fdee387ac278805df/zuzu/videos/zuzu-01-mystery-box.mp4"
+    "sha256": "b984fbdc034ee84739e19a85c7ff84bc28187bc3120a754a59bdc442fd635ae3",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8078227de7c1e772362aae64f7c753cf270766a4/zuzu/videos/zuzu-01-mystery-box.mp4"
   },
   "zuzu-03-paper-snowman.mp4": {
     "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/f2c5456d622740c013f945a85a975585b9d22cbf/zuzu/videos/zuzu-03-paper-snowman.mp4",
