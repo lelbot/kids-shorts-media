@@ -288,35 +288,35 @@
     "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@da62834a4e41db2cedb46bb5ddd38e013cdbb5f8/zuzu/videos/zuzu-11-find-the-different-one.mp4"
   },
   "zuzu-12-freeze-dance.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/da62834a4e41db2cedb46bb5ddd38e013cdbb5f8/zuzu/videos/zuzu-12-freeze-dance.mp4",
-    "bytes": 3483522,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/97fc19692bb15fdceccc487f72cc937321275e2e/zuzu/videos/zuzu-12-freeze-dance.mp4",
+    "bytes": 3496115,
     "checks": [
       {
-        "bytes": 3483522,
+        "bytes": 3496115,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "cfe4bdf576838df4d5cc7241422684674fe6c5365fbc706ade3862806053f307",
+        "sha256": "c1d28aa1d2d3cbe03bf39012b957c5542036094ce4c598abd778eb72758909d0",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@da62834a4e41db2cedb46bb5ddd38e013cdbb5f8/zuzu/videos/zuzu-12-freeze-dance.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@97fc19692bb15fdceccc487f72cc937321275e2e/zuzu/videos/zuzu-12-freeze-dance.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 3483522,
+        "bytes": 3496115,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "cfe4bdf576838df4d5cc7241422684674fe6c5365fbc706ade3862806053f307",
+        "sha256": "c1d28aa1d2d3cbe03bf39012b957c5542036094ce4c598abd778eb72758909d0",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/da62834a4e41db2cedb46bb5ddd38e013cdbb5f8/zuzu/videos/zuzu-12-freeze-dance.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/97fc19692bb15fdceccc487f72cc937321275e2e/zuzu/videos/zuzu-12-freeze-dance.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "da62834a4e41db2cedb46bb5ddd38e013cdbb5f8",
+    "commit": "97fc19692bb15fdceccc487f72cc937321275e2e",
     "ok": true,
-    "sha256": "cfe4bdf576838df4d5cc7241422684674fe6c5365fbc706ade3862806053f307",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@da62834a4e41db2cedb46bb5ddd38e013cdbb5f8/zuzu/videos/zuzu-12-freeze-dance.mp4"
+    "sha256": "c1d28aa1d2d3cbe03bf39012b957c5542036094ce4c598abd778eb72758909d0",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@97fc19692bb15fdceccc487f72cc937321275e2e/zuzu/videos/zuzu-12-freeze-dance.mp4"
   }
 }
