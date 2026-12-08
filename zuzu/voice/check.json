@@ -5,7 +5,16 @@
   "zuzu-04-06",
   "zuzu-06-02",
   "zuzu-08-06",
-  "zuzu-09-04"
+  "zuzu-09-04",
+  "zuzu-04-03-alt1",
+  "zuzu-04-03-alt2",
+  "zuzu-04-04-alt1",
+  "zuzu-04-06-alt1",
+  "zuzu-04-06-alt2",
+  "zuzu-06-02-alt1",
+  "zuzu-06-02-alt2",
+  "zuzu-08-06-alt1",
+  "zuzu-08-06-alt2"
  ],
  "clips": {
   "zuzu-01-00": {
@@ -138,10 +147,30 @@
    "heard": "Wubble, wubble, wubble.",
    "score": 0.0
   },
+  "zuzu-04-03-alt1": {
+   "expected": "Wobble. Wobble. Wobble!",
+   "heard": "Wabble, wabble, wabble.",
+   "score": 0.0
+  },
+  "zuzu-04-03-alt2": {
+   "expected": "Wobble, wobble, wobble.",
+   "heard": "Wabbel wabbel wabbers",
+   "score": 0.0
+  },
   "zuzu-04-04": {
    "expected": "Whoa! It fell.",
    "heard": "Well, it fell.",
    "score": 0.67
+  },
+  "zuzu-04-04-alt1": {
+   "expected": "Woah! It fell.",
+   "heard": "Well, it fell.",
+   "score": 0.67
+  },
+  "zuzu-04-04-alt2": {
+   "expected": "Whoa. It fell.",
+   "heard": "Whoa, it fell.",
+   "score": 1.0
   },
   "zuzu-04-05": {
    "expected": "right onto a soft pile of pillows.",
@@ -151,6 +180,16 @@
   "zuzu-04-06": {
    "expected": "Plop!",
    "heard": "Plapped.",
+   "score": 0.0
+  },
+  "zuzu-04-06-alt1": {
+   "expected": "Plop.",
+   "heard": "Plapped.",
+   "score": 0.0
+  },
+  "zuzu-04-06-alt2": {
+   "expected": "Plop plop!",
+   "heard": "Plap, Plap.",
    "score": 0.0
   },
   "zuzu-04-07": {
@@ -177,6 +216,16 @@
    "expected": "Red! A red mitten!",
    "heard": "Red a Redmond.",
    "score": 0.57
+  },
+  "zuzu-06-02-alt1": {
+   "expected": "Red. A red mitten!",
+   "heard": "Red a red mitt.",
+   "score": 0.75
+  },
+  "zuzu-06-02-alt2": {
+   "expected": "Red! A red mitten.",
+   "heard": "Red a red mint.",
+   "score": 0.75
   },
   "zuzu-06-03": {
    "expected": "I see something blue!",
@@ -261,6 +310,16 @@
   "zuzu-08-06": {
    "expected": "Six.",
    "heard": "It's Exa.",
+   "score": 0.0
+  },
+  "zuzu-08-06-alt1": {
+   "expected": "Six!",
+   "heard": "It's Exa.",
+   "score": 0.0
+  },
+  "zuzu-08-06-alt2": {
+   "expected": "Six,",
+   "heard": "It's exit.",
    "score": 0.0
   },
   "zuzu-08-07": {
@@ -419,6 +478,6 @@
    "score": 1.0
   }
  },
- "mean_score": 0.948,
+ "mean_score": 0.879,
  "model": "faster-whisper base.en"
 }

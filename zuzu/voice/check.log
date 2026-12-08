@@ -81,4 +81,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-12-05  expected: 'One more time! Spin, spin, spin!'  heard: 'One more time, spin, spin, spin.'
 1.00  zuzu-12-06  expected: 'Freeze!'  heard: 'Freeze.'
 1.00  zuzu-12-07  expected: 'Great dancing!'  heard: 'Great dancing.'
-mean 0.948, below 0.8: 6
+0.00  zuzu-04-03-alt1  expected: 'Wobble. Wobble. Wobble!'  heard: 'Wabble, wabble, wabble.'
+0.00  zuzu-04-03-alt2  expected: 'Wobble, wobble, wobble.'  heard: 'Wabbel wabbel wabbers'
+0.67  zuzu-04-04-alt1  expected: 'Woah! It fell.'  heard: 'Well, it fell.'
+1.00  zuzu-04-04-alt2  expected: 'Whoa. It fell.'  heard: 'Whoa, it fell.'
+0.00  zuzu-04-06-alt1  expected: 'Plop.'  heard: 'Plapped.'
+0.00  zuzu-04-06-alt2  expected: 'Plop plop!'  heard: 'Plap, Plap.'
+0.75  zuzu-06-02-alt1  expected: 'Red. A red mitten!'  heard: 'Red a red mitt.'
+0.75  zuzu-06-02-alt2  expected: 'Red! A red mitten.'  heard: 'Red a red mint.'
+0.00  zuzu-08-06-alt1  expected: 'Six!'  heard: "It's Exa."
+0.00  zuzu-08-06-alt2  expected: 'Six,'  heard: "It's exit."
+mean 0.879, below 0.8: 15
