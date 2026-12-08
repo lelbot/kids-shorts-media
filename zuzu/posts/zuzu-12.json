@@ -7,13 +7,13 @@
   "status": "Scheduled on TikTok for Sat Dec 12, 7:00 PM CT. YouTube Shorts: not scheduled.",
   "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
   "tiktok": {
-    "caption": "Freeze dance! Wiggle and spin with Zuzu. #freezedance #kidsdance #toddleractivities",
-    "title": "Freeze dance! Wiggle and spin with Zuzu.",
+    "caption": "Freeze dance! Wiggle and spin with Rayzie. #freezedance #kidsdance #toddleractivities",
+    "title": "Freeze dance! Wiggle and spin with Rayzie.",
     "isAiGenerated": true
   },
   "youtube_short": {
-    "title": "Freeze Dance for Kids | Dance and Freeze with Zuzu",
-    "description": "Dance with Zuzu, then freeze when the music stops! Clear a safe space first. A short freeze dance for ages 2 to 7.",
+    "title": "Freeze Dance for Kids | Dance and Freeze with Rayzie",
+    "description": "Dance with Rayzie, then freeze when the music stops! Clear a safe space first. A short freeze dance for ages 2 to 7.",
     "categoryId": "24",
     "madeForKids": true,
     "isAiGenerated": true,
@@ -22,7 +22,7 @@
   "voice_cues": [
     [
       0.3,
-      "Let's dance with Zuzu!"
+      "Let's dance with Rayzie!"
     ],
     [
       3.7,

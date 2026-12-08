@@ -1,7 +1,9 @@
-# Zuzu shorts
+# Rayzie shorts
 
-Short vertical videos (1080x1920, 22 to 33 seconds) starring Zuzu, a small star-shaped explorer, for ages 2 to 10.
+Short vertical videos (1080x1920, 22 to 33 seconds) starring Rayzie, a small star-shaped explorer, for ages 2 to 10.
 Everything is original: the character, the drawing code, the music and the sound effects are all made in code.
+
+The star was first called Zuzu, which clashed with an existing kids' channel, so it is now Rayzie. The folder, file and Action names still say zuzu because the tools use them.
 
 | Folder | What is in it |
 |---|---|

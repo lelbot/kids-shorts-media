@@ -13,7 +13,7 @@ WORDS = ['Dance!', 'Wiggle!', 'Spin!']
 WCOL = [((255, 92, 140), (150, 26, 70)), ((255, 150, 40), (150, 66, 8)), ((150, 100, 240), (70, 40, 140))]
 CAPS = ['Dance, dance, dance!', 'Wiggle, wiggle, wiggle!', 'Spin, spin, spin!']
 CF = Confetti(70, seed=7, t0=OUT0)
-VOICE = [(0.3, "Let's dance with Zuzu!"), (D0[0] + 0.1, "Dance, dance, dance!"), (F0[0] + 0.05, "Freeze!"), (D0[1] + 0.1, "Dance again! Wiggle, wiggle, wiggle!"),
+VOICE = [(0.3, "Let's dance with Rayzie!"), (D0[0] + 0.1, "Dance, dance, dance!"), (F0[0] + 0.05, "Freeze!"), (D0[1] + 0.1, "Dance again! Wiggle, wiggle, wiggle!"),
          (F0[1] + 0.05, "Freeze!"), (D0[2] + 0.1, "One more time! Spin, spin, spin!"), (F0[2] + 0.05, "Freeze!"), (OUT0 + 0.2, "Great dancing!")]
 
 def phase(t):
@@ -92,7 +92,7 @@ def draw(t):
         txt(img, 'Play it again\nwith your family!', 66, 540, 1385, t, OUT0 + 1.2, sw=8)
     if ph == 'intro' or (ph == 'dance' and i == 0 and t < D0[0] + 0.0):
         pass
-    txt(img, "Let's dance\nwith Zuzu!", 112, 540, 400, t, 0.2, 3.3, col=WHITE, stroke=(150, 40, 120), sw=12)
+    txt(img, "Let's dance\nwith Rayzie!", 112, 540, 400, t, 0.2, 3.3, col=WHITE, stroke=(150, 40, 120), sw=12)
     txt(img, 'Clear a safe space first!', 62, 540, 1385, t, 0.9, 3.4, sw=8)
     return img
 
