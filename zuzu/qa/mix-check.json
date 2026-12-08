@@ -1,0 +1,1170 @@
+{
+ "models": [
+  "small.en",
+  "medium.en"
+ ],
+ "problems": [
+  "zuzu-01 14.45s 'One': small.en heard 'One, two,'; medium.en heard 'One,'",
+  "zuzu-01 18.45s 'Five!': small.en heard 'five. See'; medium.en heard 'five. See'",
+  "zuzu-03 25.10s 'Ta-da! Our paper snowman is done!': small.en heard 'Ta -da! Our paper snowman is done.'; medium.en heard 'Tada our paper snowman is done Ask'",
+  "zuzu-04  9.90s 'Wobble, wobble, wobble!': small.en heard 'Wabble, wobble, wobble.'; medium.en heard 'Wobble, wobble, wobble.'",
+  "zuzu-08  4.25s 'One': small.en heard 'One, two,'; medium.en heard '2,'",
+  "zuzu-08  5.60s 'Two': small.en heard ''; medium.en heard ''",
+  "zuzu-08  6.95s 'Three': small.en heard 'three,'; medium.en heard '3, 4,'",
+  "zuzu-08  8.30s 'Four': small.en heard 'four,'; medium.en heard '4, 5,'",
+  "zuzu-08  9.65s 'Five!': small.en heard 'five,'; medium.en heard '5, 6,'",
+  "zuzu-08 11.00s 'Six': small.en heard 'six,'; medium.en heard '6, 7,'",
+  "zuzu-08 13.70s 'Eight': small.en heard 'eight,'; medium.en heard '8, 9,'",
+  "zuzu-12  7.76s 'Freeze!': small.en heard 'Crazes.'; medium.en heard 'Freeze.'",
+  "zuzu-12 14.08s 'Freeze!': small.en heard 'Crazes. One'; medium.en heard 'Freeze. One'",
+  "zuzu-12 20.39s 'Freeze!': small.en heard 'Crazes.'; medium.en heard 'Freeze.'"
+ ],
+ "videos": {
+  "zuzu-01": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Can you guess what's hiding in the box?",
+     "small.en": {
+      "heard": "Can you guess what's hiding in the box?",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Can you guess what's hiding in the box?",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.2,
+     "expected": "Three...",
+     "small.en": {
+      "heard": "Three,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Three,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 4.1,
+     "expected": "Two...",
+     "small.en": {
+      "heard": "two,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "two,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 5.0,
+     "expected": "One!",
+     "small.en": {
+      "heard": "one.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "one.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 6.0,
+     "expected": "Is it big?",
+     "small.en": {
+      "heard": "Is it big?",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Is it big?",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 6.9,
+     "expected": "Is it small?",
+     "small.en": {
+      "heard": "Is it small?",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Is it small?",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 7.8,
+     "expected": "Think!",
+     "small.en": {
+      "heard": "Think.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Think.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 10.4,
+     "expected": "Surprise! A baby penguin!",
+     "small.en": {
+      "heard": "Surprise! A baby penguin.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Surprise! A baby penguin.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 12.55,
+     "expected": "Let's count the snowballs!",
+     "small.en": {
+      "heard": "Let's count the snowballs.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Let's count the snowballs.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 14.45,
+     "expected": "One",
+     "small.en": {
+      "heard": "One, two,",
+      "score": 0.67
+     },
+     "medium.en": {
+      "heard": "One,",
+      "score": 1.0
+     },
+     "verdict": "missed by small.en"
+    },
+    {
+     "t": 15.45,
+     "expected": "Two",
+     "small.en": {
+      "heard": "two,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "two,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 16.45,
+     "expected": "Three",
+     "small.en": {
+      "heard": "three,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "three,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 17.45,
+     "expected": "Four",
+     "small.en": {
+      "heard": "four,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "four,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 18.45,
+     "expected": "Five!",
+     "small.en": {
+      "heard": "five. See",
+      "score": 0.67
+     },
+     "medium.en": {
+      "heard": "five. See",
+      "score": 0.67
+     },
+     "verdict": "missed by both"
+    },
+    {
+     "t": 21.4,
+     "expected": "See you next time!",
+     "small.en": {
+      "heard": "you next time.",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "you next time.",
+      "score": 0.86
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-03": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 0.98
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Let's build a snowman out of paper!",
+     "small.en": {
+      "heard": "Let's build a snowman out of paper.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Let's build a snowman out of paper",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.7,
+     "expected": "First, you need three white circles. A big one, a middle one, and a small one.",
+     "small.en": {
+      "heard": "First you need three white circles, a big one, a middle one, and a small one.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "First you need three white circles a big one a middle one and a small one Ask",
+      "score": 0.97
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 9.7,
+     "expected": "Ask a grown-up to help with the scissors and the glue.",
+     "small.en": {
+      "heard": "Ask a grown -up to help with the scissors and the glue.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Ask a grown -up to help with the scissors and the glue",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 14.1,
+     "expected": "Stack the circles, big on the bottom, small on top, and glue them in place.",
+     "small.en": {
+      "heard": "Stack the circles, big on the bottom, small on top, and glue them in place.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Stack the circles big on the bottom small on top and glue them in place Now",
+      "score": 0.97
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 19.6,
+     "expected": "Now add a bright paper scarf, a carrot nose, and three round buttons.",
+     "small.en": {
+      "heard": "Now add a bright paper scarf, a carrot nose, and three round buttons.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Now add a bright paper scarf a carrot nose and three round buttons",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 25.1,
+     "expected": "Ta-da! Our paper snowman is done!",
+     "small.en": {
+      "heard": "Ta -da! Our paper snowman is done.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Tada our paper snowman is done Ask",
+      "score": 0.71
+     },
+     "verdict": "missed by medium.en"
+    },
+    {
+     "t": 28.1,
+     "expected": "Ask a grown-up to help you try it!",
+     "small.en": {
+      "heard": "Ask a grown -up to help you try it.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Ask a grown -up to help you try it . .",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-04": {
+   "whole_video_score": {
+    "small.en": 0.98,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Our toy elf did WHAT last night?",
+     "small.en": {
+      "heard": "Our toy elf did what last night.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Our toy elf did what last night.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.7,
+     "expected": "Look! He stacked all the cereal boxes into a giant tower!",
+     "small.en": {
+      "heard": "Look, he stacked all the cereal boxes into a giant tower.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Look, he stacked all the cereal boxes into a giant tower.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 7.8,
+     "expected": "Uh-oh. The tower is wobbling.",
+     "small.en": {
+      "heard": "Uh -oh, the tower is wobbling.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Uh -oh, the tower is wobbling.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 9.9,
+     "expected": "Wobble, wobble, wobble!",
+     "small.en": {
+      "heard": "Wabble, wobble, wobble.",
+      "score": 0.67
+     },
+     "medium.en": {
+      "heard": "Wobble, wobble, wobble.",
+      "score": 1.0
+     },
+     "verdict": "missed by small.en"
+    },
+    {
+     "t": 11.9,
+     "expected": "Whoa! It fell...",
+     "small.en": {
+      "heard": "Whoa, it fell.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Whoa, it fell,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 13.2,
+     "expected": "right onto a soft pile of pillows.",
+     "small.en": {
+      "heard": "Right onto a soft pile of pillows.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "right onto a soft pile of pillows.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 15.05,
+     "expected": "Plop!",
+     "small.en": {
+      "heard": "Plop.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Plop,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 15.9,
+     "expected": "Hee hee! Everyone is laughing.",
+     "small.en": {
+      "heard": "Hee hee, everyone is laughing.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "hee hee, everyone is laughing.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 18.7,
+     "expected": "What would your elf do? Tell a grown-up your silly idea!",
+     "small.en": {
+      "heard": "What would your elf do? Tell a grown -up your silly idea.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "What would your elf do? Tell a grown -up your silly idea.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-06": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Let's go on a color hunt!",
+     "small.en": {
+      "heard": "Let's go on a color hunt.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Let's go on a color hunt.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.7,
+     "expected": "I see something red!",
+     "small.en": {
+      "heard": "I see something red,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "I see something red.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 5.0,
+     "expected": "Red! A red mitten!",
+     "small.en": {
+      "heard": "red a red mitten. I",
+      "score": 0.89
+     },
+     "medium.en": {
+      "heard": "Red, a red mitten. I",
+      "score": 0.89
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 8.7,
+     "expected": "I see something blue!",
+     "small.en": {
+      "heard": "see something blue,",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "I see something blue.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 10.0,
+     "expected": "Blue! A blue hat!",
+     "small.en": {
+      "heard": "blue a blue hat. I",
+      "score": 0.89
+     },
+     "medium.en": {
+      "heard": "Blue, a blue hat. I",
+      "score": 0.89
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 13.7,
+     "expected": "I see something yellow!",
+     "small.en": {
+      "heard": "see something yellow,",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "I see something yellow.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 15.1,
+     "expected": "Yellow! That's me!",
+     "small.en": {
+      "heard": "yellow that's me. Go",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "Yellow, that's me. Go",
+      "score": 0.86
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 19.0,
+     "expected": "Go on your own color hunt with a grown-up!",
+     "small.en": {
+      "heard": "Go on your own color hunt with a grown -up.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Go on your own color hunt with a grown -up.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-07": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Three shapes, three snowflakes!",
+     "small.en": {
+      "heard": "Three shapes three snowflakes a",
+      "score": 0.89
+     },
+     "medium.en": {
+      "heard": "Three shapes, three snowflakes.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.5,
+     "expected": "A circle! It goes round and round.",
+     "small.en": {
+      "heard": "circle it goes round and round a",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "A circle, it goes round and round.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 9.3,
+     "expected": "A square! Four sides, all the same.",
+     "small.en": {
+      "heard": "Square four sides all the same a",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "A square, four sides all the same. A",
+      "score": 0.93
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 15.1,
+     "expected": "A triangle! Three sides and three corners.",
+     "small.en": {
+      "heard": "Triangle three sides and three corners Circle",
+      "score": 0.86
+     },
+     "medium.en": {
+      "heard": "A triangle, three sides and three corners.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 21.1,
+     "expected": "Circle, square, triangle. Great shapes!",
+     "small.en": {
+      "heard": "square triangle great shapes",
+      "score": 0.89
+     },
+     "medium.en": {
+      "heard": "Circle, square, triangle, great shapes.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-08": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Let's count ten twinkly stars!",
+     "small.en": {
+      "heard": "Let's count 10 twinkly stars.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Let's count 10 twinkly stars. 1,",
+      "score": 0.91
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 4.25,
+     "expected": "One",
+     "small.en": {
+      "heard": "One, two,",
+      "score": 0.67
+     },
+     "medium.en": {
+      "heard": "2,",
+      "score": 0.0
+     },
+     "verdict": "missed by both"
+    },
+    {
+     "t": 5.6,
+     "expected": "Two",
+     "small.en": {
+      "heard": "",
+      "score": 0.0
+     },
+     "medium.en": {
+      "heard": "",
+      "score": 0.0
+     },
+     "verdict": "missed by both"
+    },
+    {
+     "t": 6.95,
+     "expected": "Three",
+     "small.en": {
+      "heard": "three,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "3, 4,",
+      "score": 0.67
+     },
+     "verdict": "missed by medium.en"
+    },
+    {
+     "t": 8.3,
+     "expected": "Four",
+     "small.en": {
+      "heard": "four,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "4, 5,",
+      "score": 0.67
+     },
+     "verdict": "missed by medium.en"
+    },
+    {
+     "t": 9.65,
+     "expected": "Five!",
+     "small.en": {
+      "heard": "five,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "5, 6,",
+      "score": 0.67
+     },
+     "verdict": "missed by medium.en"
+    },
+    {
+     "t": 11.0,
+     "expected": "Six",
+     "small.en": {
+      "heard": "six,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "6, 7,",
+      "score": 0.67
+     },
+     "verdict": "missed by medium.en"
+    },
+    {
+     "t": 12.35,
+     "expected": "Seven",
+     "small.en": {
+      "heard": "seven,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "7,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 13.7,
+     "expected": "Eight",
+     "small.en": {
+      "heard": "eight,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "8, 9,",
+      "score": 0.67
+     },
+     "verdict": "missed by medium.en"
+    },
+    {
+     "t": 15.05,
+     "expected": "Nine",
+     "small.en": {
+      "heard": "nine,",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "9,",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 16.4,
+     "expected": "Ten!",
+     "small.en": {
+      "heard": "ten.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "10.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 17.95,
+     "expected": "Ten twinkly stars! Hooray!",
+     "small.en": {
+      "heard": "Ten twinkly stars, hooray.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "10 twinkly stars, hooray.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 21.8,
+     "expected": "Count them again with a grown-up!",
+     "small.en": {
+      "heard": "Count them again with a grown -up.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Count them again with a grown -up.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-09": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Let's make a paper snowflake in three steps!",
+     "small.en": {
+      "heard": "Let's make a paper snowflake in three steps.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Let's make a paper snowflake in three steps.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.7,
+     "expected": "Step one. Fold a paper circle in half, then in half again, and once more.",
+     "small.en": {
+      "heard": "Step 1. Fold a paper circle in half, then in half again, and once more. Step",
+      "score": 0.97
+     },
+     "medium.en": {
+      "heard": "Step one, fold a paper circle in half, then in half again and once more.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 12.3,
+     "expected": "Step two. Ask a grown-up to cut small shapes along the edges.",
+     "small.en": {
+      "heard": "Step 2. Ask a grown -up to cut small shapes along the edges. Step",
+      "score": 0.96
+     },
+     "medium.en": {
+      "heard": "Step two, ask a grown -up to cut small shapes along the edges.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 20.7,
+     "expected": "Step three. Unfold it slowly...",
+     "small.en": {
+      "heard": "3. Unfold it slowly. Ta",
+      "score": 0.8
+     },
+     "medium.en": {
+      "heard": "Step three, unfold it slowly. Ta",
+      "score": 0.91
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 26.3,
+     "expected": "Ta-da! A paper snowflake!",
+     "small.en": {
+      "heard": "Ta -da! A paper snowflake.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Ta -da, a paper snowflake.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 29.1,
+     "expected": "Ask a grown-up to help you try it!",
+     "small.en": {
+      "heard": "Ask a grown -up to help you try it.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Ask a grown -up to help you try it.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-10": {
+   "whole_video_score": {
+    "small.en": 0.99,
+    "medium.en": 0.99
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Why can you see your breath on a cold day?",
+     "small.en": {
+      "heard": "Why can you see your breath on a cold day?",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Why can you see your breath on a cold day? Your",
+      "score": 0.95
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 8.4,
+     "expected": "Your breath is warm, and it has water in it that you can't see.",
+     "small.en": {
+      "heard": "Your breath is warm, and it has water in it that you can't see.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Your breath is warm, and it has water in it that you can't see. When",
+      "score": 0.97
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 14.2,
+     "expected": "When it meets cold air, the water turns into tiny drops.",
+     "small.en": {
+      "heard": "When it meets cold air, the water turns into tiny drops.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "When it meets cold air, the water turns into tiny drops.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 18.6,
+     "expected": "Lots of tiny drops make a little cloud!",
+     "small.en": {
+      "heard": "Lots of tiny drops make a little cloud.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Lots of tiny drops make a little cloud.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 24.6,
+     "expected": "That cloud is your breath. Try it outside on a cold day with a grown-up!",
+     "small.en": {
+      "heard": "That cloud is your breath. Try it outside on a cold day with a grown -up. you",
+      "score": 0.97
+     },
+     "medium.en": {
+      "heard": "That cloud is your breath. Try it outside on a cold day with a grown -up. You",
+      "score": 0.97
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-11": {
+   "whole_video_score": {
+    "small.en": 1.0,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Which one is different? Think!",
+     "small.en": {
+      "heard": "Which one is different? Think.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Which one is different? Think.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 7.7,
+     "expected": "Yes! The red one!",
+     "small.en": {
+      "heard": "Yes, the red one.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Yes, the red one.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 10.0,
+     "expected": "Which one is different? Think!",
+     "small.en": {
+      "heard": "Which one is different? Think.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Which one is different? Think.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 14.2,
+     "expected": "Yes! The square!",
+     "small.en": {
+      "heard": "Yes, the square.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Yes, the square.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 16.5,
+     "expected": "One more! Which one is different?",
+     "small.en": {
+      "heard": "One more. Which one is different?",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "One more. Which one is different? Yes,",
+      "score": 0.92
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 20.7,
+     "expected": "Yes! The little star! Great looking!",
+     "small.en": {
+      "heard": "Yes, the little star. Great looking.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Yes, the little star. Great looking.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  },
+  "zuzu-12": {
+   "whole_video_score": {
+    "small.en": 0.87,
+    "medium.en": 1.0
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "expected": "Let's dance with Zuzu!",
+     "small.en": {
+      "heard": "Let's dance with Zuzu.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Let's dance with Zuzu.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 3.7,
+     "expected": "Dance, dance, dance!",
+     "small.en": {
+      "heard": "Dance, dance, dance.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Dance, dance, dance.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 7.76,
+     "expected": "Freeze!",
+     "small.en": {
+      "heard": "Crazes.",
+      "score": 0.0
+     },
+     "medium.en": {
+      "heard": "Freeze.",
+      "score": 1.0
+     },
+     "verdict": "missed by small.en"
+    },
+    {
+     "t": 10.01,
+     "expected": "Dance again! Wiggle, wiggle, wiggle!",
+     "small.en": {
+      "heard": "Dance again. Wiggle, wiggle, wiggle.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Dance again. Wiggle, wiggle, wiggle.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 14.08,
+     "expected": "Freeze!",
+     "small.en": {
+      "heard": "Crazes. One",
+      "score": 0.0
+     },
+     "medium.en": {
+      "heard": "Freeze. One",
+      "score": 0.67
+     },
+     "verdict": "missed by both"
+    },
+    {
+     "t": 16.33,
+     "expected": "One more time! Spin, spin, spin!",
+     "small.en": {
+      "heard": "One more time. Spin, spin, spin.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "One more time. Spin, spin, spin.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    },
+    {
+     "t": 20.39,
+     "expected": "Freeze!",
+     "small.en": {
+      "heard": "Crazes.",
+      "score": 0.0
+     },
+     "medium.en": {
+      "heard": "Freeze.",
+      "score": 1.0
+     },
+     "verdict": "missed by small.en"
+    },
+    {
+     "t": 22.74,
+     "expected": "Great dancing!",
+     "small.en": {
+      "heard": "Great dancing.",
+      "score": 1.0
+     },
+     "medium.en": {
+      "heard": "Great dancing.",
+      "score": 1.0
+     },
+     "verdict": "ok"
+    }
+   ]
+  }
+ }
+}

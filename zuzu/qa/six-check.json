@@ -1,0 +1,210 @@
+{
+ "take-alt1": {
+  "file": "zuzu/voice/clips/zuzu-08-06-alt1.flac",
+  "small.en": {
+   "alone": "It's Exa.",
+   "in_context": "5 6 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Zexa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-alt2": {
+  "file": "zuzu/voice/clips/zuzu-08-06-alt2.flac",
+  "small.en": {
+   "alone": "and sex.",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": true
+  },
+  "medium.en": {
+   "alone": "Sex.",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": true
+  },
+  "passes_all": false
+ },
+ "take-alt3": {
+  "file": "zuzu/voice/clips/zuzu-08-06-alt3.flac",
+  "small.en": {
+   "alone": "Isexa",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Is Exa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-alt4": {
+  "file": "zuzu/voice/clips/zuzu-08-06-alt4.flac",
+  "small.en": {
+   "alone": "Sexa",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": true
+  },
+  "medium.en": {
+   "alone": "Sexa",
+   "in_context": "5 6 7",
+   "six_heard_in_context": true,
+   "heard_sex": true
+  },
+  "passes_all": false
+ },
+ "take-alt5": {
+  "file": "zuzu/voice/clips/zuzu-08-06-alt5.flac",
+  "small.en": {
+   "alone": "I6",
+   "in_context": "5 6 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "I six",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-alt6": {
+  "file": "zuzu/voice/clips/zuzu-08-06-alt6.flac",
+  "small.en": {
+   "alone": "Zika Six",
+   "in_context": "5 6 6 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Zika 6",
+   "in_context": "5. Zika 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": true
+ },
+ "take": {
+  "file": "zuzu/voice/clips/zuzu-08-06.flac",
+  "small.en": {
+   "alone": "is Exa.",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Zexa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-qa-text-slow": {
+  "file": "zuzu/qa/six/zuzu-08-06-qa-text-slow.flac",
+  "small.en": {
+   "alone": "is exa",
+   "in_context": "5 6 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Is Exa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-qa-text-period-slow": {
+  "file": "zuzu/qa/six/zuzu-08-06-qa-text-period-slow.flac",
+  "small.en": {
+   "alone": "Isexa",
+   "in_context": "Five. Six. Seven.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Is Exa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-qa-ipa-link": {
+  "file": "zuzu/qa/six/zuzu-08-06-qa-ipa-link.flac",
+  "small.en": {
+   "alone": "in SEXA.",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": true
+  },
+  "medium.en": {
+   "alone": "Is Exa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-qa-ipa-link-slow": {
+  "file": "zuzu/qa/six/zuzu-08-06-qa-ipa-link-slow.flac",
+  "small.en": {
+   "alone": "Sx",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Sx",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-qa-tokens": {
+  "file": "zuzu/qa/six/zuzu-08-06-qa-tokens.flac",
+  "small.en": {
+   "alone": "In SEXA",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": true
+  },
+  "medium.en": {
+   "alone": "Is Exa",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ },
+ "take-qa-tokens-slow": {
+  "file": "zuzu/qa/six/zuzu-08-06-qa-tokens-slow.flac",
+  "small.en": {
+   "alone": "Sx",
+   "in_context": "5, 6, 7",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "medium.en": {
+   "alone": "Sx",
+   "in_context": "5. 6. 7.",
+   "six_heard_in_context": true,
+   "heard_sex": false
+  },
+  "passes_all": false
+ }
+}
