@@ -1,0 +1,42 @@
+name: Check Zuzu final mix
+on:
+  push:
+    paths:
+      - "zuzu/src/qa_final_mix.py"
+      - ".github/workflows/zuzu-mix-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zuzu-mix-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg, the voice model and the speech recognisers
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p zuzu/qa
+          {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg espeak-ng
+            python -m pip install -q --upgrade pip
+            python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            python -m pip install -q "kokoro>=0.9.4" soundfile faster-whisper
+            python -m spacy download en_core_web_sm
+          } 2>&1 | tail -n 40 | tee zuzu/qa/mix-check.log
+      - name: Listen to the finished videos and to every take of "Six"
+        shell: bash
+        run: |
+          set -o pipefail
+          python zuzu/src/qa_final_mix.py 2>&1 | tee -a zuzu/qa/mix-check.log
+      - name: Save the results
+        if: always()
+        run: tools/commit_and_push.sh "Record the final-mix listening check" zuzu/qa
