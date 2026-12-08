@@ -158,8 +158,8 @@ def end_card_text(script_path, day):
     days = list_days(script_path)
     later = [d for d in days if d > day]
     if later:
-        return "Follow for the next why!", "Next: " + read_day(script_path, later[0])["title"]
-    return "Thanks for watching!", "Follow for more whys!"
+        return "Play again tomorrow!", "Next: " + read_day(script_path, later[0])["title"]
+    return "Play again soon!", "Follow for more whys!"
 
 
 # ---------------------------------------------------------------- audio
