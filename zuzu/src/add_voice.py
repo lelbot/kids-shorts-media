@@ -101,8 +101,11 @@ def main():
     assert abs(n / SR - dur) < 0.1, f"music track is {n / SR:.2f}s but the video is {dur}s"
     voice = np.zeros(n, np.float32)
     prev_end, rows = 0.0, []
+    pick_file = ROOT / "zuzu" / "voice" / "pick.json"      # {"zuzu-08-06": "zuzu-08-06-alt1"}: use another take of a line
+    pick = json.loads(pick_file.read_text()) if pick_file.exists() else {}
     for i, (t, text) in enumerate(cues):
-        clip = ROOT / "zuzu" / "voice" / "clips" / f"zuzu-{nn}-{i:02d}.flac"
+        name = f"zuzu-{nn}-{i:02d}"
+        clip = ROOT / "zuzu" / "voice" / "clips" / f"{pick.get(name, name)}.flac"
         x = trim(decode(clip))
         d = x.size / SR
         start = max(t, prev_end + GAP)

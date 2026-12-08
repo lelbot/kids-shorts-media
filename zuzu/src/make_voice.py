@@ -27,6 +27,11 @@ def main():
     info, failed = {}, []
     t0 = time.time()
     for ln in lines:
+        target = out / f"{ln['file']}.flac"
+        if target.exists():  # keep the take that is already there
+            n = sf.info(str(target))
+            info[ln["file"]] = {"seconds": round(n.frames / n.samplerate, 3), "text": ln["text"]}
+            continue
         try:
             parts = []
             for r in pipe(ln["text"], voice=VOICE, speed=SPEED):
@@ -36,7 +41,7 @@ def main():
             if not parts:
                 raise RuntimeError("no audio came back")
             wav = np.concatenate(parts)
-            sf.write(str(out / f"{ln['file']}.flac"), wav, SR, subtype="PCM_16")
+            sf.write(str(target), wav, SR, subtype="PCM_16")
             info[ln["file"]] = {"seconds": round(len(wav) / SR, 3), "peak": round(float(np.abs(wav).max()), 3), "text": ln["text"]}
             print(f"{ln['file']}  {len(wav) / SR:5.2f}s  {ln['text']}", flush=True)
         except Exception as e:  # keep going so one bad line does not lose the rest

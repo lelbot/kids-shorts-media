@@ -38,6 +38,12 @@ jobs:
         run: |
           set -o pipefail
           python zuzu/src/make_voice.py 2>&1 | tee -a zuzu/voice/run.log
-      - name: Save the clips and the log
+      - name: Listen to the clips
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pip install -q faster-whisper 2>&1 | tail -n 20 | tee zuzu/voice/check.log
+          python zuzu/src/check_voice.py 2>&1 | tee -a zuzu/voice/check.log
+      - name: Save the clips, the check and the logs
         if: always()
-        run: tools/commit_and_push.sh "Add Zuzu narration clips" zuzu/voice
+        run: tools/commit_and_push.sh "Add Zuzu narration clips and the listening check" zuzu/voice
