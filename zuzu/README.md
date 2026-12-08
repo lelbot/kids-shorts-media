@@ -8,6 +8,7 @@ Everything is original: the character, the drawing code, the music and the sound
 | `videos/` | Finished MP4s (`zuzu-NN-name.mp4`). Public links for Buffer come from here. |
 | `posts/` | One JSON per video: TikTok caption, YouTube Shorts title and description, and the narration lines with their start times. |
 | `links.json` | Written by the "Check Zuzu video links" Action. For each video it holds the public direct link (jsDelivr, pinned to a commit) and an alternate link, and whether the file served matches the file in the repo. |
+| `voice/` | Narration: `lines.json` (every spoken line), then the clips, `clips.json` and a log once the "Make Zuzu narration" Action has run (Kokoro-82M, Apache-2.0, free). |
 | `src/` | The code that draws and scores each video (`python3 -I src/vNN.py`, `python3 -I src/vNN.py sheet` for a contact sheet). Needs ffmpeg, OpenCV, numpy, scipy and Pillow. Set `ZUZU_OUT` to choose the output folder. |
 
 | Video | Idea | Ages |

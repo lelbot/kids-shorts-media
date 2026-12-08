@@ -2,9 +2,9 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 
-DUR = 22.4
+DUR = 24.2
 T_CD = [3.2, 4.1, 5.0]; T_BIG, T_SMALL, T_THINK = 6.0, 6.9, 7.8; DOTS = [8.2, 8.8, 9.4]; T_REV = 10.2
-T_SB = [12.6 + k for k in range(5)]; T_FIN = 17.9; T_CTA = 19.6
+T_SB = [14.4 + k for k in range(5)]; T_FIN = 19.7; T_CTA = 21.4
 BOXP = (540, 1080); BSC = 1.4; PSC = 1.3
 SLOTS = [(290 + 135 * k, 1090) for k in range(5)]
 WORDS = ['One', 'Two', 'Three', 'Four', 'Five']
@@ -18,7 +18,7 @@ hills(BG, (196, 208, 246), (176, 188, 236))
 SN = Snow(36, seed=5, col=(235, 242, 255), rmin=3, rmax=7)
 CF = Confetti(80, seed=9, t0=T_FIN)
 VOICE = [(0.3, "Can you guess what's hiding in the box?"), (T_CD[0], "Three..."), (T_CD[1], "Two..."), (T_CD[2], "One!"), (T_BIG, "Is it big?"), (T_SMALL, "Is it small?"),
-         (T_THINK, "Think!"), (T_REV + 0.25, "Surprise! A baby penguin!"), (T_SB[0] - 1.8, "Let's count the snowballs!")] + \
+         (T_THINK, "Think!"), (T_REV + 0.2, "Surprise! A baby penguin!"), (T_REV + 2.35, "Let's count the snowballs!")] + \
         [(T_SB[k] + 0.05, WORDS[k] + ('!' if k == 4 else '')) for k in range(5)] + [(T_CTA, "See you next time!")]
 
 def tf(pts, s, rot): 
@@ -104,7 +104,7 @@ def draw(t):
     if peng:
         u = prog(t, T_REV, 0.7); py = lerp(1000, 640, eob(u)); sc = lerp(0.6, 1.0, eob(u)) * PSC
         if t >= T_REV + 0.9: v = eob(prog(t, T_REV + 0.9, 0.5)); py = lerp(640, 770, v)
-        wv = t * 8 if (t < T_REV + 2.2 or t >= T_FIN) else 0.0
+        wv = t * 8 if (t < T_SB[0] - 0.4 or t >= T_FIN) else 0.0
         penguin(img, 540, py, sc, wv)
     # box
     rot, bs = shake(t)
@@ -136,9 +136,9 @@ def draw(t):
         for k, td in enumerate(DOTS):
             circ(img, 440 + 100 * k, 1240, 26, (200, 190, 240), 8)
             if t >= td: sc2, al = pop(t, td, 0.3); circ(img, 440 + 100 * k, 1240, 22 * sc2, ORG)
-    txt(img, 'Surprise!', 130, 540, 300, t, T_REV + 0.2, T_SB[0] - 1.9, col=GOLD2, stroke=(120, 60, 150), sw=12)
-    txt(img, 'A baby penguin!', 88, 540, 1385, t, T_REV + 0.5, T_SB[0] - 1.9, sw=10)
-    txt(img, "Let's count the\nsnowballs!", 84, 540, 330, t, T_SB[0] - 1.9, T_SB[0] - 0.1, sw=10)
+    txt(img, 'Surprise!', 130, 540, 300, t, T_REV + 0.2, T_REV + 1.9, col=GOLD2, stroke=(120, 60, 150), sw=12)
+    txt(img, 'A baby penguin!', 88, 540, 1385, t, T_REV + 0.6, T_REV + 2.5, sw=10)
+    txt(img, "Let's count the\nsnowballs!", 84, 540, 330, t, T_REV + 2.3, T_SB[0] - 0.1, sw=10)
     cnt = sum(1 for tb in T_SB if t >= tb)
     if 0 < cnt and t < T_FIN: txt(img, WORDS[cnt - 1], 96, 540, 1385, t, T_SB[cnt - 1], stroke=(60, 70, 160), sw=10)
     if T_FIN <= t < T_CTA: txt(img, 'Five snowballs!', 110, 540, 330, t, T_FIN, T_CTA - 0.1, col=GOLD2, stroke=(120, 60, 150), sw=12); txt(img, 'Hooray!', 96, 540, 1385, t, T_FIN + 0.2, T_CTA - 0.1, sw=10)
@@ -165,4 +165,4 @@ def audio():
     return m.b
 
 if __name__ == '__main__':
-    run(globals(), 'v1', 'Zuzu-V01-mystery-box.mp4', [1.5, 3.5, 5.2, 6.4, 7.2, 9.0, 10.5, 11.0, 13.2, 15.5, 18.5, 21.0], DUR, audio)
+    run(globals(), 'v1', 'Zuzu-V01-mystery-box.mp4', [1.5, 3.5, 5.2, 6.4, 7.2, 9.0, 10.6, 11.6, 13.0, 15.0, 17.0, 20.2, 22.8], DUR, audio)
