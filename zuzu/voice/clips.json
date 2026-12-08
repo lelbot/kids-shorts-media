@@ -105,12 +105,10 @@
    "text": "Wobble, wobble, wobble!"
   },
   "zuzu-04-03-alt1": {
-   "peak": 0.308,
    "seconds": 2.1,
    "text": "Wobble. Wobble. Wobble!"
   },
   "zuzu-04-03-alt2": {
-   "peak": 0.309,
    "seconds": 2.1,
    "text": "Wobble, wobble, wobble."
   },
@@ -119,12 +117,10 @@
    "text": "Whoa! It fell."
   },
   "zuzu-04-04-alt1": {
-   "peak": 0.402,
    "seconds": 1.725,
    "text": "Woah! It fell."
   },
   "zuzu-04-04-alt2": {
-   "peak": 0.39,
    "seconds": 1.95,
    "text": "Whoa. It fell."
   },
@@ -137,12 +133,10 @@
    "text": "Plop!"
   },
   "zuzu-04-06-alt1": {
-   "peak": 0.323,
    "seconds": 1.375,
    "text": "Plop."
   },
   "zuzu-04-06-alt2": {
-   "peak": 0.373,
    "seconds": 1.625,
    "text": "Plop plop!"
   },
@@ -167,14 +161,22 @@
    "text": "Red! A red mitten!"
   },
   "zuzu-06-02-alt1": {
-   "peak": 0.318,
    "seconds": 2.0,
    "text": "Red. A red mitten!"
   },
   "zuzu-06-02-alt2": {
-   "peak": 0.301,
    "seconds": 2.025,
    "text": "Red! A red mitten."
+  },
+  "zuzu-06-02-alt3": {
+   "peak": 0.283,
+   "seconds": 2.2,
+   "text": "Red. A red mitten!"
+  },
+  "zuzu-06-02-alt4": {
+   "peak": 0.306,
+   "seconds": 1.85,
+   "text": "Red. A red mitten!"
   },
   "zuzu-06-03": {
    "seconds": 1.875,
@@ -245,14 +247,32 @@
    "text": "Six."
   },
   "zuzu-08-06-alt1": {
-   "peak": 0.404,
    "seconds": 1.45,
    "text": "Six!"
   },
   "zuzu-08-06-alt2": {
-   "peak": 0.409,
    "seconds": 1.4,
    "text": "Six,"
+  },
+  "zuzu-08-06-alt3": {
+   "peak": 0.369,
+   "seconds": 1.55,
+   "text": "Six."
+  },
+  "zuzu-08-06-alt4": {
+   "peak": 0.42,
+   "seconds": 1.225,
+   "text": "Six."
+  },
+  "zuzu-08-06-alt5": {
+   "peak": 0.477,
+   "seconds": 1.475,
+   "text": "...Six!"
+  },
+  "zuzu-08-06-alt6": {
+   "peak": 0.421,
+   "seconds": 1.675,
+   "text": "Six, six."
   },
   "zuzu-08-07": {
    "seconds": 1.425,
