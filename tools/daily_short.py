@@ -17,7 +17,9 @@ Optional environment variables:
     ELEVENLABS_VOICE_ID   use this voice instead of picking a friendly built-in one
     ELEVENLABS_MODEL      auto (default), eleven_multilingual_v2, or eleven_flash_v2_5 (half the credits)
     ELEVENLABS_SPEED      speaking speed, 0.7 to 1.2 (default 0.92, a calm pace for kids)
-    ELEVENLABS_PAID_PLAN  set to 1 to drop the "AI voice by ElevenLabs" credit line (needs a paid plan)
+    ELEVENLABS_PAID_PLAN  1 = the account is on a paid plan (Starter or higher), so no "AI voice by ElevenLabs"
+                          credit line; 0 = keep it. Only used when the key cannot read the plan: a plan the
+                          tool reads itself always wins, and a free plan always keeps the credit line.
     MIN_SECONDS           stretch the end card so videos clear one minute (default 61, 0 turns it off)
 
 Narration is saved in narration/ (so a video can be rebuilt without spending credits again),
@@ -58,6 +60,9 @@ VOICE_PREFERENCE = ["Matilda", "Jessica", "Sarah", "Alice", "Lily", "Laura", "Ra
 FALLBACK_VOICES = [("Rachel", "21m00Tcm4TlvDq8ikWAM"), ("Sarah", "EXAVITQu4vr4xnSDxMaL"),
                    ("George", "JBFqnCBsd6RMkjVDRZzb")]
 GAP_AFTER_NARRATION, QUIZ_PAUSE, GAP_AFTER_ANSWER = 0.7, 5, 0.5
+# Spoken after the quiz answer (one per day, in turn) and over the end card, to reward the guess and invite a replay.
+PRAISE = ["Great job!", "You got it!", "Nice thinking!", "Super smart!", "Well done!"]
+OUTRO_MORE, OUTRO_LAST = "Come back tomorrow and play again!", "Come back soon and play again!"
 
 
 # ---------------------------------------------------------------- small helpers
@@ -299,6 +304,14 @@ def credits_left(key):
         return None, None
 
 
+def is_paid_plan(tier):
+    """True on Starter or any higher plan. A free plan must show the ElevenLabs credit line, so a plan read
+    from the account decides; ELEVENLABS_PAID_PLAN is only used when the key may not read the plan."""
+    if tier:
+        return str(tier).lower() != "free"
+    return os.environ.get("ELEVENLABS_PAID_PLAN", "").strip() == "1"
+
+
 def choose_models(config, left, remaining_chars):
     wanted = os.environ.get("ELEVENLABS_MODEL", "auto").strip() or "auto"
     if wanted != "auto":
@@ -337,13 +350,16 @@ def decide(day, force):
     return todo[0], "next missing day"
 
 
-def narration_parts(info):
+def narration_parts(info, day):
+    """The pieces read aloud: main narration, quiz question, answer with a little praise, and a closing line."""
     question, answer = mv.split_quiz(info["quiz"])
     parts = {"main": f"{info['hook']} {info['voiceover']}".strip()}
     if question:
         parts["q"] = question
     if answer:
-        parts["a"] = answer
+        parts["a"] = f"{answer} {PRAISE[(day - 1) % len(PRAISE)]}"
+    later = [d for d in mv.list_days(SCRIPT) if d > day]
+    parts["outro"] = OUTRO_MORE if later else OUTRO_LAST
     return parts
 
 
@@ -414,6 +430,9 @@ def build_timeline(day, parts, files, alignments, min_seconds):
             content += answer_s
     text, sub = mv.end_card_text(SCRIPT, day)
     end_s = mv.end_card_seconds(content, min_seconds=min_seconds)
+    if "outro" in parts:
+        audio.append(("file", files["outro"]))   # read at the start of the end card
+        end_s = max(end_s, dur["outro"] + 0.8)
     scenes.append(mv.end_scene(text, sub, end_s))
     return scenes, audio, content + end_s, exact
 
@@ -425,9 +444,9 @@ def plan(args):
     run = day is not None
     if run:
         info = mv.read_day(SCRIPT, day)
-        _, cached = load_cache(day, narration_parts(info))
+        _, cached = load_cache(day, narration_parts(info, day))
         have_key = bool(os.environ.get("ELEVENLABS_API_KEY", "").strip())
-        if not have_key and len(cached) < len(narration_parts(info)):
+        if not have_key and len(cached) < len(narration_parts(info, day)):
             run = False
             why = "the ELEVENLABS_API_KEY secret is not set yet"
             annotate("warning", "ElevenLabs key missing",
@@ -447,7 +466,7 @@ def run(args):
         return
     key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
     info = mv.read_day(SCRIPT, day)
-    parts = narration_parts(info)
+    parts = narration_parts(info, day)
     meta, cached = load_cache(day, parts)
     config = read_json(STATE / "config.json", {})
     print(f"Making day {day}: {info['title']} ({why})")
@@ -460,7 +479,7 @@ def run(args):
             raise Fatal("ELEVENLABS_API_KEY is not set, and this day has no saved narration yet.")
         left, tier = credits_left(key)
         remaining_chars = sum(len(t) for d in mv.list_days(SCRIPT) if d not in made_days()
-                              for t in narration_parts(mv.read_day(SCRIPT, d)).values())
+                              for t in narration_parts(mv.read_day(SCRIPT, d), d).values())
         models = choose_models(config, left, remaining_chars)
         speed = float(os.environ.get("ELEVENLABS_SPEED") or "0.92")
         speaker = Speaker(key, speed, candidate_voices(key, config), models)
@@ -488,8 +507,11 @@ def run(args):
 
     files = {n: part_file(day, n) for n in parts}
     alignments = {n: meta.get("parts", {}).get(n, {}).get("alignment") for n in parts}
-    paid_plan = os.environ.get("ELEVENLABS_PAID_PLAN") == "1" or (tier not in (None, "free"))
+    if tier is None and key:
+        _, tier = credits_left(key)
+    paid_plan = is_paid_plan(tier)
     footer = "" if paid_plan else "AI voice by ElevenLabs"
+    print(f"  Plan: {tier or 'not readable with this key'}; credit line: {'none (paid plan)' if paid_plan else footer}")
     min_seconds = float(os.environ.get("MIN_SECONDS") or "61")
     scenes, audio_items, total, exact_timing = build_timeline(day, parts, files, alignments, min_seconds)
     VIDEOS.mkdir(parents=True, exist_ok=True)
@@ -517,6 +539,7 @@ def run(args):
         "voice": {"provider": "ElevenLabs", "name": voice_used[0], "voice_id": voice_used[1],
                   "model_id": voice_used[2]},
         "credit_line": footer,
+        "elevenlabs_plan": tier or ("paid (from ELEVENLABS_PAID_PLAN)" if paid_plan else "unknown"),
     })
     log = [e for e in read_json(STATE / "log.json", []) if e.get("day") != day]
     log.append({"day": day, "date": today_local(), "made_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

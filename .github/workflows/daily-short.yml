@@ -37,7 +37,7 @@ jobs:
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
       ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
       ELEVENLABS_SPEED: ${{ vars.ELEVENLABS_SPEED }}
-      ELEVENLABS_PAID_PLAN: ${{ vars.ELEVENLABS_PAID_PLAN }}
+      ELEVENLABS_PAID_PLAN: ${{ vars.ELEVENLABS_PAID_PLAN || '1' }}   # the account is on Starter
       MIN_SECONDS: ${{ vars.MIN_SECONDS }}
     steps:
       - uses: actions/checkout@v5

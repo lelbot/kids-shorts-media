@@ -44,4 +44,29 @@ assert m["youtube"]["made_for_kids"] is True and m["ai_generated"] is True
 print("  post details ok:", m["youtube"]["title"])
 PY
 done
+echo "== plan: a free plan keeps the credit line, Starter drops it; praise and closing line are read"
+python3 - <<'PY'
+import json, pathlib
+m = json.load(open("posts/day01.json"))
+assert m["credit_line"] == "AI voice by ElevenLabs" and m["elevenlabs_plan"] == "free", m
+n = json.load(open("narration/day01.json"))
+assert n["parts"]["a"]["text"].endswith("Great job!"), n["parts"]["a"]
+assert n["parts"]["outro"]["text"] == "Come back tomorrow and play again!" and pathlib.Path("narration/day01-outro.mp3").exists()
+print("  free plan: credit line kept; praise and closing line read")
+PY
+kill "$stub_pid" 2>/dev/null || true
+port2=$((port + 1))
+STUB_TIER=starter STUB_LOG="$work/stub2.log" python3 "$repo/tests/stub_elevenlabs.py" "$port2" normal &
+stub_pid=$!
+for _ in $(seq 1 20); do
+  curl -sf -H "xi-api-key: test-key" "http://127.0.0.1:$port2/v1/voices" >/dev/null && break
+  sleep 0.5
+done
+ELEVENLABS_API_BASE="http://127.0.0.1:$port2" STUDIO_TODAY=2030-01-03 python3 tools/daily_short.py
+python3 - <<'PY'
+import json
+m = json.load(open("posts/day03.json"))
+assert m["credit_line"] == "" and m["elevenlabs_plan"] == "starter", m
+print("  starter plan: no credit line,", m["video_seconds"], "seconds")
+PY
 echo "Smoke test passed."

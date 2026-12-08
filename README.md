@@ -13,7 +13,7 @@ Public media host for the "Curious Why" kids Shorts. It also makes the videos by
 
 That is all. The first run after the secret exists makes Day 1.
 
-Optional repository variables (same page, "Variables" tab): `ELEVENLABS_VOICE_ID` (use one specific voice), `ELEVENLABS_MODEL` (`eleven_multilingual_v2` or the cheaper `eleven_flash_v2_5`), `ELEVENLABS_SPEED` (0.7 to 1.2, default 0.92), `MIN_SECONDS` (default 61, `0` turns the end-card stretch off), `ELEVENLABS_PAID_PLAN` (`1` removes the "AI voice by ElevenLabs" credit line once you are on a paid plan).
+Optional repository variables (same page, "Variables" tab): `ELEVENLABS_VOICE_ID` (use one specific voice), `ELEVENLABS_MODEL` (`eleven_multilingual_v2` or the cheaper `eleven_flash_v2_5`), `ELEVENLABS_SPEED` (0.7 to 1.2, default 0.92), `MIN_SECONDS` (default 61, `0` turns the end-card stretch off), `ELEVENLABS_PAID_PLAN` (only used if the key cannot read the plan: `1`, the default, means a paid plan and no credit line; `0` keeps the "AI voice by ElevenLabs" line).
 
 ## Run it right now
 
@@ -24,9 +24,8 @@ The workflow makes at most one new day per calendar day, so extra runs are harml
 
 ## Credits and plan notes
 
-- A day costs about 650 to 700 ElevenLabs credits (one per character). All 14 days is roughly 9,000, so the free plan's 10,000 monthly credits only just cover it. When credits are tight the tool switches to the cheaper model on its own and says so in the run log.
-- The free plan is for non-commercial use and requires attribution (the credit line on the end card). To earn money from these channels, use a paid plan and set `ELEVENLABS_PAID_PLAN` to `1`.
-- ElevenLabs sometimes blocks free-plan keys used from cloud servers such as GitHub Actions ("unusual activity"). If the run fails with that message, a paid plan fixes it and nothing else needs to change.
+- The ElevenLabs account is on the **Starter** plan (checked Dec 7, 2026: 39,074 credits this month). Starter allows commercial use and needs no credit line, so videos carry none. The tool reads the plan on every run; if it ever reads a free plan it puts the "AI voice by ElevenLabs" line back on its own.
+- A day costs about 700 to 750 credits (one per character): the narration, the quiz question, the answer with a word of praise, and the closing line. All 14 days is about 9,700 credits, a quarter of the month. If credits ever run short, the tool switches to the cheaper model on its own and says so in the run log.
 - Narration is saved, so remaking a video never spends credits again.
 
 ## Files
