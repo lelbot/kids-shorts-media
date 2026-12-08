@@ -73,7 +73,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-11-03  expected: 'Yes! The square!'  heard: 'Yes, the square.'
 1.00  zuzu-11-04  expected: 'One more! Which one is different?'  heard: 'One more which one is different'
 1.00  zuzu-11-05  expected: 'Yes! The little star! Great looking!'  heard: 'Yes, the little star, great looking.'
-1.00  zuzu-12-00  expected: "Let's dance with Zuzu!"  heard: "Let's dance with Zuzu."
+0.75  zuzu-12-00  expected: "Let's dance with Rayzie!"  heard: "Let's dance with Razi."
 1.00  zuzu-12-01  expected: 'Dance, dance, dance!'  heard: 'Dance, dance, dance.'
 1.00  zuzu-12-02  expected: 'Freeze!'  heard: 'Freeze.'
 1.00  zuzu-12-03  expected: 'Dance again! Wiggle, wiggle, wiggle!'  heard: 'Dance again, wiggle, wiggle, wiggle.'
@@ -97,4 +97,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 0.50  zuzu-08-06-alt6  expected: 'Six, six.'  heard: 'Zika 6.'
 1.00  zuzu-06-02-alt3  expected: 'Red. A red mitten!'  heard: 'Red a red mitten.'
 0.57  zuzu-06-02-alt4  expected: 'Red. A red mitten!'  heard: 'Red a Redmond'
-mean 0.843, below 0.8: 21
+0.75  zuzu-12-00-alt1  expected: "Let's dance with Rayzie!"  heard: "Let's dance with Razi."
+0.75  zuzu-12-00-alt2  expected: "Let's dance with Rayzie!"  heard: "Let's dance with Razi."
+mean 0.839, below 0.8: 24

@@ -6,6 +6,7 @@
   "zuzu-06-02",
   "zuzu-08-06",
   "zuzu-09-04",
+  "zuzu-12-00",
   "zuzu-04-03-alt1",
   "zuzu-04-03-alt2",
   "zuzu-04-04-alt1",
@@ -20,7 +21,9 @@
   "zuzu-08-06-alt4",
   "zuzu-08-06-alt5",
   "zuzu-08-06-alt6",
-  "zuzu-06-02-alt4"
+  "zuzu-06-02-alt4",
+  "zuzu-12-00-alt1",
+  "zuzu-12-00-alt2"
  ],
  "clips": {
   "zuzu-01-00": {
@@ -474,9 +477,19 @@
    "score": 1.0
   },
   "zuzu-12-00": {
-   "expected": "Let's dance with Zuzu!",
-   "heard": "Let's dance with Zuzu.",
-   "score": 1.0
+   "expected": "Let's dance with Rayzie!",
+   "heard": "Let's dance with Razi.",
+   "score": 0.75
+  },
+  "zuzu-12-00-alt1": {
+   "expected": "Let's dance with Rayzie!",
+   "heard": "Let's dance with Razi.",
+   "score": 0.75
+  },
+  "zuzu-12-00-alt2": {
+   "expected": "Let's dance with Rayzie!",
+   "heard": "Let's dance with Razi.",
+   "score": 0.75
   },
   "zuzu-12-01": {
    "expected": "Dance, dance, dance!",
@@ -514,6 +527,6 @@
    "score": 1.0
   }
  },
- "mean_score": 0.843,
+ "mean_score": 0.839,
  "model": "faster-whisper base.en"
 }

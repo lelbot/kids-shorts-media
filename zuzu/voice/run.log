@@ -53,7 +53,7 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
   warnings.warn(
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 23.3 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 48.3 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 [38;5;2m✔ Download and installation successful[0m
@@ -65,10 +65,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   WeightNorm.apply(module, name, dim)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
   warnings.warn(
-zuzu-08-06-alt3   1.55s  Six.
-zuzu-08-06-alt4   1.23s  Six.
-zuzu-08-06-alt5   1.48s  ...Six!
-zuzu-08-06-alt6   1.68s  Six, six.
-zuzu-06-02-alt3   2.20s  Red. A red mitten!
-zuzu-06-02-alt4   1.85s  Red. A red mitten!
-98 clips, 0 failed, 5s
+zuzu-12-00   2.05s  Let's dance with Rayzie!
+zuzu-12-00-alt1   2.05s  Let's dance with Rayzie!
+zuzu-12-00-alt2   2.05s  Let's dance with Rayzie!
+100 clips, 0 failed, 2s
