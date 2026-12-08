@@ -1,0 +1,150 @@
+Unpacking libvorbisenc2:amd64 (1.3.7-3build2) ...
+Selecting previously unselected package libsndfile1:amd64.
+Preparing to unpack .../06-libsndfile1_1.2.2-4ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
+Selecting previously unselected package libpulse0:amd64.
+Preparing to unpack .../07-libpulse0_1%3a17.0+dfsg1-2ubuntu4_amd64v3.deb ...
+Unpacking libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+Selecting previously unselected package libpcaudio0:amd64.
+Preparing to unpack .../08-libpcaudio0_1.3-1build1_amd64v3.deb ...
+Unpacking libpcaudio0:amd64 (1.3-1build1) ...
+Selecting previously unselected package libsonic0:amd64.
+Preparing to unpack .../09-libsonic0_0.2.0-13build2_amd64v3.deb ...
+Unpacking libsonic0:amd64 (0.2.0-13build2) ...
+Selecting previously unselected package espeak-ng-data:amd64.
+Preparing to unpack .../10-espeak-ng-data_1.52.0+dfsg-5build1_amd64v3.deb ...
+Unpacking espeak-ng-data:amd64 (1.52.0+dfsg-5build1) ...
+Selecting previously unselected package libespeak-ng1:amd64.
+Preparing to unpack .../11-libespeak-ng1_1.52.0+dfsg-5build1_amd64v3.deb ...
+Unpacking libespeak-ng1:amd64 (1.52.0+dfsg-5build1) ...
+Selecting previously unselected package espeak-ng.
+Preparing to unpack .../12-espeak-ng_1.52.0+dfsg-5build1_amd64v3.deb ...
+Unpacking espeak-ng (1.52.0+dfsg-5build1) ...
+Setting up libmpg123-0t64:amd64 (1.33.3-2) ...
+Setting up libopus0:amd64 (1.6.1-1) ...
+Setting up libflac14:amd64 (1.5.0+ds-5) ...
+Setting up libsonic0:amd64 (0.2.0-13build2) ...
+Setting up libasyncns0:amd64 (0.8-7) ...
+Setting up libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+Setting up espeak-ng-data:amd64 (1.52.0+dfsg-5build1) ...
+Setting up libvorbisenc2:amd64 (1.3.7-3build2) ...
+Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
+Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+Setting up libpcaudio0:amd64 (1.3-1build1) ...
+Setting up libespeak-ng1:amd64 (1.52.0+dfsg-5build1) ...
+Setting up espeak-ng (1.52.0+dfsg-5build1) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 217.1 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+zuzu-01-00   2.38s  Can you guess what's hiding in the box?
+zuzu-01-01   1.40s  Three.
+zuzu-01-02   1.32s  Two.
+zuzu-01-03   1.35s  One!
+zuzu-01-04   1.57s  Is it big?
+zuzu-01-05   1.60s  Is it small?
+zuzu-01-06   1.35s  Think!
+zuzu-01-07   2.40s  Surprise! A baby penguin!
+zuzu-01-08   2.00s  Let's count the snowballs!
+zuzu-01-09   1.30s  One.
+zuzu-01-10   1.32s  Two.
+zuzu-01-11   1.40s  Three.
+zuzu-01-12   1.35s  Four.
+zuzu-01-13   1.45s  Five!
+zuzu-01-14   1.80s  See you next time!
+zuzu-03-00   2.65s  Let's build a snowman out of paper!
+zuzu-03-01   5.00s  First, you need three white circles. A big one, a middle one, and a small one.
+zuzu-03-02   3.50s  Ask a grown-up to help with the scissors and the glue.
+zuzu-03-03   4.83s  Stack the circles, big on the bottom, small on top, and glue them in place.
+zuzu-03-04   4.75s  Now add a bright paper scarf, a carrot nose, and three round buttons.
+zuzu-03-05   2.67s  Ta-da! Our paper snowman is done!
+zuzu-03-06   2.38s  Ask a grown-up to help you try it!
+zuzu-04-00   2.33s  Our toy elf did WHAT last night?
+zuzu-04-01   4.03s  Look! He stacked all the cereal boxes into a giant tower!
+zuzu-04-02   2.45s  Uh-oh. The tower is wobbling.
+zuzu-04-03   2.02s  Wobble, wobble, wobble!
+zuzu-04-04   1.73s  Whoa! It fell.
+zuzu-04-05   2.58s  right onto a soft pile of pillows.
+zuzu-04-06   1.35s  Plop!
+zuzu-04-07   2.58s  Hee hee! Everyone is laughing.
+zuzu-04-08   3.60s  What would your elf do? Tell a grown-up your silly idea!
+zuzu-06-00   2.10s  Let's go on a color hunt!
+zuzu-06-01   1.90s  I see something red!
+zuzu-06-02   2.00s  Red! A red mitten!
+zuzu-06-03   1.88s  I see something blue!
+zuzu-06-04   2.00s  Blue! A blue hat!
+zuzu-06-05   2.00s  I see something yellow!
+zuzu-06-06   2.00s  Yellow! That's me!
+zuzu-06-07   2.88s  Go on your own color hunt with a grown-up!
+zuzu-07-00   2.38s  Three shapes, three snowflakes!
+zuzu-07-01   2.85s  A circle! It goes round and round.
+zuzu-07-02   2.73s  A square! Four sides, all the same.
+zuzu-07-03   3.40s  A triangle! Three sides and three corners.
+zuzu-07-04   2.98s  Circle, square, triangle. Great shapes!
+zuzu-08-00   2.52s  Let's count ten twinkly stars!
+zuzu-08-01   1.30s  One.
+zuzu-08-02   1.32s  Two.
+zuzu-08-03   1.40s  Three.
+zuzu-08-04   1.35s  Four.
+zuzu-08-05   1.45s  Five!
+zuzu-08-06   1.45s  Six.
+zuzu-08-07   1.43s  Seven.
+zuzu-08-08   1.35s  Eight.
+zuzu-08-09   1.40s  Nine.
+zuzu-08-10   1.40s  Ten!
+zuzu-08-11   2.42s  Ten twinkly stars! Hooray!
+zuzu-08-12   2.27s  Count them again with a grown-up!
+zuzu-09-00   3.08s  Let's make a paper snowflake in three steps!
+zuzu-09-01   4.97s  Step one. Fold a paper circle in half, then in half again, and once more.
+zuzu-09-02   4.38s  Step two. Ask a grown-up to cut small shapes along the edges.
+zuzu-09-03   2.67s  Step three. Unfold it slowly.
+zuzu-09-04   2.33s  Ta-da! A paper snowflake!
+zuzu-09-05   2.38s  Ask a grown-up to help you try it!
+zuzu-10-00   2.62s  Why can you see your breath on a cold day?
+zuzu-10-01   4.03s  Your breath is warm, and it has water in it that you can't see.
+zuzu-10-02   4.10s  When it meets cold air, the water turns into tiny drops.
+zuzu-10-03   2.85s  Lots of tiny drops make a little cloud!
+zuzu-10-04   4.62s  That cloud is your breath. Try it outside on a cold day with a grown-up!
+zuzu-11-00   2.40s  Which one is different? Think!
+zuzu-11-01   1.98s  Yes! The red one!
+zuzu-11-02   2.40s  Which one is different? Think!
+zuzu-11-03   1.80s  Yes! The square!
+zuzu-11-04   2.42s  One more! Which one is different?
+zuzu-11-05   2.75s  Yes! The little star! Great looking!
+zuzu-12-00   2.05s  Let's dance with Zuzu!
+zuzu-12-01   2.00s  Dance, dance, dance!
+zuzu-12-02   1.55s  Freeze!
+zuzu-12-03   2.85s  Dance again! Wiggle, wiggle, wiggle!
+zuzu-12-04   1.55s  Freeze!
+zuzu-12-05   3.12s  One more time! Spin, spin, spin!
+zuzu-12-06   1.55s  Freeze!
+zuzu-12-07   1.80s  Great dancing!
+82 clips, 0 failed, 96s
