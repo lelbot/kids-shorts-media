@@ -1,0 +1,76 @@
+{
+  "id": "zuzu-08",
+  "video": "zuzu/videos/zuzu-08-count-to-ten.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 25.0,
+  "ages": "2-5",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Count to ten with Zuzu and the twinkly stars. #counting #toddlerlearning #kidsvideos",
+    "title": "Count to ten with Zuzu and the twinkly stars.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Count to Ten with Twinkly Stars | Counting for Toddlers",
+    "description": "Count to ten with Zuzu and ten twinkly stars. A short counting video for ages 2 to 5.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's count ten twinkly stars!"
+    ],
+    [
+      4.25,
+      "One"
+    ],
+    [
+      5.6,
+      "Two"
+    ],
+    [
+      6.95,
+      "Three"
+    ],
+    [
+      8.3,
+      "Four"
+    ],
+    [
+      9.65,
+      "Five!"
+    ],
+    [
+      11.0,
+      "Six"
+    ],
+    [
+      12.35,
+      "Seven"
+    ],
+    [
+      13.7,
+      "Eight"
+    ],
+    [
+      15.05,
+      "Nine"
+    ],
+    [
+      16.4,
+      "Ten!"
+    ],
+    [
+      17.95,
+      "Ten twinkly stars! Hooray!"
+    ],
+    [
+      21.8,
+      "Count them again with a grown-up!"
+    ]
+  ]
+}

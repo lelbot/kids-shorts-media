@@ -1,0 +1,44 @@
+{
+  "id": "zuzu-10",
+  "video": "zuzu/videos/zuzu-10-see-your-breath.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 30.4,
+  "ages": "6-10",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Why can you see your breath when it's cold? Tiny winter science for ages 6 to 10. #kidsscience #winterscience #stem",
+    "title": "Why can you see your breath when it's cold? Tiny winter science for ages 6 to 10.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Why Can You See Your Breath When It's Cold? | Science for Kids",
+    "description": "Why can you see your breath on a cold day? Zuzu shows how warm breath meets cold air and makes a tiny cloud. Winter science for ages 6 to 10. Try it outside with a grown-up.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Why can you see your breath on a cold day?"
+    ],
+    [
+      8.4,
+      "Your breath is warm, and it has water in it that you can't see."
+    ],
+    [
+      14.2,
+      "When it meets cold air, the water turns into tiny drops."
+    ],
+    [
+      18.6,
+      "Lots of tiny drops make a little cloud!"
+    ],
+    [
+      24.6,
+      "That cloud is your breath. Try it outside on a cold day with a grown-up!"
+    ]
+  ]
+}

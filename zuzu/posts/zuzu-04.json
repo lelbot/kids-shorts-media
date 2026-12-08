@@ -1,0 +1,60 @@
+{
+  "id": "zuzu-04",
+  "video": "zuzu/videos/zuzu-04-toy-elf.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 25.4,
+  "ages": "4-9",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Silly elf ideas for the holidays. #elfideas #christmastraditions #kidscartoon",
+    "title": "Silly elf ideas for the holidays.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Our Toy Elf Stacked the Cereal Boxes! | Funny Cartoon for Kids",
+    "description": "Our toy elf stacked all the cereal boxes into a giant tower! Watch it wobble and land on a soft pile of pillows. A silly holiday cartoon for ages 4 to 9.",
+    "categoryId": "24",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Our toy elf did WHAT last night?"
+    ],
+    [
+      3.7,
+      "Look! He stacked all the cereal boxes into a giant tower!"
+    ],
+    [
+      7.8,
+      "Uh-oh. The tower is wobbling."
+    ],
+    [
+      9.9,
+      "Wobble, wobble, wobble!"
+    ],
+    [
+      11.9,
+      "Whoa! It fell..."
+    ],
+    [
+      13.2,
+      "right onto a soft pile of pillows."
+    ],
+    [
+      15.05,
+      "Plop!"
+    ],
+    [
+      15.9,
+      "Hee hee! Everyone is laughing."
+    ],
+    [
+      18.7,
+      "What would your elf do? Tell a grown-up your silly idea!"
+    ]
+  ]
+}

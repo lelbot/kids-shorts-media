@@ -1,9 +1,17 @@
-import sys
-sys.path.insert(0, '/home/claude/zuzu')
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 
 DUR = 31.0
 S1, S2, S3, S4, DN, EN = 3.6, 9.6, 14.0, 19.5, 25.0, 28.0
+# Narration cues for the optional voice track: (start second, line). Lines match voiceover-pack v3-01 to v3-07.
+VOICE = [(0.3, "Let's build a snowman out of paper!"),
+         (S1 + 0.1, "First, you need three white circles. A big one, a middle one, and a small one."),
+         (S2 + 0.1, "Ask a grown-up to help with the scissors and the glue."),
+         (S3 + 0.1, "Stack the circles, big on the bottom, small on top, and glue them in place."),
+         (S4 + 0.1, "Now add a bright paper scarf, a carrot nose, and three round buttons."),
+         (DN + 0.1, "Ta-da! Our paper snowman is done!"),
+         (EN + 0.1, "Ask a grown-up to help you try it!")]
 NAVY = (34, 52, 120); BLUE = (52, 96, 214); RED = (226, 62, 76); ORG = (255, 150, 40); STEEL = (206, 216, 234)
 BG = vgrad((166, 207, 245), (210, 228, 252))
 

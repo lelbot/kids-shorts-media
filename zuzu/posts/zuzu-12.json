@@ -1,0 +1,56 @@
+{
+  "id": "zuzu-12",
+  "video": "zuzu/videos/zuzu-12-freeze-dance.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 26.3,
+  "ages": "2-7",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Freeze dance! Wiggle and spin with Zuzu. #freezedance #kidsdance #toddleractivities",
+    "title": "Freeze dance! Wiggle and spin with Zuzu.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Freeze Dance for Kids | Dance and Freeze with Zuzu",
+    "description": "Dance with Zuzu, then freeze when the music stops! Clear a safe space first. A short freeze dance for ages 2 to 7.",
+    "categoryId": "24",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's dance with Zuzu!"
+    ],
+    [
+      3.7,
+      "Dance, dance, dance!"
+    ],
+    [
+      7.76,
+      "Freeze!"
+    ],
+    [
+      10.01,
+      "Dance again! Wiggle, wiggle, wiggle!"
+    ],
+    [
+      14.08,
+      "Freeze!"
+    ],
+    [
+      16.33,
+      "One more time! Spin, spin, spin!"
+    ],
+    [
+      20.39,
+      "Freeze!"
+    ],
+    [
+      22.74,
+      "Great dancing!"
+    ]
+  ]
+}

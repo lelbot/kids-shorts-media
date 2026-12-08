@@ -10,7 +10,7 @@ SH = 4
 K = 1 << SH
 AA = cv2.LINE_AA
 FD = '/usr/share/fonts/truetype/google-fonts/'
-OUT = '/home/claude/out'
+OUT = os.environ.get('ZUZU_OUT', '/home/claude/out')
 
 # ---------------------------------------------------------------- primitives
 def P(x, y): return (int(round(x * K)), int(round(y * K)))
@@ -297,14 +297,14 @@ def boing(a=0.4):
 def wobble(d=1.2, a=0.18):
     t = tarr(d); return a * np.sin(2 * np.pi * 110 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 6 * t)) * np.sin(np.pi * np.minimum(t / d, 1))
 
-def music(dur, bpm=108, seed=3, gain=1.0, start=0.0, density=0.6):
+def music(dur, bpm=108, seed=3, gain=1.0, start=0.0, density=0.6, order=(0, 1, 2, 3)):
     rnd = random.Random(seed); beat = 60.0 / bpm; m = Mix(dur)
     chords = [(36, [64, 67, 72], [60, 64, 67]), (31, [62, 67, 74], [59, 62, 67]),
               (33, [64, 69, 72], [57, 60, 64]), (29, [69, 72, 76], [57, 60, 65])]
     sc = [67, 69, 72, 74, 76, 79, 81, 84]
     prev = 76
     for b in range(int((dur - start) / (4 * beat)) + 2):
-        root, tg, pd = chords[b % 4]; t0 = start + b * 4 * beat
+        root, tg, pd = chords[order[b % 4]]; t0 = start + b * 4 * beat
         for n in pd: m.add(padn(midif(n), 4 * beat * 0.98), t0, 0.07 * gain)
         m.add(bass(midif(root + 12)), t0, 0.26 * gain); m.add(bass(midif(root + 12)), t0 + 2 * beat, 0.18 * gain)
         for s in range(8):

@@ -1,0 +1,52 @@
+{
+  "id": "zuzu-03",
+  "video": "zuzu/videos/zuzu-03-paper-snowman.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 31.0,
+  "ages": "5-10",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Easy paper snowman for kids 5 to 10. Grown-ups handle the scissors. #kidscrafts #paperCraft #winter",
+    "title": "Easy paper snowman for kids 5 to 10. Grown-ups handle the scissors.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Paper Snowman Craft for Kids | Easy Winter Craft with Zuzu",
+    "description": "Zuzu shows how to build a paper snowman from three white circles, a scarf, a nose and buttons. Ask a grown-up to help with the scissors and the glue. An easy winter craft for ages 5 to 10.",
+    "categoryId": "26",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's build a snowman out of paper!"
+    ],
+    [
+      3.7,
+      "First, you need three white circles. A big one, a middle one, and a small one."
+    ],
+    [
+      9.7,
+      "Ask a grown-up to help with the scissors and the glue."
+    ],
+    [
+      14.1,
+      "Stack the circles, big on the bottom, small on top, and glue them in place."
+    ],
+    [
+      19.6,
+      "Now add a bright paper scarf, a carrot nose, and three round buttons."
+    ],
+    [
+      25.1,
+      "Ta-da! Our paper snowman is done!"
+    ],
+    [
+      28.1,
+      "Ask a grown-up to help you try it!"
+    ]
+  ]
+}

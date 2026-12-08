@@ -1,0 +1,48 @@
+{
+  "id": "zuzu-09",
+  "video": "zuzu/videos/zuzu-09-paper-snowflake.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 32.6,
+  "ages": "5-10",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Paper snowflake craft for kids 5 to 10. Grown-ups handle the scissors. #kidscrafts #papersnowflake #winter",
+    "title": "Paper snowflake craft for kids 5 to 10. Grown-ups handle the scissors.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Paper Snowflake Craft for Kids | Fold, Cut, Unfold",
+    "description": "Make a paper snowflake in three steps: fold, cut and unfold. Ask a grown-up to handle the scissors. An easy winter craft for ages 5 to 10.",
+    "categoryId": "26",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's make a paper snowflake in three steps!"
+    ],
+    [
+      3.7,
+      "Step one. Fold a paper circle in half, then in half again, and once more."
+    ],
+    [
+      12.3,
+      "Step two. Ask a grown-up to cut small shapes along the edges."
+    ],
+    [
+      20.7,
+      "Step three. Unfold it slowly..."
+    ],
+    [
+      26.3,
+      "Ta-da! A paper snowflake!"
+    ],
+    [
+      29.1,
+      "Ask a grown-up to help you try it!"
+    ]
+  ]
+}

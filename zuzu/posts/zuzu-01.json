@@ -1,0 +1,84 @@
+{
+  "id": "zuzu-01",
+  "video": "zuzu/videos/zuzu-01-mystery-box.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 22.4,
+  "ages": "2-5",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Can you guess what was in the box? Counting fun for little ones. #kidsvideos #counting #toddlerlearning",
+    "title": "Can you guess what was in the box? Counting fun for little ones.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "What's in the Box? Counting Game for Kids with Zuzu",
+    "description": "Can you guess what's hiding in the box? Zuzu the little star counts snowballs from 1 to 5 with a surprise guest. A short counting game for ages 2 to 5.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Can you guess what's hiding in the box?"
+    ],
+    [
+      3.2,
+      "Three..."
+    ],
+    [
+      4.1,
+      "Two..."
+    ],
+    [
+      5.0,
+      "One!"
+    ],
+    [
+      6.0,
+      "Is it big?"
+    ],
+    [
+      6.9,
+      "Is it small?"
+    ],
+    [
+      7.8,
+      "Think!"
+    ],
+    [
+      10.45,
+      "Surprise! A baby penguin!"
+    ],
+    [
+      10.8,
+      "Let's count the snowballs!"
+    ],
+    [
+      12.65,
+      "One"
+    ],
+    [
+      13.65,
+      "Two"
+    ],
+    [
+      14.65,
+      "Three"
+    ],
+    [
+      15.65,
+      "Four"
+    ],
+    [
+      16.65,
+      "Five!"
+    ],
+    [
+      19.6,
+      "See you next time!"
+    ]
+  ]
+}

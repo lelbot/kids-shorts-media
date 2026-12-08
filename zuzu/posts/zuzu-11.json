@@ -1,0 +1,48 @@
+{
+  "id": "zuzu-11",
+  "video": "zuzu/videos/zuzu-11-find-the-different-one.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 25.6,
+  "ages": "3-6",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Which one is different? A fun looking game for ages 3 to 6. #kidsgames #toddlerlearning #brainbreak",
+    "title": "Which one is different? A fun looking game for ages 3 to 6.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Which One Is Different? | Looking Game for Kids",
+    "description": "Look closely, think, and spot the odd one out in three quick rounds. A looking game for ages 3 to 6.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Which one is different? Think!"
+    ],
+    [
+      7.7,
+      "Yes! The red one!"
+    ],
+    [
+      10.0,
+      "Which one is different? Think!"
+    ],
+    [
+      14.2,
+      "Yes! The square!"
+    ],
+    [
+      16.5,
+      "One more! Which one is different?"
+    ],
+    [
+      20.7,
+      "Yes! The little star! Great looking!"
+    ]
+  ]
+}

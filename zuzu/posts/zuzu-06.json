@@ -1,0 +1,56 @@
+{
+  "id": "zuzu-06",
+  "video": "zuzu/videos/zuzu-06-color-hunt.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 22.0,
+  "ages": "2-5",
+  "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code; no voice yet",
+  "tiktok": {
+    "caption": "Color hunt time! Red, blue and yellow for little learners. #colorsforkids #toddlerlearning #kidsvideos",
+    "title": "Color hunt time! Red, blue and yellow for little learners.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Color Hunt for Kids | Red, Blue and Yellow with Zuzu",
+    "description": "Zuzu goes on a color hunt and finds something red, something blue and something yellow. A short color game for ages 2 to 5. Try your own color hunt with a grown-up.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's go on a color hunt!"
+    ],
+    [
+      3.7,
+      "I see something red!"
+    ],
+    [
+      5.0,
+      "Red! A red mitten!"
+    ],
+    [
+      8.7,
+      "I see something blue!"
+    ],
+    [
+      10.0,
+      "Blue! A blue hat!"
+    ],
+    [
+      13.7,
+      "I see something yellow!"
+    ],
+    [
+      15.1,
+      "Yellow! That's me!"
+    ],
+    [
+      19.0,
+      "Go on your own color hunt with a grown-up!"
+    ]
+  ]
+}
