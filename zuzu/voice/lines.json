@@ -366,5 +366,35 @@
  {
   "file": "zuzu-08-06-alt2",
   "text": "Six,"
+ },
+ {
+  "file": "zuzu-08-06-alt3",
+  "text": "Six.",
+  "speed": 0.85
+ },
+ {
+  "file": "zuzu-08-06-alt4",
+  "text": "Six.",
+  "speed": 1.1
+ },
+ {
+  "file": "zuzu-08-06-alt5",
+  "text": "...Six!",
+  "speed": 0.95
+ },
+ {
+  "file": "zuzu-08-06-alt6",
+  "text": "Six, six.",
+  "speed": 0.95
+ },
+ {
+  "file": "zuzu-06-02-alt3",
+  "text": "Red. A red mitten!",
+  "speed": 0.85
+ },
+ {
+  "file": "zuzu-06-02-alt4",
+  "text": "Red. A red mitten!",
+  "speed": 1.05
  }
 ]

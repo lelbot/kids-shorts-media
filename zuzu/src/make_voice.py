@@ -34,7 +34,7 @@ def main():
             continue
         try:
             parts = []
-            for r in pipe(ln["text"], voice=VOICE, speed=SPEED):
+            for r in pipe(ln["text"], voice=ln.get("voice", VOICE), speed=ln.get("speed", SPEED)):
                 audio = r.audio if hasattr(r, "audio") else r[2]
                 if audio is not None:
                     parts.append(to_numpy(audio).astype(np.float32).reshape(-1))
