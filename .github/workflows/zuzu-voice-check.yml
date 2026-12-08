@@ -1,0 +1,34 @@
+name: Check Zuzu narration
+on:
+  push:
+    paths:
+      - "zuzu/src/check_voice.py"
+      - ".github/workflows/zuzu-voice-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zuzu-voice-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install the speech recogniser
+        shell: bash
+        run: |
+          mkdir -p zuzu/voice
+          python -m pip install -q faster-whisper 2>&1 | tail -n 20 | tee zuzu/voice/check.log
+      - name: Listen to the clips
+        shell: bash
+        run: |
+          set -o pipefail
+          python zuzu/src/check_voice.py 2>&1 | tee -a zuzu/voice/check.log
+      - name: Save the results and the log
+        if: always()
+        run: tools/commit_and_push.sh "Record the narration check" zuzu/voice/check.json zuzu/voice/check.log
