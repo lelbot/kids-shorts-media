@@ -24,6 +24,6 @@ Everything is original: the character, the drawing code, the music and the sound
 | 11 | Find the different one | 3-6 |
 | 12 | Freeze dance | 2-7 |
 
-The videos have music and sound effects and big on-screen text. The narration lines in `posts/*.json` are for an optional voice track.
+Each video has original music, sound effects, big on-screen text and a narrator voice (AI-generated with Kokoro-82M, Apache-2.0 licence, free to use commercially). The narration lines and their start times are in `posts/*.json`; `src/add_voice.py` mixes them in. The versions without a voice are still in the history at commit 931438a (video 1 at 8078227).
 
 Nothing in this folder is posted by itself. Posts are queued in Buffer only after the channel owner approves them.

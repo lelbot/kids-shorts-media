@@ -5,7 +5,7 @@
   "seconds": 24.2,
   "ages": "2-5",
   "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
-  "audio": "original music and sound effects made in code; no voice yet",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
   "tiktok": {
     "caption": "Can you guess what was in the box? Counting fun for little ones. #kidsvideos #counting #toddlerlearning",
     "title": "Can you guess what was in the box? Counting fun for little ones.",

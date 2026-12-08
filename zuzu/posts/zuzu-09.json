@@ -5,7 +5,7 @@
   "seconds": 32.6,
   "ages": "5-10",
   "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
-  "audio": "original music and sound effects made in code; no voice yet",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
   "tiktok": {
     "caption": "Paper snowflake craft for kids 5 to 10. Grown-ups handle the scissors. #kidscrafts #papersnowflake #winter",
     "title": "Paper snowflake craft for kids 5 to 10. Grown-ups handle the scissors.",

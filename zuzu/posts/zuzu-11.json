@@ -5,7 +5,7 @@
   "seconds": 25.6,
   "ages": "3-6",
   "status": "Draft: waiting on user approval. Not scheduled or posted anywhere.",
-  "audio": "original music and sound effects made in code; no voice yet",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
   "tiktok": {
     "caption": "Which one is different? A fun looking game for ages 3 to 6. #kidsgames #toddlerlearning #brainbreak",
     "title": "Which one is different? A fun looking game for ages 3 to 6.",
