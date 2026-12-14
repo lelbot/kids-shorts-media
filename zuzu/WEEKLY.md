@@ -21,20 +21,23 @@ The scheduled task "Rayzie weekly videos" follows this file. Do the steps in ord
 - Any other scheduled task (Curious Why, Robinhood, Morning brief, Heartbeat, AI Scout). Do not write to memory.
 - Rayzie posts must not be scheduled at 4:30 PM or 6:00 PM Central (Curious Why's slots).
 
-## 1. Check the tools
+## 1. Get the repo and check the tools
+
+A fresh session has no clone yet: call `add_repo` (owner `lelbot`, repo `kids-shorts-media`, access `push`), run the clone command it returns, then call `register_repo_root`. Work inside that clone. If the tools are deferred, load them with ToolSearch first: `mcp__claude-code-remote__add_repo`, `mcp__claude-code-remote__register_repo_root`, `mcp__Buffer__get_account`, `mcp__Buffer__list_posts`, `mcp__Buffer__create_post`.
 
 ```
 git pull --rebase
 python3 -I -c "import cv2, numpy, scipy, PIL"; ffmpeg -version | head -1; gh auth status
 ```
 
-No package installs work in the sandbox. If a tool is missing, stop and say which. Buffer: `get_account` must answer and show the organization above.
+No package installs work in the sandbox. If a tool is missing, stop and say which. Buffer: `get_account` must answer and show the organization above. If a push or `gh` call fails with a connection or proxy error, read `~/.ccr/README.md`; `git -c push.negotiate=true push origin HEAD:main` is the form that worked.
 
 ## 2. Count the queue
 
-`list_posts` for the TikTok channel (status scheduled) and for the whole organization. Let `free = cap - scheduled posts in the organization`.
-Find the last Rayzie post date; new posts continue the day after it at 7 PM Central. Never schedule in the past.
-Make `max(7, free)` videos only if they will be used within about 10 days; otherwise make exactly `free` (at least 1). Spare finished videos are kept, not posted early.
+`list_posts` (status scheduled) for the whole organization. Let `free = cap - scheduled posts in the organization` (Curious Why's posts count too).
+A Rayzie post is one whose video link contains `/zuzu/videos/`. Find the last Rayzie post date. New posts continue the day after it at 7 PM Central, but never in the past (today only if 7 PM Central is still at least 30 minutes away, otherwise tomorrow). If a day before that last post has no Rayzie post, fill that gap first.
+First schedule any finished video whose manifest still says "Ready in reserve" (oldest first). Then make as many new videos as still fit under `free`, at most 7. If `free` is 0, make nothing and report that the queue is full.
+Why this works: a run early on Sunday finds 3 or 4 posts left and `free` of 6 or 7, so the queue is full again for about 10 days, and a failed run still leaves 3 days of posts.
 
 ## 3. Write the specs
 
@@ -86,7 +89,7 @@ Fix any layout problem in the spec (or the engine) and look again before renderi
 
 The push starts the Action "Make Zuzu narration" (Kokoro voice, then a speech check). Wait for it:
 `gh run list --repo lelbot/kids-shorts-media --workflow "Make Zuzu narration" --limit 1 --json databaseId,status,conclusion`, repeat every minute (it takes 5 to 15 minutes), then `git pull --rebase`.
-If a clip in `zuzu/voice/check.json` scores under 0.8 and the heard text really differs (a heard "Razi" for Rayzie is expected), add an alternative take to `lines.json` (`NN-II-alt1` with a different `say` or `speed`) and name it in `zuzu/voice/pick.json`; push and wait again.
+If a clip in `zuzu/voice/check.json` scores under 0.8 and the heard text really differs (a heard "Razi", "Razy" or "Raisie" for Rayzie, or "Tada" for "Ta-da", is expected), fix it: either add an alternative take to `lines.json` (`NN-II-alt1` with a different `say` or `speed`) and name it in `zuzu/voice/pick.json`, or reword the line in the spec/engine and run `episode.py NN prep` again (it removes the stale clip). Lone one-word cues such as "In." are often misheard (as "Zen"), so write cues as at least two words. Push and wait again.
 
 ## 5. Mix and check
 
@@ -116,6 +119,6 @@ Videos that did not fit under the cap stay finished and unscheduled; the next ru
 
 ## 8. Record and report
 
-- Set `status` in each new `zuzu/posts/zuzu-NN.json` to `Scheduled in Buffer for <date>, 7 PM Central`, and add rows for the new videos to the table in `zuzu/README.md`. Commit and push.
-- Project "TikTok/youtube": `project_read` `claude/zuzu-queue-status.md`, update it (schedule, what is finished but unscheduled, next run date, open problems) and `project_write` the whole new text back.
-- Final message, short: what was made and when each posts, how many scheduled, what is spare, and anything that failed. Always add that the audio was checked by software only and a person should listen to each new video once.
+- Set `status` in each scheduled `zuzu/posts/zuzu-NN.json` to `Scheduled on TikTok for <Day Mon D>, 7:00 PM CT. YouTube Shorts: not scheduled.` (the wording the older files use), and add rows for the new videos to the table in `zuzu/README.md`. Commit and push.
+- Project "TikTok/youtube": if the Projects tool is present, `project_read` `claude/zuzu-queue-status.md`, update it (schedule, what is finished but unscheduled, next run date, open problems) and `project_write` the whole new text back. If the tool is not present, skip this and say so.
+- Final message, short (use `SendUserMessage` when it is available, because nobody is watching live): what was made and when each posts, how many are scheduled, what is spare, and anything that failed. Always add that the audio was checked by software only and a person should listen to each new video once.
