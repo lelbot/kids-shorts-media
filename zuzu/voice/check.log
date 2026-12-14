@@ -99,7 +99,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 0.57  zuzu-06-02-alt4  expected: 'Red. A red mitten!'  heard: 'Red a Redmond'
 0.75  zuzu-12-00-alt1  expected: "Let's dance with Rayzie!"  heard: "Let's dance with Razi."
 0.75  zuzu-12-00-alt2  expected: "Let's dance with Rayzie!"  heard: "Let's dance with Razi."
-0.75  zuzu-13-00  expected: "Let's count with Rayzie!"  heard: "Let's count with Razy."
+0.80  zuzu-13-00  expected: "Hi, I'm Rayzie! Let's count!"  heard: "Hi, I'm Raisie. Let's count."
 1.00  zuzu-13-01  expected: 'How many gifts? Think!'  heard: 'How many gifts think?'
 1.00  zuzu-13-02  expected: 'One.'  heard: '1'
 1.00  zuzu-13-03  expected: 'Two.'  heard: '2.'
@@ -119,7 +119,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-13-17  expected: 'Five.'  heard: '5.'
 1.00  zuzu-13-18  expected: 'Five snowflakes!'  heard: '5 snowflakes'
 1.00  zuzu-13-19  expected: 'Great counting! Watch again and count with me!'  heard: 'Great counting, watch again and count with me.'
-1.00  zuzu-14-00  expected: 'Can you guess the shadow?'  heard: 'Can you guess the shadow?'
+0.83  zuzu-14-00  expected: "Hi, I'm Rayzie! Guess the shadow!"  heard: "Hi, I'm Raisie. Guess the shadow"
 0.80  zuzu-14-01  expected: 'What is the shadow? Think!'  heard: 'What does the shadow think?'
 0.67  zuzu-14-02  expected: "Ta-da! It's a tree!"  heard: "Tada, it's a tree."
 0.80  zuzu-14-03  expected: 'What is the shadow? Think!'  heard: 'What does the shadow think?'
@@ -127,7 +127,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 0.80  zuzu-14-05  expected: 'What is the shadow? Think!'  heard: 'What does the shadow think?'
 0.67  zuzu-14-06  expected: "Ta-da! It's a snowman!"  heard: "Tada, it's a snowman."
 1.00  zuzu-14-07  expected: 'Great guessing! Watch again and guess with me!'  heard: 'Great guessing, watch again and guess with me.'
-0.80  zuzu-15-00  expected: "Let's learn feelings with Rayzie!"  heard: "Let's learn feelings with Raisie."
+0.83  zuzu-15-00  expected: "Hi, I'm Rayzie! Let's learn feelings!"  heard: "Hi, I'm Raisie. Let's learn feelings."
 0.75  zuzu-15-01  expected: 'How does Rayzie feel?'  heard: 'How does Raisie feel?'
 0.75  zuzu-15-02  expected: 'Happy! Rayzie feels happy!'  heard: 'Happy, Razy Feels Happy.'
 0.83  zuzu-15-03  expected: 'And now? How does Rayzie feel?'  heard: 'And now, how does Raisie feel?'
@@ -137,15 +137,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 0.83  zuzu-15-07  expected: 'And now? How does Rayzie feel?'  heard: 'And now, how does Raisie feel?'
 0.75  zuzu-15-08  expected: 'Sleepy! Rayzie feels sleepy!'  heard: 'Sleepy, Raisie feels sleepy.'
 1.00  zuzu-15-09  expected: 'Great job! Can you make a happy face?'  heard: 'Great job. Can you make a happy face?'
-0.80  zuzu-16-00  expected: "It's pattern time with Rayzie!"  heard: "It's pattern time with Razy."
-1.00  zuzu-16-01  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
-1.00  zuzu-16-02  expected: 'Yes! A blue ornament!'  heard: 'Yes, a blue ornament.'
-1.00  zuzu-16-03  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
-1.00  zuzu-16-04  expected: 'Yes! A red gift!'  heard: 'Yes, a red gift.'
+0.83  zuzu-16-00  expected: "Hi, I'm Rayzie! It's pattern time!"  heard: "Hi, I'm Raisie. It's pattern time."
+0.75  zuzu-16-01  expected: 'Look at the pattern.'  heard: 'Look at the patterned.'
+1.00  zuzu-16-02  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
+1.00  zuzu-16-03  expected: 'Yes! A blue ornament!'  heard: 'Yes, a blue ornament.'
+0.75  zuzu-16-04  expected: 'Look at the pattern.'  heard: 'Look at the patterned.'
 1.00  zuzu-16-05  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
-1.00  zuzu-16-06  expected: 'Yes! A tree!'  heard: 'Yes, a tree.'
-1.00  zuzu-16-07  expected: 'Great patterns! Watch again and play along!'  heard: 'Great patterns, watch again and play along.'
-0.83  zuzu-17-00  expected: 'Follow Rayzie! Move along with me!'  heard: 'Follow Raisie. Move along with me.'
+1.00  zuzu-16-06  expected: 'Yes! A red gift!'  heard: 'Yes, a red gift.'
+0.75  zuzu-16-07  expected: 'Look at the pattern.'  heard: 'Look at the patterned.'
+0.86  zuzu-17-00  expected: "Hi, I'm Rayzie! Move along with me!"  heard: "Hi, I'm Raisie. Move along with me."
 1.00  zuzu-17-01  expected: 'Jump, jump, jump!'  heard: 'Jump jump jump'
 1.00  zuzu-17-02  expected: 'Jump high!'  heard: 'Jump high.'
 1.00  zuzu-17-03  expected: 'Wiggle, wiggle, wiggle!'  heard: 'Wiggle wiggle wiggle'
@@ -153,7 +153,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-17-05  expected: 'Round and round!'  heard: 'Round and round'
 1.00  zuzu-17-06  expected: 'Wave hello! Wave, wave, wave!'  heard: 'Wave hello wave wave wave'
 1.00  zuzu-17-07  expected: 'Great moves! Play it again with your family!'  heard: 'Great moves play it again with your family'
-0.75  zuzu-18-00  expected: 'Look closely with Rayzie!'  heard: 'Look closely with Raisie.'
+0.83  zuzu-18-00  expected: "Hi, I'm Rayzie! Let's look closely!"  heard: "Hi, I'm Raisie. Let's look closely."
 1.00  zuzu-18-01  expected: 'Look carefully!'  heard: 'Look carefully.'
 1.00  zuzu-18-02  expected: 'Which one is missing? Think!'  heard: 'Which one is missing? Think.'
 1.00  zuzu-18-03  expected: 'Yes! The gift!'  heard: 'Yes, the gift.'
@@ -164,7 +164,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-18-08  expected: 'Which one is missing? Think!'  heard: 'Which one is missing? Think.'
 1.00  zuzu-18-09  expected: 'Yes! The snowflake!'  heard: 'Yes, the snowflake.'
 1.00  zuzu-18-10  expected: 'Super memory! Watch again and play along!'  heard: 'Super memory, watch again and play along.'
-0.83  zuzu-19-00  expected: "Let's take slow breaths with Rayzie."  heard: "Let's take slow breaths with Raisie."
+0.86  zuzu-19-00  expected: "Hi, I'm Rayzie. Let's take slow breaths."  heard: "Hi, I'm Raisie. Let's take slow breaths."
 0.80  zuzu-19-01  expected: 'Breathe in.'  heard: 'A breathe in.'
 1.00  zuzu-19-02  expected: 'And breathe out.'  heard: 'and breathe out.'
 1.00  zuzu-19-03  expected: 'And breathe in.'  heard: 'and breathe in.'
@@ -172,4 +172,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-19-05  expected: 'And breathe in.'  heard: 'and breathe in.'
 1.00  zuzu-19-06  expected: 'And out.'  heard: 'and out.'
 1.00  zuzu-19-07  expected: 'Nice and calm. Good job!'  heard: 'Nice and calm, good job.'
-mean 0.879, below 0.8: 34
+1.00  zuzu-16-08  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
+1.00  zuzu-16-09  expected: 'Yes! A tree!'  heard: 'Yes, a tree.'
+1.00  zuzu-16-10  expected: 'Great patterns! Watch again and play along!'  heard: 'Great patterns, watch again and play along.'
+mean 0.877, below 0.8: 35

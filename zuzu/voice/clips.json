@@ -401,8 +401,9 @@
    "text": "Great dancing!"
   },
   "zuzu-13-00": {
-   "seconds": 2.0,
-   "text": "Let's count with Rayzie!"
+   "peak": 0.338,
+   "seconds": 2.325,
+   "text": "Hi, I'm Rayzie! Let's count!"
   },
   "zuzu-13-01": {
    "seconds": 2.175,
@@ -481,8 +482,9 @@
    "text": "Great counting! Watch again and count with me!"
   },
   "zuzu-14-00": {
-   "seconds": 2.0,
-   "text": "Can you guess the shadow?"
+   "peak": 0.272,
+   "seconds": 2.625,
+   "text": "Hi, I'm Rayzie! Guess the shadow!"
   },
   "zuzu-14-01": {
    "seconds": 2.2,
@@ -513,8 +515,9 @@
    "text": "Great guessing! Watch again and guess with me!"
   },
   "zuzu-15-00": {
-   "seconds": 2.45,
-   "text": "Let's learn feelings with Rayzie!"
+   "peak": 0.376,
+   "seconds": 2.8,
+   "text": "Hi, I'm Rayzie! Let's learn feelings!"
   },
   "zuzu-15-01": {
    "seconds": 2.0,
@@ -553,40 +556,63 @@
    "text": "Great job! Can you make a happy face?"
   },
   "zuzu-16-00": {
-   "seconds": 2.35,
-   "text": "It's pattern time with Rayzie!"
+   "peak": 0.286,
+   "seconds": 2.825,
+   "text": "Hi, I'm Rayzie! It's pattern time!"
   },
   "zuzu-16-01": {
+   "peak": 0.366,
+   "seconds": 1.725,
+   "text": "Look at the pattern."
+  },
+  "zuzu-16-02": {
+   "peak": 0.411,
    "seconds": 2.15,
    "text": "What comes next? Think!"
   },
-  "zuzu-16-02": {
+  "zuzu-16-03": {
+   "peak": 0.402,
    "seconds": 2.175,
    "text": "Yes! A blue ornament!"
   },
-  "zuzu-16-03": {
-   "seconds": 2.15,
-   "text": "What comes next? Think!"
-  },
   "zuzu-16-04": {
-   "seconds": 2.05,
-   "text": "Yes! A red gift!"
+   "peak": 0.362,
+   "seconds": 1.725,
+   "text": "Look at the pattern."
   },
   "zuzu-16-05": {
    "seconds": 2.15,
    "text": "What comes next? Think!"
   },
   "zuzu-16-06": {
+   "peak": 0.363,
+   "seconds": 2.05,
+   "text": "Yes! A red gift!"
+  },
+  "zuzu-16-07": {
+   "peak": 0.367,
+   "seconds": 1.725,
+   "text": "Look at the pattern."
+  },
+  "zuzu-16-08": {
+   "peak": 0.422,
+   "seconds": 2.15,
+   "text": "What comes next? Think!"
+  },
+  "zuzu-16-09": {
+   "peak": 0.412,
    "seconds": 1.85,
    "text": "Yes! A tree!"
   },
-  "zuzu-16-07": {
+  "zuzu-16-10": {
+   "peak": 0.368,
    "seconds": 3.2,
    "text": "Great patterns! Watch again and play along!"
   },
   "zuzu-17-00": {
-   "seconds": 2.775,
-   "text": "Follow Rayzie! Move along with me!"
+   "peak": 0.345,
+   "seconds": 2.8,
+   "text": "Hi, I'm Rayzie! Move along with me!"
   },
   "zuzu-17-01": {
    "seconds": 1.825,
@@ -617,8 +643,9 @@
    "text": "Great moves! Play it again with your family!"
   },
   "zuzu-18-00": {
-   "seconds": 2.025,
-   "text": "Look closely with Rayzie!"
+   "peak": 0.365,
+   "seconds": 2.85,
+   "text": "Hi, I'm Rayzie! Let's look closely!"
   },
   "zuzu-18-01": {
    "seconds": 1.75,
@@ -661,8 +688,9 @@
    "text": "Super memory! Watch again and play along!"
   },
   "zuzu-19-00": {
-   "seconds": 2.45,
-   "text": "Let's take slow breaths with Rayzie."
+   "peak": 0.304,
+   "seconds": 2.95,
+   "text": "Hi, I'm Rayzie. Let's take slow breaths."
   },
   "zuzu-19-01": {
    "seconds": 1.95,
@@ -673,7 +701,6 @@
    "text": "And breathe out."
   },
   "zuzu-19-03": {
-   "peak": 0.343,
    "seconds": 2.1,
    "text": "And breathe in."
   },
@@ -682,7 +709,6 @@
    "text": "And out."
   },
   "zuzu-19-05": {
-   "peak": 0.333,
    "seconds": 2.1,
    "text": "And breathe in."
   },

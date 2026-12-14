@@ -24,7 +24,6 @@
   "zuzu-06-02-alt4",
   "zuzu-12-00-alt1",
   "zuzu-12-00-alt2",
-  "zuzu-13-00",
   "zuzu-14-02",
   "zuzu-14-04",
   "zuzu-14-06",
@@ -33,7 +32,9 @@
   "zuzu-15-04",
   "zuzu-15-06",
   "zuzu-15-08",
-  "zuzu-18-00"
+  "zuzu-16-01",
+  "zuzu-16-04",
+  "zuzu-16-07"
  ],
  "clips": {
   "zuzu-01-00": {
@@ -537,9 +538,9 @@
    "score": 1.0
   },
   "zuzu-13-00": {
-   "expected": "Let's count with Rayzie!",
-   "heard": "Let's count with Razy.",
-   "score": 0.75
+   "expected": "Hi, I'm Rayzie! Let's count!",
+   "heard": "Hi, I'm Raisie. Let's count.",
+   "score": 0.8
   },
   "zuzu-13-01": {
    "expected": "How many gifts? Think!",
@@ -637,9 +638,9 @@
    "score": 1.0
   },
   "zuzu-14-00": {
-   "expected": "Can you guess the shadow?",
-   "heard": "Can you guess the shadow?",
-   "score": 1.0
+   "expected": "Hi, I'm Rayzie! Guess the shadow!",
+   "heard": "Hi, I'm Raisie. Guess the shadow",
+   "score": 0.83
   },
   "zuzu-14-01": {
    "expected": "What is the shadow? Think!",
@@ -677,9 +678,9 @@
    "score": 1.0
   },
   "zuzu-15-00": {
-   "expected": "Let's learn feelings with Rayzie!",
-   "heard": "Let's learn feelings with Raisie.",
-   "score": 0.8
+   "expected": "Hi, I'm Rayzie! Let's learn feelings!",
+   "heard": "Hi, I'm Raisie. Let's learn feelings.",
+   "score": 0.83
   },
   "zuzu-15-01": {
    "expected": "How does Rayzie feel?",
@@ -727,29 +728,29 @@
    "score": 1.0
   },
   "zuzu-16-00": {
-   "expected": "It's pattern time with Rayzie!",
-   "heard": "It's pattern time with Razy.",
-   "score": 0.8
+   "expected": "Hi, I'm Rayzie! It's pattern time!",
+   "heard": "Hi, I'm Raisie. It's pattern time.",
+   "score": 0.83
   },
   "zuzu-16-01": {
+   "expected": "Look at the pattern.",
+   "heard": "Look at the patterned.",
+   "score": 0.75
+  },
+  "zuzu-16-02": {
    "expected": "What comes next? Think!",
    "heard": "What comes next? Think.",
    "score": 1.0
   },
-  "zuzu-16-02": {
+  "zuzu-16-03": {
    "expected": "Yes! A blue ornament!",
    "heard": "Yes, a blue ornament.",
    "score": 1.0
   },
-  "zuzu-16-03": {
-   "expected": "What comes next? Think!",
-   "heard": "What comes next? Think.",
-   "score": 1.0
-  },
   "zuzu-16-04": {
-   "expected": "Yes! A red gift!",
-   "heard": "Yes, a red gift.",
-   "score": 1.0
+   "expected": "Look at the pattern.",
+   "heard": "Look at the patterned.",
+   "score": 0.75
   },
   "zuzu-16-05": {
    "expected": "What comes next? Think!",
@@ -757,19 +758,34 @@
    "score": 1.0
   },
   "zuzu-16-06": {
+   "expected": "Yes! A red gift!",
+   "heard": "Yes, a red gift.",
+   "score": 1.0
+  },
+  "zuzu-16-07": {
+   "expected": "Look at the pattern.",
+   "heard": "Look at the patterned.",
+   "score": 0.75
+  },
+  "zuzu-16-08": {
+   "expected": "What comes next? Think!",
+   "heard": "What comes next? Think.",
+   "score": 1.0
+  },
+  "zuzu-16-09": {
    "expected": "Yes! A tree!",
    "heard": "Yes, a tree.",
    "score": 1.0
   },
-  "zuzu-16-07": {
+  "zuzu-16-10": {
    "expected": "Great patterns! Watch again and play along!",
    "heard": "Great patterns, watch again and play along.",
    "score": 1.0
   },
   "zuzu-17-00": {
-   "expected": "Follow Rayzie! Move along with me!",
-   "heard": "Follow Raisie. Move along with me.",
-   "score": 0.83
+   "expected": "Hi, I'm Rayzie! Move along with me!",
+   "heard": "Hi, I'm Raisie. Move along with me.",
+   "score": 0.86
   },
   "zuzu-17-01": {
    "expected": "Jump, jump, jump!",
@@ -807,9 +823,9 @@
    "score": 1.0
   },
   "zuzu-18-00": {
-   "expected": "Look closely with Rayzie!",
-   "heard": "Look closely with Raisie.",
-   "score": 0.75
+   "expected": "Hi, I'm Rayzie! Let's look closely!",
+   "heard": "Hi, I'm Raisie. Let's look closely.",
+   "score": 0.83
   },
   "zuzu-18-01": {
    "expected": "Look carefully!",
@@ -862,9 +878,9 @@
    "score": 1.0
   },
   "zuzu-19-00": {
-   "expected": "Let's take slow breaths with Rayzie.",
-   "heard": "Let's take slow breaths with Raisie.",
-   "score": 0.83
+   "expected": "Hi, I'm Rayzie. Let's take slow breaths.",
+   "heard": "Hi, I'm Raisie. Let's take slow breaths.",
+   "score": 0.86
   },
   "zuzu-19-01": {
    "expected": "Breathe in.",
@@ -902,6 +918,6 @@
    "score": 1.0
   }
  },
- "mean_score": 0.879,
+ "mean_score": 0.877,
  "model": "faster-whisper base.en"
 }
