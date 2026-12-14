@@ -10,6 +10,7 @@
   "zuzu-04-03-alt1",
   "zuzu-04-03-alt2",
   "zuzu-04-04-alt1",
+  "zuzu-04-04-alt2",
   "zuzu-04-06-alt1",
   "zuzu-04-06-alt2",
   "zuzu-06-02-alt1",
@@ -32,9 +33,7 @@
   "zuzu-15-04",
   "zuzu-15-06",
   "zuzu-15-08",
-  "zuzu-18-00",
-  "zuzu-19-03",
-  "zuzu-19-05"
+  "zuzu-18-00"
  ],
  "clips": {
   "zuzu-01-00": {
@@ -44,7 +43,7 @@
   },
   "zuzu-01-01": {
    "expected": "Three.",
-   "heard": "3.",
+   "heard": "3",
    "score": 1.0
   },
   "zuzu-01-02": {
@@ -174,7 +173,7 @@
   },
   "zuzu-04-03-alt2": {
    "expected": "Wobble, wobble, wobble.",
-   "heard": "Wabbel wabbel wabbers",
+   "heard": "Wabbel Wabbel Wabbers",
    "score": 0.0
   },
   "zuzu-04-04": {
@@ -189,8 +188,8 @@
   },
   "zuzu-04-04-alt2": {
    "expected": "Whoa. It fell.",
-   "heard": "Whoa, it fell.",
-   "score": 1.0
+   "heard": "Woah, it fell.",
+   "score": 0.67
   },
   "zuzu-04-05": {
    "expected": "right onto a soft pile of pillows.",
@@ -279,7 +278,7 @@
   },
   "zuzu-06-07": {
    "expected": "Go on your own color hunt with a grown-up!",
-   "heard": "Go on your own color hunt with a grown-up.",
+   "heard": "Go on your own color hunt with a grown up.",
    "score": 1.0
   },
   "zuzu-07-00": {
@@ -359,7 +358,7 @@
   },
   "zuzu-08-06-alt4": {
    "expected": "Six.",
-   "heard": "Sexa.",
+   "heard": "Sexa",
    "score": 0.0
   },
   "zuzu-08-06-alt5": {
@@ -374,7 +373,7 @@
   },
   "zuzu-08-07": {
    "expected": "Seven.",
-   "heard": "7.",
+   "heard": "7",
    "score": 1.0
   },
   "zuzu-08-08": {
@@ -384,7 +383,7 @@
   },
   "zuzu-08-09": {
    "expected": "Nine.",
-   "heard": "9",
+   "heard": "9.",
    "score": 1.0
   },
   "zuzu-08-10": {
@@ -399,7 +398,7 @@
   },
   "zuzu-08-12": {
    "expected": "Count them again with a grown-up!",
-   "heard": "Count them again with a grown up.",
+   "heard": "Count them again with a grown-up.",
    "score": 1.0
   },
   "zuzu-09-00": {
@@ -454,7 +453,7 @@
   },
   "zuzu-10-04": {
    "expected": "That cloud is your breath. Try it outside on a cold day with a grown-up!",
-   "heard": "That cloud is your breath. Try it outside on a cold day with a grown-up.",
+   "heard": "That cloud is your breath, try it outside on a cold day with a grown-up.",
    "score": 1.0
   },
   "zuzu-11-00": {
@@ -574,7 +573,7 @@
   },
   "zuzu-13-07": {
    "expected": "One.",
-   "heard": "1.",
+   "heard": "1",
    "score": 1.0
   },
   "zuzu-13-08": {
@@ -609,7 +608,7 @@
   },
   "zuzu-13-14": {
    "expected": "Two.",
-   "heard": "2.",
+   "heard": "Two",
    "score": 1.0
   },
   "zuzu-13-15": {
@@ -719,7 +718,7 @@
   },
   "zuzu-15-08": {
    "expected": "Sleepy! Rayzie feels sleepy!",
-   "heard": "Sleepy, Razy feels sleepy.",
+   "heard": "Sleepy, Raisie feels sleepy.",
    "score": 0.75
   },
   "zuzu-15-09": {
@@ -878,9 +877,9 @@
    "score": 1.0
   },
   "zuzu-19-03": {
-   "expected": "In.",
-   "heard": "is in.",
-   "score": 0.67
+   "expected": "And breathe in.",
+   "heard": "and breathe in.",
+   "score": 1.0
   },
   "zuzu-19-04": {
    "expected": "And out.",
@@ -888,9 +887,9 @@
    "score": 1.0
   },
   "zuzu-19-05": {
-   "expected": "In.",
-   "heard": "Zen",
-   "score": 0.0
+   "expected": "And breathe in.",
+   "heard": "and breathe in.",
+   "score": 1.0
   },
   "zuzu-19-06": {
    "expected": "And out.",
@@ -899,10 +898,10 @@
   },
   "zuzu-19-07": {
    "expected": "Nice and calm. Good job!",
-   "heard": "Nice and calm. Good job.",
+   "heard": "Nice and calm, good job.",
    "score": 1.0
   }
  },
- "mean_score": 0.873,
+ "mean_score": 0.879,
  "model": "faster-whisper base.en"
 }
