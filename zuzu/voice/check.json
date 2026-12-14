@@ -10,7 +10,6 @@
   "zuzu-04-03-alt1",
   "zuzu-04-03-alt2",
   "zuzu-04-04-alt1",
-  "zuzu-04-04-alt2",
   "zuzu-04-06-alt1",
   "zuzu-04-06-alt2",
   "zuzu-06-02-alt1",
@@ -23,7 +22,19 @@
   "zuzu-08-06-alt6",
   "zuzu-06-02-alt4",
   "zuzu-12-00-alt1",
-  "zuzu-12-00-alt2"
+  "zuzu-12-00-alt2",
+  "zuzu-13-00",
+  "zuzu-14-02",
+  "zuzu-14-04",
+  "zuzu-14-06",
+  "zuzu-15-01",
+  "zuzu-15-02",
+  "zuzu-15-04",
+  "zuzu-15-06",
+  "zuzu-15-08",
+  "zuzu-18-00",
+  "zuzu-19-03",
+  "zuzu-19-05"
  ],
  "clips": {
   "zuzu-01-00": {
@@ -33,7 +44,7 @@
   },
   "zuzu-01-01": {
    "expected": "Three.",
-   "heard": "3",
+   "heard": "3.",
    "score": 1.0
   },
   "zuzu-01-02": {
@@ -163,7 +174,7 @@
   },
   "zuzu-04-03-alt2": {
    "expected": "Wobble, wobble, wobble.",
-   "heard": "Wabbel Wabbel Wabbers",
+   "heard": "Wabbel wabbel wabbers",
    "score": 0.0
   },
   "zuzu-04-04": {
@@ -178,8 +189,8 @@
   },
   "zuzu-04-04-alt2": {
    "expected": "Whoa. It fell.",
-   "heard": "Woah, it fell.",
-   "score": 0.67
+   "heard": "Whoa, it fell.",
+   "score": 1.0
   },
   "zuzu-04-05": {
    "expected": "right onto a soft pile of pillows.",
@@ -268,7 +279,7 @@
   },
   "zuzu-06-07": {
    "expected": "Go on your own color hunt with a grown-up!",
-   "heard": "Go on your own color hunt with a grown up.",
+   "heard": "Go on your own color hunt with a grown-up.",
    "score": 1.0
   },
   "zuzu-07-00": {
@@ -348,7 +359,7 @@
   },
   "zuzu-08-06-alt4": {
    "expected": "Six.",
-   "heard": "Sexa",
+   "heard": "Sexa.",
    "score": 0.0
   },
   "zuzu-08-06-alt5": {
@@ -363,7 +374,7 @@
   },
   "zuzu-08-07": {
    "expected": "Seven.",
-   "heard": "7",
+   "heard": "7.",
    "score": 1.0
   },
   "zuzu-08-08": {
@@ -373,7 +384,7 @@
   },
   "zuzu-08-09": {
    "expected": "Nine.",
-   "heard": "9.",
+   "heard": "9",
    "score": 1.0
   },
   "zuzu-08-10": {
@@ -388,7 +399,7 @@
   },
   "zuzu-08-12": {
    "expected": "Count them again with a grown-up!",
-   "heard": "Count them again with a grown-up.",
+   "heard": "Count them again with a grown up.",
    "score": 1.0
   },
   "zuzu-09-00": {
@@ -443,7 +454,7 @@
   },
   "zuzu-10-04": {
    "expected": "That cloud is your breath. Try it outside on a cold day with a grown-up!",
-   "heard": "That cloud is your breath, try it outside on a cold day with a grown-up.",
+   "heard": "That cloud is your breath. Try it outside on a cold day with a grown-up.",
    "score": 1.0
   },
   "zuzu-11-00": {
@@ -525,8 +536,373 @@
    "expected": "Great dancing!",
    "heard": "Great dancing.",
    "score": 1.0
+  },
+  "zuzu-13-00": {
+   "expected": "Let's count with Rayzie!",
+   "heard": "Let's count with Razy.",
+   "score": 0.75
+  },
+  "zuzu-13-01": {
+   "expected": "How many gifts? Think!",
+   "heard": "How many gifts think?",
+   "score": 1.0
+  },
+  "zuzu-13-02": {
+   "expected": "One.",
+   "heard": "1",
+   "score": 1.0
+  },
+  "zuzu-13-03": {
+   "expected": "Two.",
+   "heard": "2.",
+   "score": 1.0
+  },
+  "zuzu-13-04": {
+   "expected": "Three.",
+   "heard": "3.",
+   "score": 1.0
+  },
+  "zuzu-13-05": {
+   "expected": "Three gifts!",
+   "heard": "Three gifts.",
+   "score": 1.0
+  },
+  "zuzu-13-06": {
+   "expected": "How many trees? Think!",
+   "heard": "How many trees think?",
+   "score": 1.0
+  },
+  "zuzu-13-07": {
+   "expected": "One.",
+   "heard": "1.",
+   "score": 1.0
+  },
+  "zuzu-13-08": {
+   "expected": "Two.",
+   "heard": "2.",
+   "score": 1.0
+  },
+  "zuzu-13-09": {
+   "expected": "Three.",
+   "heard": "3.",
+   "score": 1.0
+  },
+  "zuzu-13-10": {
+   "expected": "Four.",
+   "heard": "4.",
+   "score": 1.0
+  },
+  "zuzu-13-11": {
+   "expected": "Four trees!",
+   "heard": "Four trees.",
+   "score": 1.0
+  },
+  "zuzu-13-12": {
+   "expected": "How many snowflakes? Think!",
+   "heard": "How many snowflakes think?",
+   "score": 1.0
+  },
+  "zuzu-13-13": {
+   "expected": "One.",
+   "heard": "1",
+   "score": 1.0
+  },
+  "zuzu-13-14": {
+   "expected": "Two.",
+   "heard": "2.",
+   "score": 1.0
+  },
+  "zuzu-13-15": {
+   "expected": "Three.",
+   "heard": "3.",
+   "score": 1.0
+  },
+  "zuzu-13-16": {
+   "expected": "Four.",
+   "heard": "4.",
+   "score": 1.0
+  },
+  "zuzu-13-17": {
+   "expected": "Five.",
+   "heard": "5.",
+   "score": 1.0
+  },
+  "zuzu-13-18": {
+   "expected": "Five snowflakes!",
+   "heard": "5 snowflakes",
+   "score": 1.0
+  },
+  "zuzu-13-19": {
+   "expected": "Great counting! Watch again and count with me!",
+   "heard": "Great counting, watch again and count with me.",
+   "score": 1.0
+  },
+  "zuzu-14-00": {
+   "expected": "Can you guess the shadow?",
+   "heard": "Can you guess the shadow?",
+   "score": 1.0
+  },
+  "zuzu-14-01": {
+   "expected": "What is the shadow? Think!",
+   "heard": "What does the shadow think?",
+   "score": 0.8
+  },
+  "zuzu-14-02": {
+   "expected": "Ta-da! It's a tree!",
+   "heard": "Tada, it's a tree.",
+   "score": 0.67
+  },
+  "zuzu-14-03": {
+   "expected": "What is the shadow? Think!",
+   "heard": "What does the shadow think?",
+   "score": 0.8
+  },
+  "zuzu-14-04": {
+   "expected": "Ta-da! It's a mitten!",
+   "heard": "Tada, it's a mitten.",
+   "score": 0.67
+  },
+  "zuzu-14-05": {
+   "expected": "What is the shadow? Think!",
+   "heard": "What does the shadow think?",
+   "score": 0.8
+  },
+  "zuzu-14-06": {
+   "expected": "Ta-da! It's a snowman!",
+   "heard": "Tada, it's a snowman.",
+   "score": 0.67
+  },
+  "zuzu-14-07": {
+   "expected": "Great guessing! Watch again and guess with me!",
+   "heard": "Great guessing, watch again and guess with me.",
+   "score": 1.0
+  },
+  "zuzu-15-00": {
+   "expected": "Let's learn feelings with Rayzie!",
+   "heard": "Let's learn feelings with Raisie.",
+   "score": 0.8
+  },
+  "zuzu-15-01": {
+   "expected": "How does Rayzie feel?",
+   "heard": "How does Raisie feel?",
+   "score": 0.75
+  },
+  "zuzu-15-02": {
+   "expected": "Happy! Rayzie feels happy!",
+   "heard": "Happy, Razy Feels Happy.",
+   "score": 0.75
+  },
+  "zuzu-15-03": {
+   "expected": "And now? How does Rayzie feel?",
+   "heard": "And now, how does Raisie feel?",
+   "score": 0.83
+  },
+  "zuzu-15-04": {
+   "expected": "Excited! Rayzie feels excited!",
+   "heard": "Excited, Razy feels excited.",
+   "score": 0.75
+  },
+  "zuzu-15-05": {
+   "expected": "And now? How does Rayzie feel?",
+   "heard": "And now, how does Raisie feel?",
+   "score": 0.83
+  },
+  "zuzu-15-06": {
+   "expected": "Surprised! Rayzie feels surprised!",
+   "heard": "Surprised, racy feels surprised.",
+   "score": 0.75
+  },
+  "zuzu-15-07": {
+   "expected": "And now? How does Rayzie feel?",
+   "heard": "And now, how does Raisie feel?",
+   "score": 0.83
+  },
+  "zuzu-15-08": {
+   "expected": "Sleepy! Rayzie feels sleepy!",
+   "heard": "Sleepy, Razy feels sleepy.",
+   "score": 0.75
+  },
+  "zuzu-15-09": {
+   "expected": "Great job! Can you make a happy face?",
+   "heard": "Great job. Can you make a happy face?",
+   "score": 1.0
+  },
+  "zuzu-16-00": {
+   "expected": "It's pattern time with Rayzie!",
+   "heard": "It's pattern time with Razy.",
+   "score": 0.8
+  },
+  "zuzu-16-01": {
+   "expected": "What comes next? Think!",
+   "heard": "What comes next? Think.",
+   "score": 1.0
+  },
+  "zuzu-16-02": {
+   "expected": "Yes! A blue ornament!",
+   "heard": "Yes, a blue ornament.",
+   "score": 1.0
+  },
+  "zuzu-16-03": {
+   "expected": "What comes next? Think!",
+   "heard": "What comes next? Think.",
+   "score": 1.0
+  },
+  "zuzu-16-04": {
+   "expected": "Yes! A red gift!",
+   "heard": "Yes, a red gift.",
+   "score": 1.0
+  },
+  "zuzu-16-05": {
+   "expected": "What comes next? Think!",
+   "heard": "What comes next? Think.",
+   "score": 1.0
+  },
+  "zuzu-16-06": {
+   "expected": "Yes! A tree!",
+   "heard": "Yes, a tree.",
+   "score": 1.0
+  },
+  "zuzu-16-07": {
+   "expected": "Great patterns! Watch again and play along!",
+   "heard": "Great patterns, watch again and play along.",
+   "score": 1.0
+  },
+  "zuzu-17-00": {
+   "expected": "Follow Rayzie! Move along with me!",
+   "heard": "Follow Raisie. Move along with me.",
+   "score": 0.83
+  },
+  "zuzu-17-01": {
+   "expected": "Jump, jump, jump!",
+   "heard": "Jump jump jump",
+   "score": 1.0
+  },
+  "zuzu-17-02": {
+   "expected": "Jump high!",
+   "heard": "Jump high.",
+   "score": 1.0
+  },
+  "zuzu-17-03": {
+   "expected": "Wiggle, wiggle, wiggle!",
+   "heard": "Wiggle wiggle wiggle",
+   "score": 1.0
+  },
+  "zuzu-17-04": {
+   "expected": "Spin, spin, spin!",
+   "heard": "Spin, spin, spin.",
+   "score": 1.0
+  },
+  "zuzu-17-05": {
+   "expected": "Round and round!",
+   "heard": "Round and round",
+   "score": 1.0
+  },
+  "zuzu-17-06": {
+   "expected": "Wave hello! Wave, wave, wave!",
+   "heard": "Wave hello wave wave wave",
+   "score": 1.0
+  },
+  "zuzu-17-07": {
+   "expected": "Great moves! Play it again with your family!",
+   "heard": "Great moves play it again with your family",
+   "score": 1.0
+  },
+  "zuzu-18-00": {
+   "expected": "Look closely with Rayzie!",
+   "heard": "Look closely with Raisie.",
+   "score": 0.75
+  },
+  "zuzu-18-01": {
+   "expected": "Look carefully!",
+   "heard": "Look carefully.",
+   "score": 1.0
+  },
+  "zuzu-18-02": {
+   "expected": "Which one is missing? Think!",
+   "heard": "Which one is missing? Think.",
+   "score": 1.0
+  },
+  "zuzu-18-03": {
+   "expected": "Yes! The gift!",
+   "heard": "Yes, the gift.",
+   "score": 1.0
+  },
+  "zuzu-18-04": {
+   "expected": "Look carefully!",
+   "heard": "Look carefully.",
+   "score": 1.0
+  },
+  "zuzu-18-05": {
+   "expected": "Which one is missing? Think!",
+   "heard": "Which one is missing? Think.",
+   "score": 1.0
+  },
+  "zuzu-18-06": {
+   "expected": "Yes! The mug!",
+   "heard": "Yes, the mug.",
+   "score": 1.0
+  },
+  "zuzu-18-07": {
+   "expected": "Look carefully!",
+   "heard": "Look carefully.",
+   "score": 1.0
+  },
+  "zuzu-18-08": {
+   "expected": "Which one is missing? Think!",
+   "heard": "Which one is missing? Think.",
+   "score": 1.0
+  },
+  "zuzu-18-09": {
+   "expected": "Yes! The snowflake!",
+   "heard": "Yes, the snowflake.",
+   "score": 1.0
+  },
+  "zuzu-18-10": {
+   "expected": "Super memory! Watch again and play along!",
+   "heard": "Super memory, watch again and play along.",
+   "score": 1.0
+  },
+  "zuzu-19-00": {
+   "expected": "Let's take slow breaths with Rayzie.",
+   "heard": "Let's take slow breaths with Raisie.",
+   "score": 0.83
+  },
+  "zuzu-19-01": {
+   "expected": "Breathe in.",
+   "heard": "A breathe in.",
+   "score": 0.8
+  },
+  "zuzu-19-02": {
+   "expected": "And breathe out.",
+   "heard": "and breathe out.",
+   "score": 1.0
+  },
+  "zuzu-19-03": {
+   "expected": "In.",
+   "heard": "is in.",
+   "score": 0.67
+  },
+  "zuzu-19-04": {
+   "expected": "And out.",
+   "heard": "and out.",
+   "score": 1.0
+  },
+  "zuzu-19-05": {
+   "expected": "In.",
+   "heard": "Zen",
+   "score": 0.0
+  },
+  "zuzu-19-06": {
+   "expected": "And out.",
+   "heard": "and out.",
+   "score": 1.0
+  },
+  "zuzu-19-07": {
+   "expected": "Nice and calm. Good job!",
+   "heard": "Nice and calm. Good job.",
+   "score": 1.0
   }
  },
- "mean_score": 0.839,
+ "mean_score": 0.873,
  "model": "faster-whisper base.en"
 }

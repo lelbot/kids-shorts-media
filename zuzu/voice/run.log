@@ -1,7 +1,7 @@
 Unpacking libvorbisenc2:amd64 (1.3.7-3build2) ...
 Selecting previously unselected package libsndfile1:amd64.
-Preparing to unpack .../06-libsndfile1_1.2.2-4ubuntu0.26.04.1_amd64v3.deb ...
-Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
+Preparing to unpack .../06-libsndfile1_1.2.2-4ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
 Selecting previously unselected package libpulse0:amd64.
 Preparing to unpack .../07-libpulse0_1%3a17.0+dfsg1-2ubuntu4_amd64v3.deb ...
 Unpacking libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
@@ -28,7 +28,7 @@ Setting up libasyncns0:amd64 (0.8-7) ...
 Setting up libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
 Setting up espeak-ng-data:amd64 (1.52.0+dfsg-5build1) ...
 Setting up libvorbisenc2:amd64 (1.3.7-3build2) ...
-Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
+Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
 Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
 Setting up libpcaudio0:amd64 (1.3-1build1) ...
 Setting up libespeak-ng1:amd64 (1.52.0+dfsg-5build1) ...
@@ -53,7 +53,7 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
   warnings.warn(
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 48.3 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 78.9 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 [38;5;2m✔ Download and installation successful[0m
@@ -65,7 +65,77 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   WeightNorm.apply(module, name, dim)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
   warnings.warn(
-zuzu-12-00   2.05s  Let's dance with Rayzie!
-zuzu-12-00-alt1   2.05s  Let's dance with Rayzie!
-zuzu-12-00-alt2   2.05s  Let's dance with Rayzie!
-100 clips, 0 failed, 2s
+zuzu-13-00   2.00s  Let's count with Rayzie!
+zuzu-13-01   2.17s  How many gifts? Think!
+zuzu-13-02   1.30s  One.
+zuzu-13-03   1.32s  Two.
+zuzu-13-04   1.40s  Three.
+zuzu-13-05   1.65s  Three gifts!
+zuzu-13-06   2.23s  How many trees? Think!
+zuzu-13-07   1.30s  One.
+zuzu-13-08   1.32s  Two.
+zuzu-13-09   1.40s  Three.
+zuzu-13-10   1.35s  Four.
+zuzu-13-11   1.70s  Four trees!
+zuzu-13-12   2.33s  How many snowflakes? Think!
+zuzu-13-13   1.30s  One.
+zuzu-13-14   1.32s  Two.
+zuzu-13-15   1.40s  Three.
+zuzu-13-16   1.35s  Four.
+zuzu-13-17   1.48s  Five.
+zuzu-13-18   1.90s  Five snowflakes!
+zuzu-13-19   3.30s  Great counting! Watch again and count with me!
+zuzu-14-00   2.00s  Can you guess the shadow?
+zuzu-14-01   2.20s  What is the shadow? Think!
+zuzu-14-02   2.08s  Ta-da! It's a tree!
+zuzu-14-03   2.20s  What is the shadow? Think!
+zuzu-14-04   1.95s  Ta-da! It's a mitten!
+zuzu-14-05   2.20s  What is the shadow? Think!
+zuzu-14-06   2.15s  Ta-da! It's a snowman!
+zuzu-14-07   3.23s  Great guessing! Watch again and guess with me!
+zuzu-15-00   2.45s  Let's learn feelings with Rayzie!
+zuzu-15-01   2.00s  How does Rayzie feel?
+zuzu-15-02   2.45s  Happy! Rayzie feels happy!
+zuzu-15-03   2.45s  And now? How does Rayzie feel?
+zuzu-15-04   2.80s  Excited! Rayzie feels excited!
+zuzu-15-05   2.45s  And now? How does Rayzie feel?
+zuzu-15-06   2.88s  Surprised! Rayzie feels surprised!
+zuzu-15-07   2.45s  And now? How does Rayzie feel?
+zuzu-15-08   2.52s  Sleepy! Rayzie feels sleepy!
+zuzu-15-09   2.83s  Great job! Can you make a happy face?
+zuzu-16-00   2.35s  It's pattern time with Rayzie!
+zuzu-16-01   2.15s  What comes next? Think!
+zuzu-16-02   2.17s  Yes! A blue ornament!
+zuzu-16-03   2.15s  What comes next? Think!
+zuzu-16-04   2.05s  Yes! A red gift!
+zuzu-16-05   2.15s  What comes next? Think!
+zuzu-16-06   1.85s  Yes! A tree!
+zuzu-16-07   3.20s  Great patterns! Watch again and play along!
+zuzu-17-00   2.77s  Follow Rayzie! Move along with me!
+zuzu-17-01   1.82s  Jump, jump, jump!
+zuzu-17-02   1.60s  Jump high!
+zuzu-17-03   2.05s  Wiggle, wiggle, wiggle!
+zuzu-17-04   1.95s  Spin, spin, spin!
+zuzu-17-05   1.77s  Round and round!
+zuzu-17-06   2.62s  Wave hello! Wave, wave, wave!
+zuzu-17-07   3.12s  Great moves! Play it again with your family!
+zuzu-18-00   2.02s  Look closely with Rayzie!
+zuzu-18-01   1.75s  Look carefully!
+zuzu-18-02   2.35s  Which one is missing? Think!
+zuzu-18-03   1.80s  Yes! The gift!
+zuzu-18-04   1.75s  Look carefully!
+zuzu-18-05   2.35s  Which one is missing? Think!
+zuzu-18-06   1.82s  Yes! The mug!
+zuzu-18-07   1.75s  Look carefully!
+zuzu-18-08   2.35s  Which one is missing? Think!
+zuzu-18-09   1.95s  Yes! The snowflake!
+zuzu-18-10   3.35s  Super memory! Watch again and play along!
+zuzu-19-00   2.45s  Let's take slow breaths with Rayzie.
+zuzu-19-01   1.95s  Breathe in.
+zuzu-19-02   2.10s  And breathe out.
+zuzu-19-03   1.62s  In.
+zuzu-19-04   1.85s  And out.
+zuzu-19-05   1.62s  In.
+zuzu-19-06   1.85s  And out.
+zuzu-19-07   2.45s  Nice and calm. Good job!
+173 clips, 0 failed, 52s
