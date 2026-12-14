@@ -409,8 +409,8 @@
  },
  {
   "file": "zuzu-13-00",
-  "text": "Let's count with Rayzie!",
-  "say": "Let's count with [Rayzie](/ɹˈAzi/)!"
+  "text": "Hi, I'm Rayzie! Let's count!",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/)! Let's count!"
  },
  {
   "file": "zuzu-13-01",
@@ -490,7 +490,8 @@
  },
  {
   "file": "zuzu-14-00",
-  "text": "Can you guess the shadow?"
+  "text": "Hi, I'm Rayzie! Guess the shadow!",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/)! Guess the shadow!"
  },
  {
   "file": "zuzu-14-01",
@@ -522,8 +523,8 @@
  },
  {
   "file": "zuzu-15-00",
-  "text": "Let's learn feelings with Rayzie!",
-  "say": "Let's learn feelings with [Rayzie](/ɹˈAzi/)!"
+  "text": "Hi, I'm Rayzie! Let's learn feelings!",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/)! Let's learn feelings!"
  },
  {
   "file": "zuzu-15-01",
@@ -571,24 +572,24 @@
  },
  {
   "file": "zuzu-16-00",
-  "text": "It's pattern time with Rayzie!",
-  "say": "It's pattern time with [Rayzie](/ɹˈAzi/)!"
+  "text": "Hi, I'm Rayzie! It's pattern time!",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/)! It's pattern time!"
  },
  {
   "file": "zuzu-16-01",
-  "text": "What comes next? Think!"
+  "text": "Look at the pattern."
  },
  {
   "file": "zuzu-16-02",
-  "text": "Yes! A blue ornament!"
- },
- {
-  "file": "zuzu-16-03",
   "text": "What comes next? Think!"
  },
  {
+  "file": "zuzu-16-03",
+  "text": "Yes! A blue ornament!"
+ },
+ {
   "file": "zuzu-16-04",
-  "text": "Yes! A red gift!"
+  "text": "Look at the pattern."
  },
  {
   "file": "zuzu-16-05",
@@ -596,16 +597,16 @@
  },
  {
   "file": "zuzu-16-06",
-  "text": "Yes! A tree!"
+  "text": "Yes! A red gift!"
  },
  {
   "file": "zuzu-16-07",
-  "text": "Great patterns! Watch again and play along!"
+  "text": "Look at the pattern."
  },
  {
   "file": "zuzu-17-00",
-  "text": "Follow Rayzie! Move along with me!",
-  "say": "Follow [Rayzie](/ɹˈAzi/)! Move along with me!"
+  "text": "Hi, I'm Rayzie! Move along with me!",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/)! Move along with me!"
  },
  {
   "file": "zuzu-17-01",
@@ -637,8 +638,8 @@
  },
  {
   "file": "zuzu-18-00",
-  "text": "Look closely with Rayzie!",
-  "say": "Look closely with [Rayzie](/ɹˈAzi/)!"
+  "text": "Hi, I'm Rayzie! Let's look closely!",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/)! Let's look closely!"
  },
  {
   "file": "zuzu-18-01",
@@ -682,8 +683,8 @@
  },
  {
   "file": "zuzu-19-00",
-  "text": "Let's take slow breaths with Rayzie.",
-  "say": "Let's take slow breaths with [Rayzie](/ɹˈAzi/)."
+  "text": "Hi, I'm Rayzie. Let's take slow breaths.",
+  "say": "Hi, I'm [Rayzie](/ɹˈAzi/). Let's take slow breaths."
  },
  {
   "file": "zuzu-19-01",
@@ -718,5 +719,17 @@
  {
   "file": "zuzu-19-07",
   "text": "Nice and calm. Good job!"
+ },
+ {
+  "file": "zuzu-16-08",
+  "text": "What comes next? Think!"
+ },
+ {
+  "file": "zuzu-16-09",
+  "text": "Yes! A tree!"
+ },
+ {
+  "file": "zuzu-16-10",
+  "text": "Great patterns! Watch again and play along!"
  }
 ]

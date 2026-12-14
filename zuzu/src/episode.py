@@ -58,7 +58,8 @@ def main():
     if mode == 'prep': return prep(ep)
     tag = f"v{ep.s['id']}"
     sys.argv = [sys.argv[0]] + a[1:]
-    run({'draw': ep.draw}, tag, ep.fname, ep.sheet_times(), ep.DUR, ep.audio)
+    if mode == 'render': ep.mo(0.0)          # read the narration clips once, before the render splits into processes
+    run2({'draw': ep.draw}, tag, ep.fname, ep.sheet_times(), ep.DUR, ep.audio)
 
 
 if __name__ == '__main__':

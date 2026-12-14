@@ -2,9 +2,9 @@
   "id": "zuzu-16",
   "video": "zuzu/videos/zuzu-16-what-comes-next.mp4",
   "link": "see zuzu/links.json (checked by the link-check Action)",
-  "seconds": 26.4,
+  "seconds": 28.0,
   "ages": "2-5",
-  "status": "Scheduled on TikTok for Sun Dec 20, 7:00 PM CT. YouTube Shorts: not scheduled.",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
   "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
   "tiktok": {
     "caption": "What comes next? Spot the pattern with Rayzie! A pattern game for ages 3 to 6. #patterns #kidslearning #preschool #kindergarten",
@@ -21,35 +21,47 @@
   },
   "voice_cues": [
     [
-      0.3,
-      "It's pattern time with Rayzie!"
+      0.25,
+      "Hi, I'm Rayzie! It's pattern time!"
     ],
     [
-      3.5,
+      2.95,
+      "Look at the pattern."
+    ],
+    [
+      4.95,
       "What comes next? Think!"
     ],
     [
-      7.7,
+      7.9,
       "Yes! A blue ornament!"
     ],
     [
-      10.1,
+      10.35,
+      "Look at the pattern."
+    ],
+    [
+      12.35,
       "What comes next? Think!"
     ],
     [
-      14.3,
+      15.3,
       "Yes! A red gift!"
     ],
     [
-      16.7,
+      17.75,
+      "Look at the pattern."
+    ],
+    [
+      19.75,
       "What comes next? Think!"
     ],
     [
-      20.9,
+      22.7,
       "Yes! A tree!"
     ],
     [
-      23.2,
+      25.0,
       "Great patterns! Watch again and play along!"
     ]
   ]

@@ -2,9 +2,9 @@
   "id": "zuzu-18",
   "video": "zuzu/videos/zuzu-18-whats-missing.mp4",
   "link": "see zuzu/links.json (checked by the link-check Action)",
-  "seconds": 29.4,
+  "seconds": 33.4,
   "ages": "2-5",
-  "status": "Scheduled on TikTok for Tue Dec 22, 7:00 PM CT. YouTube Shorts: not scheduled.",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
   "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
   "tiktok": {
     "caption": "What's missing? Look closely and remember! A memory game with Rayzie for ages 3 to 6. #memorygame #kidslearning #preschool #kindergarten",
@@ -21,47 +21,47 @@
   },
   "voice_cues": [
     [
-      0.3,
-      "Look closely with Rayzie!"
+      0.25,
+      "Hi, I'm Rayzie! Let's look closely!"
     ],
     [
-      3.5,
+      3.73,
       "Look carefully!"
     ],
     [
-      6.0,
+      6.63,
       "Which one is missing? Think!"
     ],
     [
-      8.8,
+      9.58,
       "Yes! The gift!"
     ],
     [
-      11.1,
+      13.01,
       "Look carefully!"
     ],
     [
-      13.6,
+      15.91,
       "Which one is missing? Think!"
     ],
     [
-      16.4,
+      18.86,
       "Yes! The mug!"
     ],
     [
-      18.7,
+      22.28,
       "Look carefully!"
     ],
     [
-      21.2,
+      25.18,
       "Which one is missing? Think!"
     ],
     [
-      24.0,
+      28.13,
       "Yes! The snowflake!"
     ],
     [
-      26.2,
+      30.43,
       "Super memory! Watch again and play along!"
     ]
   ]
