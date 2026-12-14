@@ -1,0 +1,68 @@
+{
+  "id": "zuzu-18",
+  "video": "zuzu/videos/zuzu-18-whats-missing.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 29.4,
+  "ages": "2-5",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
+  "tiktok": {
+    "caption": "What's missing? Look closely and remember! A memory game with Rayzie for ages 3 to 6. #memorygame #kidslearning #preschool #kindergarten",
+    "title": "What's missing? Look closely and remember! A memory game with Rayzie for ages 3 to 6.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "What's Missing? | Memory Game for Kids",
+    "description": "Look closely, remember, and find the one that went away. A memory game for ages 3 to 6.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Look closely with Rayzie!"
+    ],
+    [
+      3.5,
+      "Look carefully!"
+    ],
+    [
+      6.0,
+      "Which one is missing? Think!"
+    ],
+    [
+      8.8,
+      "Yes! The gift!"
+    ],
+    [
+      11.1,
+      "Look carefully!"
+    ],
+    [
+      13.6,
+      "Which one is missing? Think!"
+    ],
+    [
+      16.4,
+      "Yes! The mug!"
+    ],
+    [
+      18.7,
+      "Look carefully!"
+    ],
+    [
+      21.2,
+      "Which one is missing? Think!"
+    ],
+    [
+      24.0,
+      "Yes! The snowflake!"
+    ],
+    [
+      26.2,
+      "Super memory! Watch again and play along!"
+    ]
+  ]
+}

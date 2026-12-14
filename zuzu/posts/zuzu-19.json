@@ -1,0 +1,56 @@
+{
+  "id": "zuzu-19",
+  "video": "zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 28.4,
+  "ages": "2-5",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
+  "tiktok": {
+    "caption": "A calm breathing break with Rayzie. Breathe in, breathe out, with a grown-up. For ages 2 to 6. #calmdown #breathing #bedtime #kidsmindfulness",
+    "title": "A calm breathing break with Rayzie. Breathe in, breathe out, with a grown-up. For ages 2 to 6.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Breathe With Rayzie | Calm Breathing for Kids",
+    "description": "Take slow breaths with Rayzie: breathe in, breathe out. A calm moment for little ones, best with a grown-up. For ages 2 to 6.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's take slow breaths with Rayzie."
+    ],
+    [
+      3.55,
+      "Breathe in."
+    ],
+    [
+      7.15,
+      "And breathe out."
+    ],
+    [
+      10.75,
+      "In."
+    ],
+    [
+      14.35,
+      "And out."
+    ],
+    [
+      17.95,
+      "In."
+    ],
+    [
+      21.55,
+      "And out."
+    ],
+    [
+      25.2,
+      "Nice and calm. Good job!"
+    ]
+  ]
+}

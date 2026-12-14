@@ -1,0 +1,39 @@
+{
+ "id": 17,
+ "slug": "follow-rayzie",
+ "format": "move_along",
+ "theme": "sun",
+ "bpm": 112,
+ "seed": 171,
+ "order": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "density": 0.7,
+ "moves": [
+  {
+   "move": "jump",
+   "word": "Jump!",
+   "say": "Jump, jump, jump!",
+   "say2": "Jump high!"
+  },
+  {
+   "move": "wiggle",
+   "word": "Wiggle!",
+   "say": "Wiggle, wiggle, wiggle!"
+  },
+  {
+   "move": "spin",
+   "word": "Spin!",
+   "say": "Spin, spin, spin!",
+   "say2": "Round and round!"
+  },
+  {
+   "move": "wave",
+   "word": "Wave!",
+   "say": "Wave hello! Wave, wave, wave!"
+  }
+ ]
+}

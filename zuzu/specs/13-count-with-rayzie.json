@@ -1,0 +1,43 @@
+{
+ "id": 13,
+ "slug": "count-with-rayzie",
+ "format": "count_it",
+ "theme": "sky",
+ "bpm": 100,
+ "seed": 131,
+ "order": [
+  0,
+  3,
+  2,
+  1
+ ],
+ "density": 0.45,
+ "rounds": [
+  {
+   "target": "gift:red",
+   "n": 3,
+   "others": [
+    "ball:blue"
+   ],
+   "n_others": 2
+  },
+  {
+   "target": "tree",
+   "n": 4,
+   "others": [
+    "star:yellow",
+    "bell"
+   ],
+   "n_others": 3
+  },
+  {
+   "target": "snowflake:blue",
+   "n": 5,
+   "others": [
+    "mitten:red",
+    "hat:purple"
+   ],
+   "n_others": 3
+  }
+ ]
+}

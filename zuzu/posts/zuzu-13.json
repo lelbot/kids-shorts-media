@@ -1,0 +1,104 @@
+{
+  "id": "zuzu-13",
+  "video": "zuzu/videos/zuzu-13-count-with-rayzie.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 30.6,
+  "ages": "2-5",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
+  "tiktok": {
+    "caption": "How many can you count? Count along with Rayzie! A counting game for ages 2 to 5. #counting #kidslearning #toddlers #preschool",
+    "title": "How many can you count? Count along with Rayzie! A counting game for ages 2 to 5.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Count With Rayzie | Counting Game for Kids",
+    "description": "Look, think, and count along with Rayzie. A quick counting game for ages 2 to 5.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's count with Rayzie!"
+    ],
+    [
+      3.5,
+      "How many gifts? Think!"
+    ],
+    [
+      7.0,
+      "One."
+    ],
+    [
+      7.7,
+      "Two."
+    ],
+    [
+      8.4,
+      "Three."
+    ],
+    [
+      9.2,
+      "Three gifts!"
+    ],
+    [
+      10.8,
+      "How many trees? Think!"
+    ],
+    [
+      14.3,
+      "One."
+    ],
+    [
+      15.0,
+      "Two."
+    ],
+    [
+      15.7,
+      "Three."
+    ],
+    [
+      16.4,
+      "Four."
+    ],
+    [
+      17.2,
+      "Four trees!"
+    ],
+    [
+      18.8,
+      "How many snowflakes? Think!"
+    ],
+    [
+      22.3,
+      "One."
+    ],
+    [
+      23.0,
+      "Two."
+    ],
+    [
+      23.7,
+      "Three."
+    ],
+    [
+      24.4,
+      "Four."
+    ],
+    [
+      25.1,
+      "Five."
+    ],
+    [
+      25.9,
+      "Five snowflakes!"
+    ],
+    [
+      27.4,
+      "Great counting! Watch again and count with me!"
+    ]
+  ]
+}

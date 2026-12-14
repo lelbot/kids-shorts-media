@@ -1,0 +1,43 @@
+{
+ "id": 18,
+ "slug": "whats-missing",
+ "format": "whats_missing",
+ "theme": "cream",
+ "bpm": 92,
+ "seed": 181,
+ "order": [
+  3,
+  0,
+  1,
+  2
+ ],
+ "density": 0.4,
+ "rounds": [
+  {
+   "items": [
+    "tree",
+    "gift:red",
+    "bell"
+   ],
+   "missing": 1
+  },
+  {
+   "items": [
+    "mitten:blue",
+    "hat:purple",
+    "snowman",
+    "mug"
+   ],
+   "missing": 3
+  },
+  {
+   "items": [
+    "star:yellow",
+    "candycane",
+    "snowflake:blue",
+    "ball:red"
+   ],
+   "missing": 2
+  }
+ ]
+}

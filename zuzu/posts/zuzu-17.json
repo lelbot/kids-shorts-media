@@ -1,0 +1,56 @@
+{
+  "id": "zuzu-17",
+  "video": "zuzu/videos/zuzu-17-follow-rayzie.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 25.7,
+  "ages": "2-5",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
+  "tiktok": {
+    "caption": "Move along with Rayzie! A fun movement game for ages 2 to 5. #kidsdance #movementbreak #toddlers #preschool",
+    "title": "Move along with Rayzie! A fun movement game for ages 2 to 5.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Follow Rayzie | Move Along for Kids",
+    "description": "Jump, wiggle and spin along with Rayzie. A movement game for ages 2 to 5. Clear a safe space first.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Follow Rayzie! Move along with me!"
+    ],
+    [
+      3.3,
+      "Jump, jump, jump!"
+    ],
+    [
+      5.54,
+      "Jump high!"
+    ],
+    [
+      8.09,
+      "Wiggle, wiggle, wiggle!"
+    ],
+    [
+      12.87,
+      "Spin, spin, spin!"
+    ],
+    [
+      15.11,
+      "Round and round!"
+    ],
+    [
+      17.66,
+      "Wave hello! Wave, wave, wave!"
+    ],
+    [
+      22.54,
+      "Great moves! Play it again with your family!"
+    ]
+  ]
+}

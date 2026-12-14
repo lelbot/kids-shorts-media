@@ -406,5 +406,317 @@
   "file": "zuzu-12-00-alt2",
   "text": "Let's dance with Rayzie!",
   "say": "Let's dance with Ray-zee!"
+ },
+ {
+  "file": "zuzu-13-00",
+  "text": "Let's count with Rayzie!",
+  "say": "Let's count with [Rayzie](/ɹˈAzi/)!"
+ },
+ {
+  "file": "zuzu-13-01",
+  "text": "How many gifts? Think!"
+ },
+ {
+  "file": "zuzu-13-02",
+  "text": "One."
+ },
+ {
+  "file": "zuzu-13-03",
+  "text": "Two."
+ },
+ {
+  "file": "zuzu-13-04",
+  "text": "Three."
+ },
+ {
+  "file": "zuzu-13-05",
+  "text": "Three gifts!"
+ },
+ {
+  "file": "zuzu-13-06",
+  "text": "How many trees? Think!"
+ },
+ {
+  "file": "zuzu-13-07",
+  "text": "One."
+ },
+ {
+  "file": "zuzu-13-08",
+  "text": "Two."
+ },
+ {
+  "file": "zuzu-13-09",
+  "text": "Three."
+ },
+ {
+  "file": "zuzu-13-10",
+  "text": "Four."
+ },
+ {
+  "file": "zuzu-13-11",
+  "text": "Four trees!"
+ },
+ {
+  "file": "zuzu-13-12",
+  "text": "How many snowflakes? Think!"
+ },
+ {
+  "file": "zuzu-13-13",
+  "text": "One."
+ },
+ {
+  "file": "zuzu-13-14",
+  "text": "Two."
+ },
+ {
+  "file": "zuzu-13-15",
+  "text": "Three."
+ },
+ {
+  "file": "zuzu-13-16",
+  "text": "Four."
+ },
+ {
+  "file": "zuzu-13-17",
+  "text": "Five."
+ },
+ {
+  "file": "zuzu-13-18",
+  "text": "Five snowflakes!"
+ },
+ {
+  "file": "zuzu-13-19",
+  "text": "Great counting! Watch again and count with me!"
+ },
+ {
+  "file": "zuzu-14-00",
+  "text": "Can you guess the shadow?"
+ },
+ {
+  "file": "zuzu-14-01",
+  "text": "What is the shadow? Think!"
+ },
+ {
+  "file": "zuzu-14-02",
+  "text": "Ta-da! It's a tree!"
+ },
+ {
+  "file": "zuzu-14-03",
+  "text": "What is the shadow? Think!"
+ },
+ {
+  "file": "zuzu-14-04",
+  "text": "Ta-da! It's a mitten!"
+ },
+ {
+  "file": "zuzu-14-05",
+  "text": "What is the shadow? Think!"
+ },
+ {
+  "file": "zuzu-14-06",
+  "text": "Ta-da! It's a snowman!"
+ },
+ {
+  "file": "zuzu-14-07",
+  "text": "Great guessing! Watch again and guess with me!"
+ },
+ {
+  "file": "zuzu-15-00",
+  "text": "Let's learn feelings with Rayzie!",
+  "say": "Let's learn feelings with [Rayzie](/ɹˈAzi/)!"
+ },
+ {
+  "file": "zuzu-15-01",
+  "text": "How does Rayzie feel?",
+  "say": "How does [Rayzie](/ɹˈAzi/) feel?"
+ },
+ {
+  "file": "zuzu-15-02",
+  "text": "Happy! Rayzie feels happy!",
+  "say": "Happy! [Rayzie](/ɹˈAzi/) feels happy!"
+ },
+ {
+  "file": "zuzu-15-03",
+  "text": "And now? How does Rayzie feel?",
+  "say": "And now? How does [Rayzie](/ɹˈAzi/) feel?"
+ },
+ {
+  "file": "zuzu-15-04",
+  "text": "Excited! Rayzie feels excited!",
+  "say": "Excited! [Rayzie](/ɹˈAzi/) feels excited!"
+ },
+ {
+  "file": "zuzu-15-05",
+  "text": "And now? How does Rayzie feel?",
+  "say": "And now? How does [Rayzie](/ɹˈAzi/) feel?"
+ },
+ {
+  "file": "zuzu-15-06",
+  "text": "Surprised! Rayzie feels surprised!",
+  "say": "Surprised! [Rayzie](/ɹˈAzi/) feels surprised!"
+ },
+ {
+  "file": "zuzu-15-07",
+  "text": "And now? How does Rayzie feel?",
+  "say": "And now? How does [Rayzie](/ɹˈAzi/) feel?"
+ },
+ {
+  "file": "zuzu-15-08",
+  "text": "Sleepy! Rayzie feels sleepy!",
+  "say": "Sleepy! [Rayzie](/ɹˈAzi/) feels sleepy!"
+ },
+ {
+  "file": "zuzu-15-09",
+  "text": "Great job! Can you make a happy face?"
+ },
+ {
+  "file": "zuzu-16-00",
+  "text": "It's pattern time with Rayzie!",
+  "say": "It's pattern time with [Rayzie](/ɹˈAzi/)!"
+ },
+ {
+  "file": "zuzu-16-01",
+  "text": "What comes next? Think!"
+ },
+ {
+  "file": "zuzu-16-02",
+  "text": "Yes! A blue ornament!"
+ },
+ {
+  "file": "zuzu-16-03",
+  "text": "What comes next? Think!"
+ },
+ {
+  "file": "zuzu-16-04",
+  "text": "Yes! A red gift!"
+ },
+ {
+  "file": "zuzu-16-05",
+  "text": "What comes next? Think!"
+ },
+ {
+  "file": "zuzu-16-06",
+  "text": "Yes! A tree!"
+ },
+ {
+  "file": "zuzu-16-07",
+  "text": "Great patterns! Watch again and play along!"
+ },
+ {
+  "file": "zuzu-17-00",
+  "text": "Follow Rayzie! Move along with me!",
+  "say": "Follow [Rayzie](/ɹˈAzi/)! Move along with me!"
+ },
+ {
+  "file": "zuzu-17-01",
+  "text": "Jump, jump, jump!"
+ },
+ {
+  "file": "zuzu-17-02",
+  "text": "Jump high!"
+ },
+ {
+  "file": "zuzu-17-03",
+  "text": "Wiggle, wiggle, wiggle!"
+ },
+ {
+  "file": "zuzu-17-04",
+  "text": "Spin, spin, spin!"
+ },
+ {
+  "file": "zuzu-17-05",
+  "text": "Round and round!"
+ },
+ {
+  "file": "zuzu-17-06",
+  "text": "Wave hello! Wave, wave, wave!"
+ },
+ {
+  "file": "zuzu-17-07",
+  "text": "Great moves! Play it again with your family!"
+ },
+ {
+  "file": "zuzu-18-00",
+  "text": "Look closely with Rayzie!",
+  "say": "Look closely with [Rayzie](/ɹˈAzi/)!"
+ },
+ {
+  "file": "zuzu-18-01",
+  "text": "Look carefully!"
+ },
+ {
+  "file": "zuzu-18-02",
+  "text": "Which one is missing? Think!"
+ },
+ {
+  "file": "zuzu-18-03",
+  "text": "Yes! The gift!"
+ },
+ {
+  "file": "zuzu-18-04",
+  "text": "Look carefully!"
+ },
+ {
+  "file": "zuzu-18-05",
+  "text": "Which one is missing? Think!"
+ },
+ {
+  "file": "zuzu-18-06",
+  "text": "Yes! The mug!"
+ },
+ {
+  "file": "zuzu-18-07",
+  "text": "Look carefully!"
+ },
+ {
+  "file": "zuzu-18-08",
+  "text": "Which one is missing? Think!"
+ },
+ {
+  "file": "zuzu-18-09",
+  "text": "Yes! The snowflake!"
+ },
+ {
+  "file": "zuzu-18-10",
+  "text": "Super memory! Watch again and play along!"
+ },
+ {
+  "file": "zuzu-19-00",
+  "text": "Let's take slow breaths with Rayzie.",
+  "say": "Let's take slow breaths with [Rayzie](/ɹˈAzi/)."
+ },
+ {
+  "file": "zuzu-19-01",
+  "text": "Breathe in.",
+  "speed": 0.78
+ },
+ {
+  "file": "zuzu-19-02",
+  "text": "And breathe out.",
+  "speed": 0.78
+ },
+ {
+  "file": "zuzu-19-03",
+  "text": "In.",
+  "speed": 0.78
+ },
+ {
+  "file": "zuzu-19-04",
+  "text": "And out.",
+  "speed": 0.78
+ },
+ {
+  "file": "zuzu-19-05",
+  "text": "In.",
+  "speed": 0.78
+ },
+ {
+  "file": "zuzu-19-06",
+  "text": "And out.",
+  "speed": 0.78
+ },
+ {
+  "file": "zuzu-19-07",
+  "text": "Nice and calm. Good job!"
  }
 ]

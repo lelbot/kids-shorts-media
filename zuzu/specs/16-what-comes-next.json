@@ -1,0 +1,47 @@
+{
+ "id": 16,
+ "slug": "what-comes-next",
+ "format": "pattern",
+ "theme": "mint",
+ "bpm": 96,
+ "seed": 161,
+ "order": [
+  2,
+  3,
+  0,
+  1
+ ],
+ "density": 0.45,
+ "rounds": [
+  {
+   "seq": [
+    "ball:red",
+    "ball:blue",
+    "ball:red",
+    "ball:blue",
+    "ball:red"
+   ],
+   "ans": "ball:blue"
+  },
+  {
+   "seq": [
+    "tree",
+    "tree",
+    "gift:red",
+    "tree",
+    "tree"
+   ],
+   "ans": "gift:red"
+  },
+  {
+   "seq": [
+    "star:yellow",
+    "bell",
+    "tree",
+    "star:yellow",
+    "bell"
+   ],
+   "ans": "tree"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "zuzu-14",
+  "video": "zuzu/videos/zuzu-14-guess-the-shadow.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 26.4,
+  "ages": "2-5",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
+  "tiktok": {
+    "caption": "Can you guess the shadow? A fun guessing game with Rayzie for ages 2 to 5. #guessinggame #kidslearning #toddlers #preschool",
+    "title": "Can you guess the shadow? A fun guessing game with Rayzie for ages 2 to 5.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "Guess the Shadow | Kids Guessing Game",
+    "description": "Look at the shadow, think, then see what it is. A guessing game for ages 2 to 5.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Can you guess the shadow?"
+    ],
+    [
+      3.5,
+      "What is the shadow? Think!"
+    ],
+    [
+      7.7,
+      "Ta-da! It's a tree!"
+    ],
+    [
+      10.1,
+      "What is the shadow? Think!"
+    ],
+    [
+      14.3,
+      "Ta-da! It's a mitten!"
+    ],
+    [
+      16.7,
+      "What is the shadow? Think!"
+    ],
+    [
+      20.9,
+      "Ta-da! It's a snowman!"
+    ],
+    [
+      23.2,
+      "Great guessing! Watch again and guess with me!"
+    ]
+  ]
+}

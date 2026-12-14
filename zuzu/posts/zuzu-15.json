@@ -1,0 +1,64 @@
+{
+  "id": "zuzu-15",
+  "video": "zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
+  "link": "see zuzu/links.json (checked by the link-check Action)",
+  "seconds": 28.0,
+  "ages": "2-5",
+  "status": "Ready in reserve. Not scheduled or posted anywhere.",
+  "audio": "original music and sound effects made in code, plus an AI-generated narrator voice (Kokoro-82M, Apache-2.0 licence)",
+  "tiktok": {
+    "caption": "How does Rayzie feel? Learn feeling words with Rayzie! For ages 2 to 5. #feelings #kidslearning #toddlers #preschool",
+    "title": "How does Rayzie feel? Learn feeling words with Rayzie! For ages 2 to 5.",
+    "isAiGenerated": true
+  },
+  "youtube_short": {
+    "title": "How Does Rayzie Feel? | Feelings for Kids",
+    "description": "Look at Rayzie's face and learn feeling words: happy, excited, surprised and sleepy. For ages 2 to 5.",
+    "categoryId": "27",
+    "madeForKids": true,
+    "isAiGenerated": true,
+    "privacy": "public"
+  },
+  "voice_cues": [
+    [
+      0.3,
+      "Let's learn feelings with Rayzie!"
+    ],
+    [
+      3.2,
+      "How does Rayzie feel?"
+    ],
+    [
+      6.0,
+      "Happy! Rayzie feels happy!"
+    ],
+    [
+      8.6,
+      "And now? How does Rayzie feel?"
+    ],
+    [
+      11.4,
+      "Excited! Rayzie feels excited!"
+    ],
+    [
+      14.0,
+      "And now? How does Rayzie feel?"
+    ],
+    [
+      16.8,
+      "Surprised! Rayzie feels surprised!"
+    ],
+    [
+      19.4,
+      "And now? How does Rayzie feel?"
+    ],
+    [
+      22.2,
+      "Sleepy! Rayzie feels sleepy!"
+    ],
+    [
+      24.8,
+      "Great job! Can you make a happy face?"
+    ]
+  ]
+}
