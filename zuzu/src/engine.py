@@ -601,10 +601,10 @@ class Breathe(Base):
         self.cues = []; self.speed = {}
         for c in range(self.cyc):
             a = self.T0 + c * 2 * self.PH
-            self.cues += [(a + 0.15, 'Breathe in.' if c == 0 else 'In.'), (a + self.PH + 0.15, 'And breathe out.' if c == 0 else 'And out.')]
+            self.cues += [(a + 0.15, 'Breathe in.' if c == 0 else 'And breathe in.'), (a + self.PH + 0.15, 'And breathe out.' if c == 0 else 'And out.')]
         self.OUT0 = self.T0 + 2 * self.PH * self.cyc; self.finish_setup()
         for i, (t, x) in enumerate(self.cues):
-            if x in ('Breathe in.', 'In.', 'And breathe out.', 'And out.'): self.speed[i] = 0.78
+            if x in ('Breathe in.', 'And breathe in.', 'And breathe out.', 'And out.'): self.speed[i] = 0.78
 
     def sheet_times(self):
         return [1.5, self.T0 + 1.6, self.T0 + self.PH - 0.1, self.T0 + self.PH + 1.8, self.T0 + 2 * self.PH - 0.1, self.OUT0 + 1.6, self.DUR - 0.2]

@@ -11,7 +11,9 @@ The star was first called Zuzu, which clashed with an existing kids' channel, so
 | `posts/` | One JSON per video: TikTok caption, YouTube Shorts title and description, and the narration lines with their start times. |
 | `links.json` | Written by the "Check Zuzu video links" Action. For each video it holds the public direct link (jsDelivr, pinned to a commit) and an alternate link, and whether the file served matches the file in the repo. |
 | `voice/` | Narration: `lines.json` (every spoken line), then the clips, `clips.json` and a log once the "Make Zuzu narration" Action has run (Kokoro-82M, Apache-2.0, free). |
-| `src/` | The code that draws and scores each video (`python3 -I src/vNN.py`, `python3 -I src/vNN.py sheet` for a contact sheet). Needs ffmpeg, OpenCV, numpy, scipy and Pillow. Set `ZUZU_OUT` to choose the output folder. |
+| `src/` | The code that draws and scores each video. Videos 01 to 12 are one script each (`python3 -I src/vNN.py`, `python3 -I src/vNN.py sheet` for a contact sheet). Videos 13 and later are made by the episode engine from a spec (`engine.py`, `icons.py`, `episode.py`). Needs ffmpeg, OpenCV, numpy, scipy and Pillow. Set `ZUZU_OUT` to choose the output folder. |
+| `specs/` | One small JSON per engine video (`NN-slug.json`): the game format, the pictures, the words, the theme and the music settings. |
+| `WEEKLY.md` | The runbook the weekly scheduled task follows: how to write specs, render, voice, check, publish and queue new videos in Buffer. |
 
 | Video | Idea | Ages |
 |---|---|---|
@@ -25,7 +27,14 @@ The star was first called Zuzu, which clashed with an existing kids' channel, so
 | 10 | Why can you see your breath? | 6-10 |
 | 11 | Find the different one | 3-6 |
 | 12 | Freeze dance | 2-7 |
+| 13 | Count with Rayzie (gifts, trees, snowflakes) | 2-5 |
+| 14 | Guess the shadow | 2-5 |
+| 15 | How does Rayzie feel? | 2-5 |
+| 16 | What comes next? (patterns) | 3-6 |
+| 17 | Follow Rayzie (jump, wiggle, spin, wave) | 2-5 |
+| 18 | What's missing? (memory) | 3-6 |
+| 19 | Breathe with Rayzie (calm) | 2-6 |
 
 Each video has original music, sound effects, big on-screen text and a narrator voice (AI-generated with Kokoro-82M, Apache-2.0 licence, free to use commercially). The narration lines and their start times are in `posts/*.json`; `src/add_voice.py` mixes them in. The versions without a voice are still in the history at commit 931438a (video 1 at 8078227).
 
-Nothing in this folder is posted by itself. Posts are queued in Buffer only after the channel owner approves them.
+Posts go to Buffer only through the steps in `WEEKLY.md`, which the channel owner asked for on 14 Dec 2026 (new videos added to the queue every week). Nobody has heard the final mixes yet: the narration is checked by software only (a speech recogniser on each clip), so a person should listen to each new video once.
