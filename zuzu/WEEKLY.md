@@ -72,23 +72,31 @@ Only name a colour in a spec when it matters (the narrator then says it).
 Theme calendar: Dec 14 to Jan 3 winter and New Year (tree, gift, bell, mitten, hat, mug, snowman, snowflake, star, balloon); Jan to Feb snow and hearts; Mar to May spring (flower, sun, cloud, apple, fish, balloon); Jun to Aug summer (sun, boat, fish, car, rocket, apple); Sep to Nov autumn and school (apple, car, hat, mug, cloud).
 Need a new kind of game? Add a class to `src/engine.py` (copy the nearest one) and a row above.
 
-## 4. Look, render, voice
+## 4. Look, voice, render
+
+Order matters since the v2 engine: Rayzie's mouth follows the real narration clips, so the narration comes before the final render.
 
 ```
 export ZUZU_OUT=/home/claude/out; mkdir -p $ZUZU_OUT
-python3 -I zuzu/src/episode.py list                 # every spec loads; lengths 22-33 s
-python3 -I zuzu/src/episode.py NN sheet             # contact sheet in $ZUZU_OUT/vNN_sheet.png: open it with Read and check text fits, nothing overlaps
-python3 -I zuzu/src/episode.py NN render            # picture + music -> $ZUZU_OUT/zuzu-NN-slug.mp4 and vNN.wav (about 12 s each)
+python3 -I zuzu/src/episode.py list                 # every spec loads; lengths 22-34 s
+python3 -I zuzu/src/episode.py NN sheet             # contact sheet in $ZUZU_OUT/vNN_sheet.png: open it with Read
 python3 -I zuzu/src/episode.py NN prep              # zuzu/posts/zuzu-NN.json and the new lines in zuzu/voice/lines.json
 ```
 
-Fix any layout problem in the spec (or the engine) and look again before rendering. Then commit the specs, posts and `zuzu/voice/lines.json` and push:
+Open every sheet and check: the pictures are on the ground before the question appears, nothing overlaps (pictures, Rayzie, captions), text fits, the podium or board is gone in the last seconds, the last frame leads back to the first.
+Fix any layout problem in the spec (or the engine) and look again. The stills are drawn with a stand-in mouth until the clips exist. Then commit the specs, posts and `zuzu/voice/lines.json` and push:
 `git -c user.name=Claude -c user.email=noreply@anthropic.com commit` with the message ending in the two trailer lines
 `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` and `Claude-Session: <this session's URL>`, then
 `git pull --rebase` (stash first if needed) and `git -c push.negotiate=true push origin HEAD:main`.
 
 The push starts the Action "Make Zuzu narration" (Kokoro voice, then a speech check). Wait for it:
 `gh run list --repo lelbot/kids-shorts-media --workflow "Make Zuzu narration" --limit 1 --json databaseId,status,conclusion`, repeat every minute (it takes 5 to 15 minutes), then `git pull --rebase`.
+When it is done, `git pull --rebase` and render (60 fps with motion blur, about 1 to 2 minutes a video; the lip-sync reads the clips):
+
+```
+python3 -I zuzu/src/episode.py NN render            # picture + music -> $ZUZU_OUT/zuzu-NN-slug.mp4 and vNN.wav
+```
+
 If a clip in `zuzu/voice/check.json` scores under 0.8 and the heard text really differs (a heard "Razi", "Razy" or "Raisie" for Rayzie, or "Tada" for "Ta-da", is expected), fix it: either add an alternative take to `lines.json` (`NN-II-alt1` with a different `say` or `speed`) and name it in `zuzu/voice/pick.json`, or reword the line in the spec/engine and run `episode.py NN prep` again (it removes the stale clip). Lone one-word cues such as "In." are often misheard (as "Zen"), so write cues as at least two words. Push and wait again.
 
 ## 5. Mix and check
@@ -98,8 +106,9 @@ for n in ...; do python3 -I zuzu/src/add_voice.py $n --bed-dir $ZUZU_OUT --video
 ```
 
 Read the printed table: no line may be "late" by more than 0.35 s or "runs past the end". Then for every finished video:
-- duration matches `seconds` in its manifest (ffprobe), 1080x1920, h264 + aac, under 20 MB;
+- duration matches `seconds` in its manifest (ffprobe), 1080x1920, 60 fps, h264 + aac, under 20 MB;
 - loudness about -17 LUFS and true peak under -1.5 dB (`ffmpeg -i f.mp4 -af ebur128=peak=true -f null -`);
+- the mix table shows every cue starting where the picture expects it (the pictures are timed to the cues, so a "late" line means Rayzie's mouth and the words drift apart);
 - three stills from the final file (`ffmpeg -ss T -i f.mp4 -frames:v 1 s.png`: one early, one mid, one at the end) opened with Read.
 
 No speech recogniser is installed in the sandbox, so nobody has heard the final mixes. Say so in the report.

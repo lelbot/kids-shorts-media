@@ -424,7 +424,7 @@ class Pattern(Quiz):
         ph = phrase(ans); a = article(ph); t_in = [0.35 + 0.30 * k for k in range(5)]; last = t_in[-1] + self.HOP
         q = last + 0.25; rev = q + 3.0
         return dict(seq=seq, ans=ans, t_in=t_in, q_t=q, rev=rev, len=rev + 2.1, q_top='What comes\nnext?', top_ans='Yes!', bot_ans=f'{a.capitalize()} {ph}!', cheer_t=rev,
-                    cues=[(0.35, 'Look at the pattern.'), (q + 0.05, 'What comes next? Think!'), (rev, f'Yes! {a.capitalize()} {ph}!')],
+                    cues=[(0.35, 'Look at the pattern, friends!'), (q + 0.05, 'What comes next? Think!'), (rev, f'Yes! {a.capitalize()} {ph}!')],
                     watch=[(t_in[k] + self.HOP, (self.SLOTS[k][0], self.SLOTS[k][1] - self.HALF)) for k in range(5)], hops=[(rev, 70)])
 
     def board(self, img, t, r, rt):
