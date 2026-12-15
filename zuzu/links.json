@@ -320,227 +320,227 @@
     "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@97fc19692bb15fdceccc487f72cc937321275e2e/zuzu/videos/zuzu-12-freeze-dance.mp4"
   },
   "zuzu-13-count-with-rayzie.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-13-count-with-rayzie.mp4",
-    "bytes": 2729718,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-13-count-with-rayzie.mp4",
+    "bytes": 5235342,
     "checks": [
       {
-        "bytes": 2729718,
+        "bytes": 5235342,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "b9b476af585e7b51480f7e233a427a9457cfedc3cb85e50c98ca3ebdde68d6bb",
+        "sha256": "e1863fd8455e212f64293411a95307f5b91daf55d781c720482938423144451b",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-13-count-with-rayzie.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-13-count-with-rayzie.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2729718,
+        "bytes": 5235342,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "b9b476af585e7b51480f7e233a427a9457cfedc3cb85e50c98ca3ebdde68d6bb",
+        "sha256": "e1863fd8455e212f64293411a95307f5b91daf55d781c720482938423144451b",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-13-count-with-rayzie.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-13-count-with-rayzie.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "b9b476af585e7b51480f7e233a427a9457cfedc3cb85e50c98ca3ebdde68d6bb",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-13-count-with-rayzie.mp4"
+    "sha256": "e1863fd8455e212f64293411a95307f5b91daf55d781c720482938423144451b",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-13-count-with-rayzie.mp4"
   },
   "zuzu-14-guess-the-shadow.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-14-guess-the-shadow.mp4",
-    "bytes": 2284516,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-14-guess-the-shadow.mp4",
+    "bytes": 3757584,
     "checks": [
       {
-        "bytes": 2284516,
+        "bytes": 3757584,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "0e125841571579afe042afaf242547dee3d2e24abbcc328ab9cfb00f40c40d81",
+        "sha256": "744fdbceb08beacea67bc8067a0350b0fdc082335efdc3e397c93947a2d99b3c",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-14-guess-the-shadow.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-14-guess-the-shadow.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2284516,
+        "bytes": 3757584,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "0e125841571579afe042afaf242547dee3d2e24abbcc328ab9cfb00f40c40d81",
+        "sha256": "744fdbceb08beacea67bc8067a0350b0fdc082335efdc3e397c93947a2d99b3c",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-14-guess-the-shadow.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-14-guess-the-shadow.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "0e125841571579afe042afaf242547dee3d2e24abbcc328ab9cfb00f40c40d81",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-14-guess-the-shadow.mp4"
+    "sha256": "744fdbceb08beacea67bc8067a0350b0fdc082335efdc3e397c93947a2d99b3c",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-14-guess-the-shadow.mp4"
   },
   "zuzu-15-how-does-rayzie-feel.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
-    "bytes": 2454960,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
+    "bytes": 3770412,
     "checks": [
       {
-        "bytes": 2454960,
+        "bytes": 3770412,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "2138f32a791af1a485c19ca2ce05ccfbc1af30125575e3b6c7e7daae7124db8d",
+        "sha256": "aa615a3e4a3cce5635ee544eb4a97516f258ff02f81b487c4a7c2b30af314783",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2454960,
+        "bytes": 3770412,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "2138f32a791af1a485c19ca2ce05ccfbc1af30125575e3b6c7e7daae7124db8d",
+        "sha256": "aa615a3e4a3cce5635ee544eb4a97516f258ff02f81b487c4a7c2b30af314783",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "2138f32a791af1a485c19ca2ce05ccfbc1af30125575e3b6c7e7daae7124db8d",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4"
+    "sha256": "aa615a3e4a3cce5635ee544eb4a97516f258ff02f81b487c4a7c2b30af314783",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-15-how-does-rayzie-feel.mp4"
   },
   "zuzu-16-what-comes-next.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-16-what-comes-next.mp4",
-    "bytes": 2131012,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-16-what-comes-next.mp4",
+    "bytes": 3652091,
     "checks": [
       {
-        "bytes": 2131012,
+        "bytes": 3652091,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "9c6c2c8d0d3073b7c0fbd2de96e561756f03f7c459573539089e2c46117d0073",
+        "sha256": "6170c734d96929d0a2abd6a8fda47fe3ab443f8a36db0a6db2aa025ee062bd72",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-16-what-comes-next.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-16-what-comes-next.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2131012,
+        "bytes": 3652091,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "9c6c2c8d0d3073b7c0fbd2de96e561756f03f7c459573539089e2c46117d0073",
+        "sha256": "6170c734d96929d0a2abd6a8fda47fe3ab443f8a36db0a6db2aa025ee062bd72",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-16-what-comes-next.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-16-what-comes-next.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "9c6c2c8d0d3073b7c0fbd2de96e561756f03f7c459573539089e2c46117d0073",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-16-what-comes-next.mp4"
+    "sha256": "6170c734d96929d0a2abd6a8fda47fe3ab443f8a36db0a6db2aa025ee062bd72",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-16-what-comes-next.mp4"
   },
   "zuzu-17-follow-rayzie.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-17-follow-rayzie.mp4",
-    "bytes": 2697761,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-17-follow-rayzie.mp4",
+    "bytes": 4616463,
     "checks": [
       {
-        "bytes": 2697761,
+        "bytes": 4616463,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "22d62023cdf448a64c62ce386a6a267ede7854ad3e959887b04c3790bbc9cd89",
+        "sha256": "1b737f778f826127830914e985536aaa0e59897b915ff4aa850faecd67b371d8",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-17-follow-rayzie.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-17-follow-rayzie.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2697761,
+        "bytes": 4616463,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "22d62023cdf448a64c62ce386a6a267ede7854ad3e959887b04c3790bbc9cd89",
+        "sha256": "1b737f778f826127830914e985536aaa0e59897b915ff4aa850faecd67b371d8",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-17-follow-rayzie.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-17-follow-rayzie.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "22d62023cdf448a64c62ce386a6a267ede7854ad3e959887b04c3790bbc9cd89",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-17-follow-rayzie.mp4"
+    "sha256": "1b737f778f826127830914e985536aaa0e59897b915ff4aa850faecd67b371d8",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-17-follow-rayzie.mp4"
   },
   "zuzu-18-whats-missing.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-18-whats-missing.mp4",
-    "bytes": 2696993,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-18-whats-missing.mp4",
+    "bytes": 4280823,
     "checks": [
       {
-        "bytes": 2696993,
+        "bytes": 4280823,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "f2091e64c77aaa50e079624218086e06bd24adb7a458727d2d84fe0540dc2d10",
+        "sha256": "4e7895b97a6377ca66eb2abdece25699989bb2a87cd5e44ce00134bad2344022",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-18-whats-missing.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-18-whats-missing.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 2696993,
+        "bytes": 4280823,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "f2091e64c77aaa50e079624218086e06bd24adb7a458727d2d84fe0540dc2d10",
+        "sha256": "4e7895b97a6377ca66eb2abdece25699989bb2a87cd5e44ce00134bad2344022",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-18-whats-missing.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-18-whats-missing.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "f2091e64c77aaa50e079624218086e06bd24adb7a458727d2d84fe0540dc2d10",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-18-whats-missing.mp4"
+    "sha256": "4e7895b97a6377ca66eb2abdece25699989bb2a87cd5e44ce00134bad2344022",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-18-whats-missing.mp4"
   },
   "zuzu-19-breathe-with-rayzie.mp4": {
-    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
-    "bytes": 1839090,
+    "alternate_url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
+    "bytes": 2496858,
     "checks": [
       {
-        "bytes": 1839090,
+        "bytes": 2496858,
         "content_type": "video/mp4",
         "error": "",
         "kind": "jsdelivr",
         "same_file": true,
-        "sha256": "55dc6d24536630417281fc891f52da696e04238fde73366f122d9d57a9d22786",
+        "sha256": "7cfdf35d4a03c28c3451df2cbfdfe909c01fa6d950ea2cca3456f6d68e95afed",
         "status": 200,
-        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
+        "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
         "video_content_type": true
       },
       {
-        "bytes": 1839090,
+        "bytes": 2496858,
         "content_type": "application/octet-stream",
         "error": "",
         "kind": "raw",
         "same_file": true,
-        "sha256": "55dc6d24536630417281fc891f52da696e04238fde73366f122d9d57a9d22786",
+        "sha256": "7cfdf35d4a03c28c3451df2cbfdfe909c01fa6d950ea2cca3456f6d68e95afed",
         "status": 200,
-        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
+        "url": "https://raw.githubusercontent.com/lelbot/kids-shorts-media/ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4",
         "video_content_type": false
       }
     ],
-    "commit": "8fe230b5ee58bf3b5fd6a90e06decd212289fe67",
+    "commit": "ee712615a2fda8864bbf25cd539ec1c8eaed4d80",
     "ok": true,
-    "sha256": "55dc6d24536630417281fc891f52da696e04238fde73366f122d9d57a9d22786",
-    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@8fe230b5ee58bf3b5fd6a90e06decd212289fe67/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4"
+    "sha256": "7cfdf35d4a03c28c3451df2cbfdfe909c01fa6d950ea2cca3456f6d68e95afed",
+    "url": "https://cdn.jsdelivr.net/gh/lelbot/kids-shorts-media@ee712615a2fda8864bbf25cd539ec1c8eaed4d80/zuzu/videos/zuzu-19-breathe-with-rayzie.mp4"
   }
 }
