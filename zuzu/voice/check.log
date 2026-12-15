@@ -1,6 +1,6 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 1.00  zuzu-01-00  expected: "Can you guess what's hiding in the box?"  heard: "Can you guess what's hiding in the box?"
-1.00  zuzu-01-01  expected: 'Three.'  heard: '3'
+1.00  zuzu-01-01  expected: 'Three.'  heard: '3.'
 1.00  zuzu-01-02  expected: 'Two.'  heard: '2.'
 1.00  zuzu-01-03  expected: 'One!'  heard: '1'
 1.00  zuzu-01-04  expected: 'Is it big?'  heard: 'Is it big?'
@@ -37,7 +37,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-06-04  expected: 'Blue! A blue hat!'  heard: 'Blue a blue hat'
 1.00  zuzu-06-05  expected: 'I see something yellow!'  heard: 'I see something yellow.'
 1.00  zuzu-06-06  expected: "Yellow! That's me!"  heard: "Yellow, that's me."
-1.00  zuzu-06-07  expected: 'Go on your own color hunt with a grown-up!'  heard: 'Go on your own color hunt with a grown up.'
+1.00  zuzu-06-07  expected: 'Go on your own color hunt with a grown-up!'  heard: 'Go on your own color hunt with a grown-up.'
 1.00  zuzu-07-00  expected: 'Three shapes, three snowflakes!'  heard: 'Three shapes, three snowflakes.'
 1.00  zuzu-07-01  expected: 'A circle! It goes round and round.'  heard: 'A circle, it goes round and round.'
 1.00  zuzu-07-02  expected: 'A square! Four sides, all the same.'  heard: 'A square, four sides all the same.'
@@ -50,12 +50,12 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-08-04  expected: 'Four.'  heard: '4.'
 1.00  zuzu-08-05  expected: 'Five!'  heard: '5.'
 0.00  zuzu-08-06  expected: 'Six.'  heard: "It's Exa."
-1.00  zuzu-08-07  expected: 'Seven.'  heard: '7'
+1.00  zuzu-08-07  expected: 'Seven.'  heard: '7.'
 1.00  zuzu-08-08  expected: 'Eight.'  heard: '8.'
-1.00  zuzu-08-09  expected: 'Nine.'  heard: '9.'
+1.00  zuzu-08-09  expected: 'Nine.'  heard: '9'
 1.00  zuzu-08-10  expected: 'Ten!'  heard: '10'
 1.00  zuzu-08-11  expected: 'Ten twinkly stars! Hooray!'  heard: '10 Twinkly Stars, Hooray.'
-1.00  zuzu-08-12  expected: 'Count them again with a grown-up!'  heard: 'Count them again with a grown-up.'
+1.00  zuzu-08-12  expected: 'Count them again with a grown-up!'  heard: 'Count them again with a grown up.'
 1.00  zuzu-09-00  expected: "Let's make a paper snowflake in three steps!"  heard: "Let's make a paper snowflake in three steps."
 1.00  zuzu-09-01  expected: 'Step one. Fold a paper circle in half, then in half again, and once more.'  heard: 'Step 1. Fold a paper circle in half, then in half again, and once more.'
 1.00  zuzu-09-02  expected: 'Step two. Ask a grown-up to cut small shapes along the edges.'  heard: 'Step 2. Ask a grown-up to cut small shapes along the edges.'
@@ -66,7 +66,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-10-01  expected: "Your breath is warm, and it has water in it that you can't see."  heard: "Your breath is warm, and it has water in it that you can't see."
 1.00  zuzu-10-02  expected: 'When it meets cold air, the water turns into tiny drops.'  heard: 'When it meets cold air, the water turns into tiny drops.'
 1.00  zuzu-10-03  expected: 'Lots of tiny drops make a little cloud!'  heard: 'Lots of tiny drops make a little cloud.'
-1.00  zuzu-10-04  expected: 'That cloud is your breath. Try it outside on a cold day with a grown-up!'  heard: 'That cloud is your breath, try it outside on a cold day with a grown-up.'
+1.00  zuzu-10-04  expected: 'That cloud is your breath. Try it outside on a cold day with a grown-up!'  heard: 'That cloud is your breath. Try it outside on a cold day with a grown-up.'
 1.00  zuzu-11-00  expected: 'Which one is different? Think!'  heard: 'Which one is different? Think.'
 1.00  zuzu-11-01  expected: 'Yes! The red one!'  heard: 'Yes, the red one.'
 1.00  zuzu-11-02  expected: 'Which one is different? Think!'  heard: 'Which one is different? Think.'
@@ -82,9 +82,9 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-12-06  expected: 'Freeze!'  heard: 'Freeze.'
 1.00  zuzu-12-07  expected: 'Great dancing!'  heard: 'Great dancing.'
 0.00  zuzu-04-03-alt1  expected: 'Wobble. Wobble. Wobble!'  heard: 'Wabble, wabble, wabble.'
-0.00  zuzu-04-03-alt2  expected: 'Wobble, wobble, wobble.'  heard: 'Wabbel Wabbel Wabbers'
+0.00  zuzu-04-03-alt2  expected: 'Wobble, wobble, wobble.'  heard: 'Wabbel wabbel wabbers'
 0.67  zuzu-04-04-alt1  expected: 'Woah! It fell.'  heard: 'Well, it fell.'
-0.67  zuzu-04-04-alt2  expected: 'Whoa. It fell.'  heard: 'Woah, it fell.'
+1.00  zuzu-04-04-alt2  expected: 'Whoa. It fell.'  heard: 'Whoa, it fell.'
 0.00  zuzu-04-06-alt1  expected: 'Plop.'  heard: 'Plapped.'
 0.00  zuzu-04-06-alt2  expected: 'Plop plop!'  heard: 'Plap, Plap.'
 0.75  zuzu-06-02-alt1  expected: 'Red. A red mitten!'  heard: 'Red a red mitt.'
@@ -92,7 +92,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 0.00  zuzu-08-06-alt1  expected: 'Six!'  heard: "It's Exa."
 0.00  zuzu-08-06-alt2  expected: 'Six,'  heard: "It's exit."
 0.00  zuzu-08-06-alt3  expected: 'Six.'  heard: "It's Exa."
-0.00  zuzu-08-06-alt4  expected: 'Six.'  heard: 'Sexa'
+0.00  zuzu-08-06-alt4  expected: 'Six.'  heard: 'Sexa.'
 0.00  zuzu-08-06-alt5  expected: '...Six!'  heard: 'I6.'
 0.50  zuzu-08-06-alt6  expected: 'Six, six.'  heard: 'Zika 6.'
 1.00  zuzu-06-02-alt3  expected: 'Red. A red mitten!'  heard: 'Red a red mitten.'
@@ -106,14 +106,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-13-04  expected: 'Three.'  heard: '3.'
 1.00  zuzu-13-05  expected: 'Three gifts!'  heard: 'Three gifts.'
 1.00  zuzu-13-06  expected: 'How many trees? Think!'  heard: 'How many trees think?'
-1.00  zuzu-13-07  expected: 'One.'  heard: '1'
+1.00  zuzu-13-07  expected: 'One.'  heard: '1.'
 1.00  zuzu-13-08  expected: 'Two.'  heard: '2.'
 1.00  zuzu-13-09  expected: 'Three.'  heard: '3.'
 1.00  zuzu-13-10  expected: 'Four.'  heard: '4.'
 1.00  zuzu-13-11  expected: 'Four trees!'  heard: 'Four trees.'
 1.00  zuzu-13-12  expected: 'How many snowflakes? Think!'  heard: 'How many snowflakes think?'
 1.00  zuzu-13-13  expected: 'One.'  heard: '1'
-1.00  zuzu-13-14  expected: 'Two.'  heard: 'Two'
+1.00  zuzu-13-14  expected: 'Two.'  heard: '2.'
 1.00  zuzu-13-15  expected: 'Three.'  heard: '3.'
 1.00  zuzu-13-16  expected: 'Four.'  heard: '4.'
 1.00  zuzu-13-17  expected: 'Five.'  heard: '5.'
@@ -135,16 +135,16 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 0.83  zuzu-15-05  expected: 'And now? How does Rayzie feel?'  heard: 'And now, how does Raisie feel?'
 0.75  zuzu-15-06  expected: 'Surprised! Rayzie feels surprised!'  heard: 'Surprised, racy feels surprised.'
 0.83  zuzu-15-07  expected: 'And now? How does Rayzie feel?'  heard: 'And now, how does Raisie feel?'
-0.75  zuzu-15-08  expected: 'Sleepy! Rayzie feels sleepy!'  heard: 'Sleepy, Raisie feels sleepy.'
+0.75  zuzu-15-08  expected: 'Sleepy! Rayzie feels sleepy!'  heard: 'Sleepy, Razy feels sleepy.'
 1.00  zuzu-15-09  expected: 'Great job! Can you make a happy face?'  heard: 'Great job. Can you make a happy face?'
 0.83  zuzu-16-00  expected: "Hi, I'm Rayzie! It's pattern time!"  heard: "Hi, I'm Raisie. It's pattern time."
-0.75  zuzu-16-01  expected: 'Look at the pattern.'  heard: 'Look at the patterned.'
+1.00  zuzu-16-01  expected: 'Look at the pattern, friends!'  heard: 'Look at the pattern friends.'
 1.00  zuzu-16-02  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
 1.00  zuzu-16-03  expected: 'Yes! A blue ornament!'  heard: 'Yes, a blue ornament.'
-0.75  zuzu-16-04  expected: 'Look at the pattern.'  heard: 'Look at the patterned.'
+1.00  zuzu-16-04  expected: 'Look at the pattern, friends!'  heard: 'Look at the pattern friends.'
 1.00  zuzu-16-05  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
 1.00  zuzu-16-06  expected: 'Yes! A red gift!'  heard: 'Yes, a red gift.'
-0.75  zuzu-16-07  expected: 'Look at the pattern.'  heard: 'Look at the patterned.'
+1.00  zuzu-16-07  expected: 'Look at the pattern, friends!'  heard: 'Look at the pattern friends.'
 0.86  zuzu-17-00  expected: "Hi, I'm Rayzie! Move along with me!"  heard: "Hi, I'm Raisie. Move along with me."
 1.00  zuzu-17-01  expected: 'Jump, jump, jump!'  heard: 'Jump jump jump'
 1.00  zuzu-17-02  expected: 'Jump high!'  heard: 'Jump high.'
@@ -171,8 +171,8 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 1.00  zuzu-19-04  expected: 'And out.'  heard: 'and out.'
 1.00  zuzu-19-05  expected: 'And breathe in.'  heard: 'and breathe in.'
 1.00  zuzu-19-06  expected: 'And out.'  heard: 'and out.'
-1.00  zuzu-19-07  expected: 'Nice and calm. Good job!'  heard: 'Nice and calm, good job.'
+1.00  zuzu-19-07  expected: 'Nice and calm. Good job!'  heard: 'Nice and calm. Good job.'
 1.00  zuzu-16-08  expected: 'What comes next? Think!'  heard: 'What comes next? Think.'
 1.00  zuzu-16-09  expected: 'Yes! A tree!'  heard: 'Yes, a tree.'
 1.00  zuzu-16-10  expected: 'Great patterns! Watch again and play along!'  heard: 'Great patterns, watch again and play along.'
-mean 0.877, below 0.8: 35
+mean 0.883, below 0.8: 31
